@@ -1,0 +1,27 @@
+{
+  "fetched": "2026-12-06T06:36Z",
+  "api": "https://datasets-server.huggingface.co/rows (spread offsets; general.fetch)",
+  "rows": {"chat": 800, "math_train": 400, "knowledge_train": 300, "math_check": 300, "knowledge_check": 300, "tools": 1893},
+  "dataset_revisions": {
+    "HuggingFaceH4/ultrachat_200k": "8049631c405ae6576f93f445c6b8166f76f5505a",
+    "openai/gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "cais/mmlu": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "TIGER-Lab/MMLU-Pro": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+    "NousResearch/hermes-function-calling-v1": "dae3e1d28cfbcf4b915c04ea1e072030529b4bda"
+  },
+  "file_sha256": {
+    "chat.jsonl": "e3b456955d907ddadf5cb403a578a0cdc8f6b2e607fee10adce804952810fffd",
+    "knowledge_check.jsonl": "2b0b7036097971fd01581cbdc72bf298882594416814a0ff052c1a823a412661",
+    "knowledge_train.jsonl": "cbe184ab893c2b201d23e900c2cf53b62a154636164cb6b079a7ec151e4dec2b",
+    "math_check.jsonl": "df6e405485adb2446ccd4ed1916b2ad1187dd29efbc58fd6a93138f4820fb7e1",
+    "math_train.jsonl": "24005e42d934990268e7eebc2076292c662930c4c166a4cde5c1656d176da95d",
+    "tools.jsonl": "7f0f7e0229780683b5b28c1488c416562648c9de9edac992cbfdb891b49b5c52"
+  },
+  "tool_call_check": {
+    "request": "tools-1 (2 tools)",
+    "server": "base-1, configs/ministral3-8b/vllm.args",
+    "finish_reason": "tool_calls",
+    "calls": 2,
+    "tools_score": 1.0
+  }
+}

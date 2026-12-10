@@ -1,0 +1,114 @@
+{
+ "model": "sft-c",
+ "items": "set 3, all 27 real shaders (evalsets/set3.jsonl)",
+ "protocol": "evalcmd run --sets set3 --fresh 0: rulebook prompt, temperature 0, max_tokens 4096, up to 3 attempts with pixel feedback; served by Ollama 0.40.21 with the shipped Modelfile (num_ctx 16384), through modal/ship.py::ollama_eval",
+ "compared_to": "SFT-C merged weights on vLLM (runs/eval_sftc.json; per-item results/eval_sftc.verdicts.jsonl)",
+ "vllm": {
+  "n": 27,
+  "pass_at_1": 18,
+  "pass_within_3": 22
+ },
+ "Q4_K_M": {
+  "n": 27,
+  "pass_at_1": 17,
+  "pass_within_3": 22,
+  "failed_within_3": [
+   "r-paper-color-panels",
+   "r-radiant-aurora-veil",
+   "r-radiant-gilded-fracture",
+   "r-radiant-sugar-glass",
+   "r-radiant-thunder-sermon"
+  ],
+  "vllm_only_at_1": [
+   "r-radiant-aurora-curtain",
+   "r-radiant-bioluminescence"
+  ],
+  "gguf_only_at_1": [
+   "r-paper-perlin-noise"
+  ],
+  "vllm_only_at_3": [],
+  "gguf_only_at_3": [],
+  "passed_at_per_item": {
+   "r-paper-color-panels": null,
+   "r-paper-dithering": 2,
+   "r-paper-mesh-gradient": 1,
+   "r-paper-neuro-noise": 1,
+   "r-paper-perlin-noise": 1,
+   "r-paper-simplex-noise": 1,
+   "r-paper-spiral": 2,
+   "r-paper-swirl": 1,
+   "r-radiant-aurora-curtain": 2,
+   "r-radiant-aurora-veil": null,
+   "r-radiant-bioluminescence": 2,
+   "r-radiant-fluid-amber": 1,
+   "r-radiant-gilded-fracture": null,
+   "r-radiant-liquid-gold": 1,
+   "r-radiant-magnetic-field": 1,
+   "r-radiant-neon-drive": 3,
+   "r-radiant-scream-wave": 1,
+   "r-radiant-sequin-wave": 1,
+   "r-radiant-shifting-veils": 1,
+   "r-radiant-silk-groove": 1,
+   "r-radiant-sugar-glass": null,
+   "r-radiant-thunder-sermon": null,
+   "r-radiant-tropical-heat": 1,
+   "r-rk-hsv-experiment-2": 1,
+   "r-rk-loading-circle": 1,
+   "r-rk-offset-circles": 1,
+   "r-rk-simple-geometry": 1
+  }
+ },
+ "Q8_0": {
+  "n": 27,
+  "pass_at_1": 17,
+  "pass_within_3": 23,
+  "failed_within_3": [
+   "r-radiant-aurora-veil",
+   "r-radiant-gilded-fracture",
+   "r-radiant-sugar-glass",
+   "r-radiant-thunder-sermon"
+  ],
+  "vllm_only_at_1": [
+   "r-radiant-aurora-curtain",
+   "r-rk-loading-circle"
+  ],
+  "gguf_only_at_1": [
+   "r-paper-color-panels"
+  ],
+  "vllm_only_at_3": [],
+  "gguf_only_at_3": [
+   "r-paper-color-panels"
+  ],
+  "passed_at_per_item": {
+   "r-paper-color-panels": 1,
+   "r-paper-dithering": 2,
+   "r-paper-mesh-gradient": 1,
+   "r-paper-neuro-noise": 1,
+   "r-paper-perlin-noise": 2,
+   "r-paper-simplex-noise": 1,
+   "r-paper-spiral": 2,
+   "r-paper-swirl": 1,
+   "r-radiant-aurora-curtain": 2,
+   "r-radiant-aurora-veil": null,
+   "r-radiant-bioluminescence": 1,
+   "r-radiant-fluid-amber": 1,
+   "r-radiant-gilded-fracture": null,
+   "r-radiant-liquid-gold": 1,
+   "r-radiant-magnetic-field": 1,
+   "r-radiant-neon-drive": 3,
+   "r-radiant-scream-wave": 1,
+   "r-radiant-sequin-wave": 1,
+   "r-radiant-shifting-veils": 1,
+   "r-radiant-silk-groove": 1,
+   "r-radiant-sugar-glass": null,
+   "r-radiant-thunder-sermon": null,
+   "r-radiant-tropical-heat": 1,
+   "r-rk-hsv-experiment-2": 1,
+   "r-rk-loading-circle": 2,
+   "r-rk-offset-circles": 1,
+   "r-rk-simple-geometry": 1
+  }
+ },
+ "note": "Greedy decoding differs slightly between engines and quantisations, so single items flip in both directions at attempt 1; within 3 the gap is at most one item. n = 27.",
+ "spend_usd": "about 2.7 (billing report delta from 164.41 to 167.13 at the last reading, which trails the work); three Modal sessions, the first two stopped after errors in the new proxy, the third produced the results"
+}

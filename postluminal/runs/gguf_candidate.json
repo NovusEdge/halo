@@ -1,0 +1,36 @@
+{
+ "model": "sft-c",
+ "source": "/mnt/pl/merged/sft-c",
+ "volume_dir": "/mnt/pl/gguf/postluminal",
+ "Q4_K_M": {
+  "gguf": "postluminal-Q4_K_M.gguf",
+  "bytes": 5198393184,
+  "n": 100,
+  "left_out": 0,
+  "merged_pass": 100,
+  "gguf_pass": 99,
+  "merged_only": 1,
+  "gguf_only": 0,
+  "mcnemar_p": 1.0,
+  "within_tolerance": true,
+  "canary_prompt_tokens": 728
+ },
+ "Q8_0": {
+  "gguf": "postluminal-Q8_0.gguf",
+  "bytes": 9028874080,
+  "n": 100,
+  "left_out": 0,
+  "merged_pass": 100,
+  "gguf_pass": 100,
+  "merged_only": 0,
+  "gguf_only": 0,
+  "mcnemar_p": 1.0,
+  "within_tolerance": true,
+  "canary_prompt_tokens": 728
+ },
+ "default_quant": "Q4_K_M",
+ "per_item_prompt_tokens_equal_to_vllm": "100 of 100 on both quants",
+ "llama_cpp": "v1.1.1",
+ "ollama": "0.40.21",
+ "merged_runs": "work/eval/sftc-1/sft-c-s1/out/fresh-s1/model/runs.jsonl"
+}

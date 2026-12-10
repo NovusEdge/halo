@@ -1,0 +1,53 @@
+{
+  "what": "SFT-C on the 160 Shadereval programs (the rows R source run). Not a held-out set: the passing ports became SFT-D rows.",
+  "model": "SFT-C (sft-c-r)",
+  "n": 160,
+  "pass_at_1": 0.5375,
+  "pass_within_3": 0.6375,
+  "pass_within_10": 0.7063,
+  "compiled_within_3": 0.7063,
+  "compiled_within_10": 0.8438,
+  "passes_within_10": 113,
+  "cut_off_attempts_3_attempt_run": 20,
+  "cut_off_attempts_10_attempt_run": 23,
+  "converter_pass_at_1": 0.5875,
+  "converter_passes": 94,
+  "fixer": {
+    "asked": 25,
+    "compiled": 11,
+    "passed": 7,
+    "compiled_with_fixer": 0.9125
+  },
+  "compiled_after_fixer_count": 146,
+  "rows_r": {
+    "passed_by_source": {
+      "fixer": 5,
+      "model": 31,
+      "converter": 94
+    },
+    "dropped_by_mirror_filter": 2,
+    "dropped_by_licence": {
+      "cc-by-4.0": 3,
+      "cc-by-3.0": 1
+    },
+    "rows": 124
+  },
+  "settings": {
+    "compile_attempts": 10,
+    "extension_max_model_len": 32768,
+    "max_tokens": 4096,
+    "temperature": 0.0,
+    "prompt": "rulebook"
+  },
+  "sources": {
+    "three_attempts": "work/eval/sftc-r2/sft-c-r/out/summary.json:sets.r.model",
+    "ten_attempts": "work/eval/sftc-r2/sft-c-r-c10/out/summary.json:sets.r.model",
+    "converter": "work/eval/sftc-r2/sft-c-r-c10/out/summary.json:sets.r.converter.pass_at_1",
+    "fixer": "runs/compile_fixer.json rows[shadereval_r]",
+    "rows_r": "runs/create_data.json:rows_r"
+  },
+  "notes": [
+    "The 3-attempt and 10-attempt files agree on pass_at_1 and pass_within 1 to 3; cut_off_attempts differs (20 against 23) because attempts 4-10 add cut replies.",
+    "compiled_with_fixer counts the 160 programs compiled by the 8B within 10 attempts or by the fixer."
+  ]
+}

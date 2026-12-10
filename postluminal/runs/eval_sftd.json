@@ -1,0 +1,21 @@
+{
+  "model": "SFT-D (merged /mnt/pl/merged/sft-d), served as sftd-1",
+  "conditions": "rulebook prompt, temperature 0, max_tokens 4096, harness version 1; same as base-1, base-5 and sftc-1",
+  "training": "SFT-C's 5,610 rows plus 3,140 Create rows (rows A full-screen, rows B materials, rows C edits, rows R Shadereval ports, rows G godotshaders) after the 12 rows over 8,192 tokens were dropped; 8,750 rows, 2 epochs, train_loss 0.1219",
+  "eval_dirs": ["work/eval/sftd-1/sftd-s1/out", "work/eval/sftd-1/sftd-s2/out", "work/eval/sftd-1/sftd-s3/out", "work/eval/sftd-1/sftd-sets/out", "work/eval/sftd-1/sftd-set4/out"],
+  "pass_at_1": {"fresh-s1": 0.9983, "fresh-s2": 0.9983, "fresh-s3": 1.0, "fresh_pooled": 0.9989, "fresh_pooled_on_converter_failures": 0.9971, "set2": 0.985, "set3": 0.6667, "set3_within_budget": 0.8571, "set4": 0.9638},
+  "pass_within_3": {"fresh_pooled": 0.9994, "set2": 0.99, "set3": 0.6667, "set3_within_budget": 0.8571, "set4": 0.9848},
+  "faults": {"harness_or_source": 0, "request_failures": 0, "timeouts": 0},
+  "paired_vs_sftc": {
+    "set4_pass_at_1_points": [0.57, -0.76, 1.9],
+    "set4_pass_within_3_points": [-0.19, -1.14, 0.76],
+    "fresh_pooled_pass_at_1_points": [-0.06, -0.28, 0.11],
+    "set2_pass_at_1_points": [0.0, -1.5, 1.5],
+    "set3_within_budget_pass_at_1_points": [4.76, -9.52, 19.05],
+    "set3_within_budget_pass_within_3_points": [-9.52, -28.57, 9.52],
+    "note": "diff and 95% paired bootstrap interval, in points; set 3 within budget is 21 items (SFT-C 17 first and 20 within 3, SFT-D 18 and 18); on set 3's 6 over-budget items SFT-C passed 2 within 3 and SFT-D none"
+  },
+  "general_check": "passes on IFEval's 541 prompts and the other arms (runs/general_check_sftd.json)",
+  "compare": ["runs/compare_sftd_vs_sftc.json"],
+  "gate": "the porting inputs are in runs/sftd_porting.json; the Create evals follow, and the orchestrator rules on runs/gate_sftd.json"
+}

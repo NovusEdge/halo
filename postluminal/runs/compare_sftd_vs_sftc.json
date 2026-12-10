@@ -1,0 +1,249 @@
+{
+  "fresh-s1": {
+    "labels": [
+      "fresh-s1"
+    ],
+    "pass_at_1": {
+      "n": 600,
+      "first": 0.9983,
+      "second": 0.9983,
+      "diff": 0.0,
+      "ci95": [
+        -0.005,
+        0.005
+      ]
+    },
+    "pass_within_3": {
+      "n": 600,
+      "first": 1.0,
+      "second": 0.9983,
+      "diff": -0.0017,
+      "ci95": [
+        -0.005,
+        0.0
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 220,
+      "first": 0.9955,
+      "second": 0.9955,
+      "diff": 0.0,
+      "ci95": [
+        -0.0136,
+        0.0136
+      ]
+    }
+  },
+  "fresh-s2": {
+    "labels": [
+      "fresh-s2"
+    ],
+    "pass_at_1": {
+      "n": 600,
+      "first": 1.0,
+      "second": 0.9983,
+      "diff": -0.0017,
+      "ci95": [
+        -0.005,
+        0.0
+      ]
+    },
+    "pass_within_3": {
+      "n": 600,
+      "first": 1.0,
+      "second": 1.0,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 217,
+      "first": 1.0,
+      "second": 0.9954,
+      "diff": -0.0046,
+      "ci95": [
+        -0.0138,
+        0.0
+      ]
+    }
+  },
+  "fresh-s3": {
+    "labels": [
+      "fresh-s3"
+    ],
+    "pass_at_1": {
+      "n": 600,
+      "first": 1.0,
+      "second": 1.0,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "pass_within_3": {
+      "n": 600,
+      "first": 1.0,
+      "second": 1.0,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 241,
+      "first": 1.0,
+      "second": 1.0,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "set2": {
+    "labels": [
+      "set2"
+    ],
+    "pass_at_1": {
+      "n": 200,
+      "first": 0.985,
+      "second": 0.985,
+      "diff": 0.0,
+      "ci95": [
+        -0.015,
+        0.015
+      ]
+    },
+    "pass_within_3": {
+      "n": 200,
+      "first": 0.985,
+      "second": 0.99,
+      "diff": 0.005,
+      "ci95": [
+        0.0,
+        0.015
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 21,
+      "first": 0.9048,
+      "second": 0.9048,
+      "diff": 0.0,
+      "ci95": [
+        -0.1429,
+        0.1429
+      ]
+    }
+  },
+  "set3": {
+    "labels": [
+      "set3"
+    ],
+    "pass_at_1": {
+      "n": 27,
+      "first": 0.6667,
+      "second": 0.6667,
+      "diff": 0.0,
+      "ci95": [
+        -0.1481,
+        0.1481
+      ]
+    },
+    "pass_within_3": {
+      "n": 27,
+      "first": 0.8148,
+      "second": 0.6667,
+      "diff": -0.1481,
+      "ci95": [
+        -0.3333,
+        0.0
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 9,
+      "first": 0.6667,
+      "second": 0.7778,
+      "diff": 0.1111,
+      "ci95": [
+        -0.2222,
+        0.4444
+      ]
+    }
+  },
+  "set4": {
+    "labels": [
+      "set4"
+    ],
+    "pass_at_1": {
+      "n": 525,
+      "first": 0.9581,
+      "second": 0.9638,
+      "diff": 0.0057,
+      "ci95": [
+        -0.0076,
+        0.019
+      ]
+    },
+    "pass_within_3": {
+      "n": 525,
+      "first": 0.9867,
+      "second": 0.9848,
+      "diff": -0.0019,
+      "ci95": [
+        -0.0114,
+        0.0076
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 42,
+      "first": 0.5238,
+      "second": 0.5476,
+      "diff": 0.0238,
+      "ci95": [
+        -0.1429,
+        0.1667
+      ]
+    }
+  },
+  "fresh": {
+    "labels": [
+      "fresh-s1",
+      "fresh-s2",
+      "fresh-s3"
+    ],
+    "pass_at_1": {
+      "n": 1800,
+      "first": 0.9994,
+      "second": 0.9989,
+      "diff": -0.0006,
+      "ci95": [
+        -0.0028,
+        0.0011
+      ]
+    },
+    "pass_within_3": {
+      "n": 1800,
+      "first": 1.0,
+      "second": 0.9994,
+      "diff": -0.0006,
+      "ci95": [
+        -0.0017,
+        0.0
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 678,
+      "first": 0.9985,
+      "second": 0.9971,
+      "diff": -0.0015,
+      "ci95": [
+        -0.0059,
+        0.0029
+      ]
+    }
+  }
+}

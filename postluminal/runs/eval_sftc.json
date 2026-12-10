@@ -1,0 +1,104 @@
+{
+ "model": "SFT-C (merged /mnt/pl/merged/sft-c), served as sftc-1",
+ "conditions": "rulebook prompt, temperature 0, max_tokens 4096, harness version 1; same as base-1, base-5 and sftb2-1",
+ "training": "SFT-B2's 5,350 rows plus 260 new rows (repair conversations and verified first-attempt ports from SFT-B2's own failures on the GRPO teacher pool, gp- items); 2 epochs, train_loss 0.0401",
+ "eval_dirs": [
+  "work/eval/sftc-1/sft-c-s1/out",
+  "work/eval/sftc-1/sft-c-s2/out",
+  "work/eval/sftc-1/sft-c-s3/out",
+  "work/eval/sftc-1/sft-c-sets/out",
+  "work/eval/sftc-1/sft-c-set4/out"
+ ],
+ "pass_at_1": {
+  "fresh-s1": 0.9983,
+  "fresh-s2": 1.0,
+  "fresh-s3": 1.0,
+  "fresh_pooled": 0.9994,
+  "fresh_pooled_on_converter_failures": 0.9985,
+  "set2": 0.985,
+  "set3": 0.6667,
+  "set3_within_budget": 0.8095,
+  "set4": 0.9581
+ },
+ "pass_within_3": {
+  "fresh_pooled": 1.0,
+  "set2": 0.985,
+  "set3": 0.8148,
+  "set4": 0.9867
+ },
+ "faults": {
+  "harness_or_source": 0,
+  "request_failures": 0,
+  "timeouts": 0
+ },
+ "paired_vs_base": {
+  "fresh_pooled_pass_at_1_points": [
+   72.67,
+   70.61,
+   74.72
+  ],
+  "set2_pass_at_1_points": [
+   67.0,
+   60.5,
+   73.5
+  ],
+  "set3_within_budget_pass_at_1_points": [
+   71.43,
+   47.62,
+   90.48
+  ],
+  "set4_pass_at_1_points": [
+   36.19,
+   32.19,
+   40.39
+  ],
+  "note": "diff and 95% paired bootstrap interval, in points; set 3 within budget is 21 items (base 2, SFT-C 17)"
+ },
+ "paired_vs_sftb2": {
+  "set4_pass_at_1_points": [
+   16.95,
+   13.52,
+   20.38
+  ],
+  "set4_pass_within_3_points": [
+   5.14,
+   3.43,
+   7.05
+  ],
+  "fresh_pooled_pass_at_1_points": [
+   0.61,
+   0.28,
+   1.0
+  ],
+  "set2_pass_at_1_points": [
+   11.0,
+   6.5,
+   15.5
+  ],
+  "set3_within_budget_pass_at_1_points": [
+   0.0,
+   -23.81,
+   23.81
+  ],
+  "note": "SFT-C against SFT-B2 on the same items; set 3 within budget: SFT-B2 17/21, SFT-C 17/21; set 2 shares its source writer (DeepSeek-V4-Pro-0813) with the GRPO pool the new rows came from, set 4 does not (Qwen3.8-27B, themes disjoint from the pool's, near-duplicates of both GRPO pools filtered out)"
+ },
+ "paired_vs_sftb": {
+  "set4_pass_at_1_points": [
+   9.14,
+   6.67,
+   11.81
+  ],
+  "set4_pass_within_3_points": [
+   4.76,
+   3.05,
+   6.67
+  ],
+  "note": "SFT-C against SFT-B on set 4 (SFT-B 86.67%, SFT-C 95.81% at the first attempt); the lower bound is above the -2 point margin, so the conditional scaffold rows do not go into SFT-D"
+ },
+ "general_check": "passes on IFEval's 541 prompts and the other arms (runs/general_check_sftc.json)",
+ "decision": "SFT-C replaces SFT-B2: set 4 paired first-attempt lower bound above 0, set 3 within budget holds, fresh does not drop, general check passes",
+ "compare": [
+  "runs/compare_sftc_vs_base.json",
+  "runs/compare_sftc_vs_sftb2.json"
+ ]
+}

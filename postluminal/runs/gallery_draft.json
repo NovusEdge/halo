@@ -1,0 +1,21 @@
+{
+  "space": "NovusEdge/postluminal",
+  "private": true,
+  "created_on": "the owner's yes in the session, 2026-12-06",
+  "commit": "90dd29aea4a3956f6f1b377c692e51d56249d57b",
+  "labels": {"base": "Ministral 3 8B", "tuned": "SFT-0 (draft)"},
+  "runs": {
+    "base": ["work/eval/base-1/base-rulebook-s1/out", "work/eval/base-1/base-rulebook-sets/out"],
+    "tuned": ["work/eval/sft0-1/sft-0-s1/out", "work/eval/sft0-1/sft-0-sets/out"],
+    "note": "seed 1 only (n=600), draft"
+  },
+  "selection": {"real": 27, "fresh": 12, "exemplar": 12},
+  "counts": {
+    "set3": {"n": 27, "both": 1, "tuned_only": 11, "base_only": 2, "neither": 13},
+    "fresh-s1": {"n": 600, "both": 144, "tuned_only": 236, "base_only": 24, "neither": 196}
+  },
+  "clips": {"files": 153, "bytes_gallery_dir": 25242306, "over_1mb": ["r-radiant-tropical-heat", "r-radiant-liquid-gold"], "over_1mb_cause": "full-frame per-pixel grain in the shader itself, not the encoder"},
+  "render_stage": "modal ship.py::halo --media, reserved 2.03 USD",
+  "figures": "facts-draft with set 3 on its 21 within-budget items (decision d71)",
+  "files_on_space": 163
+}

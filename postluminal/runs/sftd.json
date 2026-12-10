@@ -1,0 +1,20 @@
+{
+  "run_name": "sft-d",
+  "config": "configs/ministral3-8b/sft.yaml",
+  "rows": 8750,
+  "rows_sha256": "b8930b62e5760c130d2a6dd1cb20ae4d790baa8de7619d84c0e8e7998b35e403",
+  "max_length": 8192,
+  "train_seconds": 8473,
+  "train_runtime_seconds": 8412,
+  "steps": 1094,
+  "train_loss": 0.1219,
+  "final_logged_loss": 0.07054,
+  "returncode": 0,
+  "merge_returncode": 0,
+  "output_dir": "/mnt/pl/ckpt/sft-d",
+  "merged": "/mnt/pl/merged/sft-d",
+  "started": "2026-12-07T21:35+02:00",
+  "train_ended": "2026-12-07T23:56+02:00",
+  "merge_ended": "2026-12-07T23:58+02:00",
+  "modal_stages": {"sft sft-d": 21.75, "merge sft-d": 0.89}
+}

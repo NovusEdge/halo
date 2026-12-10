@@ -1,0 +1,24 @@
+{
+  "groups": 200,
+  "samples": 1597,
+  "sampled_pass_rate": 0.8741,
+  "mixed_share": 0.18,
+  "varied_reward_share": 0.185,
+  "all_pass": 147,
+  "all_fail": 17,
+  "max_prompt_length": 4608,
+  "max_completion_length": 4096,
+  "truncated_replies": 3,
+  "empty_replies": 0,
+  "length_truncated_replies": 3,
+  "trained_groups": 37,
+  "max_groups": null,
+  "policy": "SFT-B2 (/mnt/pl/merged/sft-b2)",
+  "items": "first 200 of the teacher-written GRPO pool",
+  "temperature": 1.0,
+  "gate": {
+    "max_sampled_pass": 0.85,
+    "min_mixed_share": 0.3
+  },
+  "gate_passes": false
+}

@@ -1,0 +1,22 @@
+{
+  "tokenizer": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "tokenizer_revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+  "completion_budget": 4096,
+  "measure": "tokens of the converter's port of the item's source, no special tokens",
+  "over_budget": {
+    "set1": [],
+    "quick": [],
+    "probe": [],
+    "set2": [],
+    "set3": [
+      "r-radiant-aurora-veil",
+      "r-radiant-gilded-fracture",
+      "r-radiant-neon-drive",
+      "r-radiant-scream-wave",
+      "r-radiant-sugar-glass",
+      "r-radiant-thunder-sermon"
+    ]
+  },
+  "longest_port_tokens": {"set1": 2035, "quick": 1863, "probe": 2080, "set2": 3233, "set3": 11444},
+  "near_budget": {"r-radiant-tropical-heat": 4043, "r-radiant-bioluminescence": 3977}
+}

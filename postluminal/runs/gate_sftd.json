@@ -1,0 +1,21 @@
+{
+  "gate": "SFT-D against the winner (SFT-C), spec 8.3's five conditions",
+  "conditions": [
+    {"n": 1, "condition": "set 4, first attempt: lower bound of sftd minus winner", "value": -0.76, "unit": "points", "bar": ">= -2.0", "passed": true, "detail": "96.38% against 95.81%, diff 0.57 [-0.76, 1.90], n 525"},
+    {"n": 2, "condition": "fresh, first attempt, pooled: sftd minus winner", "value": -0.06, "unit": "points", "bar": ">= -1.0", "passed": true, "detail": "99.89% against 99.94%, [-0.28, 0.11], n 1,800"},
+    {"n": 3, "condition": "set 3 in budget: passes of sftd and winner", "value": {"sftd": 18, "winner": 17}, "unit": "first-attempt passes of 21", "bar": "sftd >= winner - 1", "passed": true, "detail": "within 3 attempts 18 against 20; on the 6 over-budget items 0 against 2 within 3"},
+    {"n": 4, "condition": "general check", "value": "no failed or missing arm", "unit": "verdict", "bar": "passes", "passed": true, "detail": "runs/general_check_sftd.json"},
+    {"n": 5, "condition": "create_fs judge_pass: lower bound of sftd minus winner, and the full-screen brief control passed", "value": null, "unit": "points", "bar": "> 0, and the full-screen brief control passed", "passed": false, "detail": "not measured, judge control failed (positive control briefs do not describe their shaders)"}
+  ],
+  "judge_control": {
+    "bar": "own judge_pass >= 0.90 and shuffled judge_pass <= 0.10, per kind",
+    "qwen3.8-27b_thinking_off": {"fullscreen": {"own": 0.58, "shuffled": 0.0}, "material": {"own": 0.5, "shuffled": 0.0}},
+    "qwen3.8-27b_thinking_on": {"fullscreen": {"own": 0.45, "shuffled": 0.0}, "material": {"own": 0.48, "shuffled": 0.0}},
+    "glm-5.3-flash": {"fullscreen": {"own": 0.39, "shuffled": 0.0}, "material": {"own": 0.4, "shuffled": 0.0}},
+    "source": "runs/judge_control.json"
+  },
+  "verdict": "SFT-D does not ship: conditions 1-4 pass, condition 5 fails by the spec's rule because no judge passed the brief control; replacing condition 5 after seeing the results would change the gate after the fact; SFT-D's set 3 results lean the wrong way at 3 attempts (18 against 20 in budget, 0 against 2 over budget), too small a sample to decide anything and no argument for SFT-D",
+  "ships": "sft-c",
+  "ruled_by": "novusedge-8f (orchestrator), 2026-12-08",
+  "sources": ["runs/sftd_porting.json", "runs/compare_sftd_vs_sftc.json", "runs/general_check_sftd.json", "runs/judge_control.json"]
+}

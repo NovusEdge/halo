@@ -1,0 +1,20 @@
+{
+  "note": "The gate's four porting inputs, SFT-D against the winner (SFT-C), in points; create_eval gate reads this file. The numbers decide nothing yet: the gate is the orchestrator's.",
+  "winner": "sft-c",
+  "set4_ci95_low_points": -0.76,
+  "set4_pass_at_1_points": {"sftc": 95.81, "sftd": 96.38, "diff": 0.57, "ci95": [-0.76, 1.9]},
+  "fresh_diff_points": -0.06,
+  "fresh_pooled_pass_at_1_points": {"sftc": 99.94, "sftd": 99.89, "diff": -0.06, "ci95": [-0.28, 0.11], "n": 1800},
+  "set3_sftd_passes": 18,
+  "set3_winner_passes": 17,
+  "set3_within_budget": {
+    "n": 21,
+    "first_attempt": {"sftc": 17, "sftd": 18, "ci95_points": [-9.52, 19.05]},
+    "within_3": {"sftc": 20, "sftd": 18, "ci95_points": [-28.57, 9.52]},
+    "over_budget_6_passed_within_3": {"sftc": 2, "sftd": 0},
+    "computed_by": "postluminal.facts.within_budget_compare on runs/compare_sftd_vs_sftc.json with evalsets/budget.json"
+  },
+  "general_check_passed": true,
+  "general_check": "runs/general_check_sftd.json: no failed or missing arm against the base (IFEval 541 prompts 57.67% against 57.67%, the same total from different per-prompt verdicts: 449 of 541 agree)",
+  "sources": ["runs/compare_sftd_vs_sftc.json", "runs/general_check_sftd.json", "evalsets/budget.json", "work/eval/sftd-1/sftd-{s1,s2,s3,sets,set4}/out", "work/eval/sftc-1/sft-c-{s1,s2,s3,sets,set4}/out"]
+}

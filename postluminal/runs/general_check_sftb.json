@@ -1,0 +1,102 @@
+{
+  "instruction": {
+    "n": 300,
+    "first": 0.55,
+    "second": 0.5533,
+    "diff": 0.0033,
+    "ci95": [
+      -0.04,
+      0.0467
+    ],
+    "failed": false,
+    "sides": {
+      "base": {
+        "mean": 0.55,
+        "n": 300
+      },
+      "tuned": {
+        "mean": 0.5533,
+        "n": 300
+      }
+    }
+  },
+  "knowledge": {
+    "n": 300,
+    "first": 0.6267,
+    "second": 0.6233,
+    "diff": -0.0033,
+    "ci95": [
+      -0.05,
+      0.0433
+    ],
+    "failed": false,
+    "sides": {
+      "base": {
+        "mean": 0.6267,
+        "n": 300,
+        "cut_short": 43,
+        "mean_finished": 0.7276
+      },
+      "tuned": {
+        "mean": 0.6233,
+        "n": 300,
+        "cut_short": 40,
+        "mean_finished": 0.7115
+      }
+    }
+  },
+  "math": {
+    "n": 300,
+    "first": 0.9567,
+    "second": 0.9467,
+    "diff": -0.01,
+    "ci95": [
+      -0.03,
+      0.01
+    ],
+    "failed": false,
+    "sides": {
+      "base": {
+        "mean": 0.9567,
+        "n": 300,
+        "cut_short": 1,
+        "mean_finished": 0.9599
+      },
+      "tuned": {
+        "mean": 0.9467,
+        "n": 300,
+        "cut_short": 1,
+        "mean_finished": 0.9498
+      }
+    }
+  },
+  "tools": {
+    "n": 300,
+    "first": 0.6367,
+    "second": 0.4433,
+    "diff": -0.1933,
+    "ci95": [
+      -0.25,
+      -0.1367
+    ],
+    "failed": true,
+    "sides": {
+      "base": {
+        "mean": 0.6367,
+        "n": 300,
+        "cut_short": 4,
+        "mean_finished": 0.6318
+      },
+      "tuned": {
+        "mean": 0.4433,
+        "n": 300,
+        "cut_short": 3,
+        "mean_finished": 0.4377
+      }
+    }
+  },
+  "missing_arms": [],
+  "failed_arms": [
+    "tools"
+  ]
+}

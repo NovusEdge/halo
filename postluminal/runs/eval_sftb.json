@@ -1,0 +1,19 @@
+{
+  "model": "SFT-B (merged /mnt/pl/merged/sft-b), served as sftb-1",
+  "conditions": "rulebook prompt, temperature 0, max_tokens 4096, harness version 1; same as base-1",
+  "eval_dirs": ["work/eval/sftb-1/sft-b-s1/out", "work/eval/sftb-1/sft-b-s2/out", "work/eval/sftb-1/sft-b-s3/out", "work/eval/sftb-1/sft-b-sets/out"],
+  "pass_at_1": {"fresh-s1": 0.9783, "fresh-s2": 0.9783, "fresh-s3": 0.9867, "fresh_pooled": 0.9811, "set2": 0.855, "set3": 0.5926},
+  "pass_within_3": {"fresh_pooled": 0.985, "set2": 0.89, "set3": 0.7407},
+  "faults": {"harness_or_source": 0, "request_failures": 0, "timeouts": 0, "cut_at_length": {"set2": 4, "set3": 6, "fresh": 0}},
+  "gate": {
+    "rule": "single-attempt pass on fresh seed 1's converter failures, paired against base; passes if the paired 95% interval's lower bound is above 0",
+    "items": 220,
+    "base_passes": 24,
+    "sftb_passes": 207,
+    "diff_points": 83.2,
+    "ci95_points": [78.2, 88.2],
+    "verdict": "pass: Ministral stays"
+  },
+  "general_check": "fails the tools arm (runs/general_check_sftb.json); SFT-B2 retrains with tool rows drawn across the source (runs/general_rows_b2.json)",
+  "compare": "runs/compare_sftb_vs_base.json"
+}

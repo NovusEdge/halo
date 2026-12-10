@@ -1,0 +1,30 @@
+{
+  "for": "GRPO round 1's pool (decision d70): teacher-written shaders in set 2's style, none of them eval items",
+  "writer": {
+    "model": "deepseek-ai/DeepSeek-V4-Pro-0813 on Nebius (set 2's writer, decision d32), thinking off",
+    "template": "evalsets.TEACHER_TEMPLATE, set 2's hint and mouse shares",
+    "themes": "runs/grpo_pool_themes.json: 120 themes, disjoint from evalsets/set2_themes.json by words and by meaning",
+    "style_references": "evalsets/work/set3_dropped.jsonl: the 12 MIT shaders dropped from set 3 (none dropped for its licence); no set 3 item",
+    "request_indices": "10000-12172 (set 2 used 0-479)",
+    "requests_answered": 2173,
+    "skipped_at_spend_cap": 293,
+    "nebius_usd_estimate": 35.78,
+    "nebius_cap_usd": 36
+  },
+  "filter": {
+    "command": "evalsets filter: reference render, rounding-fragile and static/blank checks, near-duplicates at Jaccard 0.8",
+    "against": ["evalsets/set1.jsonl", "evalsets/quick.jsonl", "evalsets/probe.jsonl", "evalsets/set2.jsonl", "evalsets/set3.jsonl", "fresh seeds 1-3 (1,800 items)", "batch 1's kept items, for batch 2"],
+    "batch1": {"candidates": 894, "kept": 515, "rejected": {"fragile": 292, "es300": 50, "static": 27, "blank": 10}},
+    "batch2": {"candidates": 1279, "kept": 740, "rejected": {"fragile": 395, "es300": 92, "static": 36, "blank": 16}},
+    "near_duplicates_dropped": 0
+  },
+  "pool": {
+    "items": 1255,
+    "themes_covered": 120,
+    "uses_mouse": 354,
+    "constructs": {"mod": 442, "mat_scalars": 433, "atan2": 361, "imouse": 354, "define_object": 343, "int_float": 325, "struct": 58, "loop_nonconst": 57, "define_function": 55, "mutable_global": 48, "const_array": 35, "resolution_in_helper": 24},
+    "ids": "gp-<request index>, set grpo-pool",
+    "path": "work/grpo/teacher/pool.jsonl"
+  },
+  "pilot": "the first 200 items (work/grpo/teacher/pilot_items.jsonl), 8 samples each from SFT-B2 once it passes the general check"
+}

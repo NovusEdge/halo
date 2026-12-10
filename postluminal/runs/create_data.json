@@ -1,0 +1,235 @@
+{
+  "rows_b": {
+    "themes": {
+      "kept": 170
+    },
+    "split": {
+      "reserved": 20,
+      "training": 150
+    },
+    "briefs": {
+      "parsed": 1110,
+      "brief_errors": 0,
+      "no_reply": 0,
+      "check_failures": 0,
+      "dropped": 0,
+      "retry_requests": 0
+    },
+    "reserved": {
+      "items": 60,
+      "kept": 45,
+      "keep_rate": 0.75,
+      "dropped": {
+        "invalid": 15
+      }
+    },
+    "pilot": {
+      "items": 40,
+      "kept": 35,
+      "keep_rate": 0.875,
+      "dropped": {
+        "invalid": 5
+      },
+      "continues": true
+    },
+    "training": {
+      "items": 1010,
+      "kept": 422,
+      "keep_rate": 0.4178,
+      "dropped": {
+        "invalid": 586,
+        "too_long": 2
+      }
+    },
+    "topup": {
+      "items": 526,
+      "kept": 354,
+      "keep_rate": 0.673,
+      "dropped": {
+        "invalid": 166,
+        "too_long": 6
+      }
+    }
+  },
+  "rows_a": {
+    "pool_items_with_port": 1253,
+    "requests": 1253,
+    "without_frames": 0,
+    "briefs": {
+      "parsed": 1251,
+      "brief_errors": 0,
+      "no_reply": 2,
+      "check_failures": 2,
+      "dropped": 0,
+      "retry_requests": 0
+    },
+    "candidates": 1253,
+    "kept": 1222,
+    "keep_rate": 0.9753,
+    "by_target_source": {
+      "sftb2-loop": 1150,
+      "kimi-fix": 72
+    }
+  },
+  "rows_g": {
+    "items": {
+      "posts": 1641,
+      "shadertoy": 72,
+      "not_godot4": 2,
+      "near_duplicate": 0,
+      "eval_overlap": 30,
+      "kept": 1537,
+      "eval_ports": 17412,
+      "by_kind": {
+        "material": 571,
+        "fullscreen": 966
+      }
+    },
+    "box_check": {
+      "items": 1537,
+      "valid": 209,
+      "invalid": {
+        "compile": 456,
+        "blank": 628,
+        "static": 244
+      },
+      "requests": 209,
+      "by_kind": {
+        "fullscreen": 159,
+        "material": 50
+      }
+    },
+    "briefs": {
+      "parsed": 205,
+      "brief_errors": 4,
+      "no_reply": 0,
+      "check_failures": 8,
+      "dropped": 1,
+      "retry_requests": 0
+    },
+    "meaning": {
+      "asked": 208,
+      "same": 131,
+      "unanswered": 0,
+      "mat_word_overlaps": 0,
+      "mat_same": 5,
+      "mat_unanswered": 0,
+      "survivors": 72
+    },
+    "rows": {
+      "candidates": 72,
+      "kept": 70,
+      "keep_rate": 0.9722,
+      "by_license": {
+        "CC0-1.0": 62,
+        "MIT": 8
+      }
+    }
+  },
+  "rows_r": {
+    "items_built": 160,
+    "near_dup_dropped": 0,
+    "items_evaluated": 160,
+    "passed_by_source": {
+      "fixer": 5,
+      "model": 31,
+      "converter": 94
+    },
+    "dropped_by_mirror_filter": 2,
+    "mirror_threshold": 0.9068,
+    "dropped_by_licence": {
+      "cc-by-4.0": 3,
+      "cc-by-3.0": 1
+    },
+    "rows": 124,
+    "row_size": {
+      "unit": "characters, not tokens; the limits are the token limits at 3 characters each",
+      "median": 10876,
+      "max": 76098,
+      "over_8192_tokens": 6,
+      "over_16384_tokens": 1
+    }
+  },
+  "edit_pilot": {
+    "requests": {
+      "requests": 40
+    },
+    "collect": {
+      "mistral": {
+        "asked": 40,
+        "kept": 39,
+        "dropped": 1
+      },
+      "kimi": {
+        "asked": 40,
+        "kept": 27,
+        "dropped": 13
+      }
+    },
+    "rows": {
+      "keep_rates": {
+        "mistral": 0.525,
+        "kimi": 0.125
+      },
+      "winner": "mistral",
+      "kept": 21
+    }
+  },
+  "rows_c": {
+    "requests": {
+      "batch": 2,
+      "requests": 307,
+      "starts_left": 82
+    },
+    "collect": {
+      "b1": {
+        "asked": 1250,
+        "kept": 1243,
+        "dropped": 7
+      },
+      "b2": {
+        "asked": 307,
+        "kept": 189,
+        "dropped": 118
+      }
+    },
+    "rows": {
+      "kept": 925,
+      "target": 1000
+    }
+  },
+  "assembly": {
+    "base_rows": 5610,
+    "new_rows": 3152,
+    "rows": 8762,
+    "rows_by_kind": {
+      "general": 1586,
+      "port": 4014,
+      "fix": 134,
+      "create_fullscreen": 1272,
+      "create_material": 831,
+      "edit": 925
+    },
+    "rows_check": {
+      "rows": 8762,
+      "max_tokens": 20887,
+      "p99_tokens": 6458,
+      "over_max_length": 12,
+      "over_by_source": {
+        "shadereval": 8,
+        "godotshaders": 4
+      },
+      "over_16384_by_character_estimate": {
+        "shadereval": 1
+      },
+      "span_mismatches": 0,
+      "serve_prefix_mismatches": 0,
+      "render_errors": 0
+    },
+    "max_length": 8192,
+    "final_rows": 8750,
+    "volume_sftc_rows_sha256": "51ffe7708ba68a4f89d0393b97422ce6137349c1e3971703792dc9870c7def3b",
+    "volume_sftc_copy": "/data/sft/train.sftc.jsonl",
+    "volume_sftd_rows_sha256": "b8930b62e5760c130d2a6dd1cb20ae4d790baa8de7619d84c0e8e7998b35e403"
+  }
+}

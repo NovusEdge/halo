@@ -1,0 +1,137 @@
+{
+  "what": "Base and SFT-C extended from attempt 3 to at most 10 attempts on sets 2, 3 and 4 (an item whose last attempt did not compile continues; attempts 4-10 at temperature 0.7). Counts and rates only.",
+  "compile_attempts": 10,
+  "extension_max_model_len": 32768,
+  "first_attempts_max_model_len": 16384,
+  "settings": "rulebook prompt, temperature 0, max_tokens 4096, harness version 1, attempts 1-3 as the 3-attempt eval",
+  "sets": {
+    "set2": {
+      "base": {
+        "n": 200,
+        "pass_at_1": 0.315,
+        "pass_within_3": 0.495,
+        "pass_within_10": 0.515,
+        "compiled_within_3": 0.92,
+        "compiled_within_10": 0.975,
+        "passes_within_10": 103,
+        "uncompiled_after_10": 5,
+        "cut_off_attempts": 14
+      },
+      "sft-c": {
+        "n": 200,
+        "pass_at_1": 0.985,
+        "pass_within_3": 0.985,
+        "pass_within_10": 0.99,
+        "compiled_within_3": 0.995,
+        "compiled_within_10": 1.0,
+        "passes_within_10": 198,
+        "uncompiled_after_10": 0,
+        "cut_off_attempts": 2
+      }
+    },
+    "set3": {
+      "base": {
+        "n": 27,
+        "pass_at_1": 0.1111,
+        "pass_within_3": 0.1852,
+        "pass_within_10": 0.2593,
+        "compiled_within_3": 0.5556,
+        "compiled_within_10": 0.7778,
+        "passes_within_10": 7,
+        "uncompiled_after_10": 6,
+        "cut_off_attempts": 15
+      },
+      "sft-c": {
+        "n": 27,
+        "pass_at_1": 0.6667,
+        "pass_within_3": 0.8148,
+        "pass_within_10": 0.963,
+        "compiled_within_3": 0.8519,
+        "compiled_within_10": 1.0,
+        "passes_within_10": 26,
+        "uncompiled_after_10": 0,
+        "cut_off_attempts": 12
+      }
+    },
+    "set4": {
+      "base": {
+        "n": 525,
+        "pass_at_1": 0.5962,
+        "pass_within_3": 0.6971,
+        "pass_within_10": 0.7181,
+        "compiled_within_3": 0.939,
+        "compiled_within_10": 0.9886,
+        "passes_within_10": 377,
+        "uncompiled_after_10": 6,
+        "cut_off_attempts": 4
+      },
+      "sft-c": {
+        "n": 525,
+        "pass_at_1": 0.9581,
+        "pass_within_3": 0.9867,
+        "pass_within_10": 0.9905,
+        "compiled_within_3": 0.9943,
+        "compiled_within_10": 0.9981,
+        "passes_within_10": 520,
+        "uncompiled_after_10": 1,
+        "cut_off_attempts": 0
+      }
+    }
+  },
+  "set3_in_budget": {
+    "n": 21,
+    "note": "set 3 compared on the items that fit the 4,096-token output budget (evalsets/budget.json; the 6 over-budget ids are listed in budget_split.over_budget_ids of each summary); computed by facts.within_budget_compare over the same per-item results, read here from budget_split.fits_the_budget.model",
+    "base": {
+      "n": 21,
+      "pass_at_1": 0.0952,
+      "pass_within_3": 0.1905,
+      "pass_within_10": 0.2857,
+      "passes_at_1": 2,
+      "passes_within_3": 4,
+      "passes_within_10": 6,
+      "compiled_within_3": 0.619,
+      "compiled_within_10": 0.7619,
+      "cut_off_attempts": 0
+    },
+    "sft-c": {
+      "n": 21,
+      "pass_at_1": 0.8095,
+      "pass_within_3": 0.9524,
+      "pass_within_10": 0.9524,
+      "passes_at_1": 17,
+      "passes_within_3": 20,
+      "passes_within_10": 20,
+      "compiled_within_3": 1.0,
+      "compiled_within_10": 1.0,
+      "cut_off_attempts": 0
+    }
+  },
+  "sources": {
+    "base.set2": "work/eval/base-1/base-rulebook-sets-c10/out/summary.json:sets.set2.model",
+    "base.set3": "work/eval/base-1/base-rulebook-sets-c10/out/summary.json:sets.set3.model",
+    "base.set3_in_budget": "work/eval/base-1/base-rulebook-sets-c10/out/summary.json:sets.set3.budget_split.fits_the_budget.model; 3-attempt file work/eval/base-1/base-rulebook-sets/out/summary.json gives the same pass_within 1 to 3",
+    "base.set4": "work/eval/base-5/base-set4-c10/out/summary.json:sets.set4.model",
+    "sft-c.set2": "work/eval/sftc-1/sft-c-sets-c10/out/summary.json:sets.set2.model",
+    "sft-c.set3": "work/eval/sftc-1/sft-c-sets-c10/out/summary.json:sets.set3.model",
+    "sft-c.set3_in_budget": "work/eval/sftc-1/sft-c-sets-c10/out/summary.json:sets.set3.budget_split.fits_the_budget.model; 3-attempt file work/eval/sftc-1/sft-c-sets/out/summary.json gives the same pass_within 1 to 3",
+    "sft-c.set4": "work/eval/sftc-1/sft-c-set4-c10/out/summary.json:sets.set4.model",
+    "facts.within_budget_compare": "src/postluminal/facts.py:within_budget_compare"
+  },
+  "notes": [
+    "pass_within_3 and compiled_within_3 of the extended files equal the 3-attempt eval records (runs/eval_base_rulebook.json, runs/eval_sftc.json) for pass; the base's 3-attempt summaries predate compiled_within, so its compiled_within_3 exists only in these extended files.",
+    "passes_within_10 and uncompiled_after_10 are rate times n, rounded.",
+    "Fresh seed 1: SFT-C was extended (work/eval/sftc-1/sft-c-s1-c10/out/summary.json); the base was not (no output for the reservation `extend base-6 base-rulebook-s1`)."
+  ],
+  "fresh_s1_sft_c": {
+    "n": 600,
+    "pass_at_1": 0.9983,
+    "pass_within_3": 1.0,
+    "pass_within_10": 1.0,
+    "compiled_within_3": 1.0,
+    "compiled_within_10": 1.0,
+    "passes_within_10": 600,
+    "uncompiled_after_10": 0,
+    "cut_off_attempts": 0,
+    "source": "work/eval/sftc-1/sft-c-s1-c10/out/summary.json:sets.fresh-s1.model"
+  }
+}

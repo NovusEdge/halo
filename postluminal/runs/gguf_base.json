@@ -1,0 +1,19 @@
+{
+ "Q4_K_M": {
+  "gguf": "base-Q4_K_M.gguf",
+  "n": 100,
+  "left_out": 0,
+  "merged_pass": 27,
+  "gguf_pass": 4,
+  "merged_only": 24,
+  "gguf_only": 1,
+  "mcnemar_p": 0.0,
+  "within_tolerance": false
+ },
+ "canary_prompt_tokens": 728,
+ "per_item_prompt_tokens_equal_to_vllm": "100 of 100",
+ "bytes": 5198393760,
+ "llama_cpp": "v1.1.1",
+ "ollama": "0.40.21",
+ "note": "The base model loses 23 of 27 passes at Q4_K_M in Ollama, with prompt token counts equal to the vLLM run on every item, so the template is not the cause. The converted SFT-C passes 99 and 100 of 100 through the same pipeline, so the loss belongs to the untrained base's greedy replies under quantization (most failures are shader compile errors). Not investigated further; the shipped quant is decided on SFT-C."
+}

@@ -1,0 +1,40 @@
+{
+  "strict": {
+    "thresholds": {
+      "pixel_tolerance": 4,
+      "min_share_within": 0.995,
+      "max_mean_abs": 1.0
+    },
+    "positives": 120,
+    "false_fails": [],
+    "negatives": 174,
+    "false_pass_count": 1,
+    "false_pass_rate": 0.005747126436781609,
+    "false_passes": [
+      "22_smooth_min:constant"
+    ]
+  },
+  "original": {
+    "thresholds": {
+      "pixel_tolerance": 8,
+      "min_share_within": 0.99,
+      "max_mean_abs": 2.0
+    },
+    "positives": 120,
+    "false_fails": [],
+    "negatives": 174,
+    "false_pass_count": 9,
+    "false_pass_rate": 0.05172413793103448,
+    "false_passes": [
+      "09_value_noise_sinhash:time_shift",
+      "10_value_noise_inthash:time_shift",
+      "11_fbm_clouds:time_shift",
+      "12_domain_warp:time_shift",
+      "14_raymarch_sphere:time_shift",
+      "16_struct_material:constant",
+      "22_smooth_min:constant",
+      "28_gamma_tonemap:constant",
+      "29_early_return:time_shift"
+    ]
+  }
+}

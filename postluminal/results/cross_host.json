@@ -1,0 +1,1382 @@
+{
+  "01_gradient_time": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.12268518518518519
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.12268518518518519
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "02_checker_intdiv": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.16666666666666666
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.16666666666666666
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "03_rings_mouse_array": {
+    "ref": {
+      "identical_frames": 12,
+      "frames": 12,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 12,
+      "frames": 12,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.016927083333333332
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.016927083333333332
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "04_sdf_circle_aa": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.21092592592592593
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.21092592592592593
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "05_sdf_box_rotate": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.15506944444444445
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.15506944444444445
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "06_polar_flower": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09847222222222222
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09847222222222222
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "07_mod_tiling_negative": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.29702546296296295
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.29702546296296295
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "08_fract_stripes": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09375
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09375
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "09_value_noise_sinhash": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.06432653356481481
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.06432653356481481
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "10_value_noise_inthash": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.06252314814814815
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.06252314814814815
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "11_fbm_clouds": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09848813657407407
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09848813657407407
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "12_domain_warp": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.10383210358796297
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.10383210358796297
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "13_cosine_palette": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.12170862268518519
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.12170862268518519
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "14_raymarch_sphere": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.19095413773148148
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.19095413773148148
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "15_raymarch_repeat": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.2377835648148148
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.2377835648148148
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "16_struct_material": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.3056423611111111
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.3056423611111111
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "17_define_macros": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.2581076388888889
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.2581076388888889
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "18_global_mutable": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.03993055555555555
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.03993055555555555
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "19_dynamic_loop_bound": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.002396195023148148
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.002396195023148148
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "20_matrix_ops": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.014341001157407407
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.014341001157407407
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "21_swizzle_heavy": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.11166087962962963
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.11166087962962963
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "22_smooth_min": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.1803298611111111
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.1803298611111111
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "23_voronoi": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.15388093171296297
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.15388093171296297
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "24_plasma": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.12358036747685185
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.12358036747685185
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "25_starfield_layers": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.18308449074074074
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.18308449074074074
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "26_mouse_click": {
+    "ref": {
+      "identical_frames": 12,
+      "frames": 12,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 12,
+      "frames": 12,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.10075231481481481
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.10075231481481481
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "27_aspect_sensitive": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.1452314814814815
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.1452314814814815
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "28_gamma_tonemap": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09402199074074075
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.09402199074074075
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "29_early_return": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.3233506944444444
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.3233506944444444
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  },
+  "30_xor_bits": {
+    "ref": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "port": {
+      "identical_frames": 6,
+      "frames": 6,
+      "max_channel_diff": 0,
+      "worst_share_within": 1.0,
+      "worst_mean_abs": 0.0
+    },
+    "verdict_ref_a_port_b": true,
+    "ref_a_port_b_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.02400462962962963
+    },
+    "verdict_ref_b_port_a": true,
+    "ref_b_port_a_worst": {
+      "min_share": {
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "12": 1.0,
+        "16": 1.0
+      },
+      "max_mean_abs": 0.02400462962962963
+    },
+    "same_host_a": true,
+    "same_host_b": true
+  }
+}

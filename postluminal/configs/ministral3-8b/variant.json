@@ -1,0 +1,7 @@
+{
+  "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "track": "ft-mistral",
+  "request_extra_body": {},
+  "serve_chat_template_kwargs": {},
+  "canary_prompt_tokens": 728
+}

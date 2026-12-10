@@ -1,0 +1,12 @@
+.venv
+__pycache__
+.pytest_cache
+godot/.godot
+godot_addon/.godot
+results/frames/
+results/staging/
+cache/
+evalsets/work/
+work/
+runs/*.lock
+*.partial

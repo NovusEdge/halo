@@ -1,0 +1,46 @@
+{
+ "rule": "token 5-gram Jaccard >= 0.8 after canonical renaming, or a canonical copy",
+ "threshold": 0.8,
+ "ran_on": "box, render image with scipy 1.18.1 from cache/pydeps; script work/neardup_control.py (variants: first float literal + 0.137, first helper function renamed; random.Random(7))",
+ "control": {
+  "variants_flagged": 20,
+  "variants": 20,
+  "variants_missed": [],
+  "unrelated_flagged": 0,
+  "unrelated": 10,
+  "near_duplicates": 20,
+  "canonical_copies": 10
+ },
+ "variant_jaccard": {
+  "eval-1000165~const": 0.9823,
+  "eval-1000165~rename": 1.0,
+  "eval-1000077~const": 0.9877,
+  "eval-1000077~rename": 1.0,
+  "eval-1000202~const": 0.9882,
+  "eval-1000202~rename": 1.0,
+  "eval-1000333~const": 0.9928,
+  "eval-1000333~rename": 1.0,
+  "eval-1000024~const": 0.9882,
+  "eval-1000024~rename": 1.0,
+  "eval-1000037~const": 0.9884,
+  "eval-1000037~rename": 1.0,
+  "eval-1000274~const": 0.988,
+  "eval-1000274~rename": 1.0,
+  "eval-1000048~const": 0.9836,
+  "eval-1000048~rename": 1.0,
+  "eval-1000187~const": 0.9879,
+  "eval-1000187~rename": 1.0,
+  "eval-1000298~const": 0.9844,
+  "eval-1000298~rename": 1.0
+ },
+ "pool_items": 10000,
+ "distinct_eval_sources": 2527,
+ "closest_pool_to_eval": [
+  {"pool_id": "train-100002005", "eval_id": "eval-1003000511", "jaccard": 0.7359},
+  {"pool_id": "train-100000823", "eval_id": "eval-1003000511", "jaccard": 0.7359},
+  {"pool_id": "train-100005611", "eval_id": "eval-1003000511", "jaccard": 0.7359},
+  {"pool_id": "train-200000011", "eval_id": "eval-1003000511", "jaccard": 0.7359},
+  {"pool_id": "train-200000904", "eval_id": "eval-1002000089", "jaccard": 0.7349}
+ ],
+ "pool_best_jaccard_quantiles": {"0.5": 0.3321, "0.9": 0.5064, "0.99": 0.6202, "1.0": 0.7359}
+}

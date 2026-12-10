@@ -1,0 +1,13 @@
+--max-model-len
+16384
+--enable-auto-tool-choice
+--tool-call-parser
+qwen3_xml
+--default-chat-template-kwargs
+{"enable_thinking":false}
+--tokenizer-mode
+hf
+--config-format
+hf
+--load-format
+hf

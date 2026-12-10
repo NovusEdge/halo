@@ -1,0 +1,9 @@
+{
+  "image_id": "sha256:ecaa1882108d841ed3b4d7a4dd8c584f06d007954eb6dd88e193c4977ed5f6da",
+  "dockerfile_sha256": "dc13ef70d0c3dd1e28b8d40db5572ff8300a846d75b3a290d6386cb43a779d24",
+  "built_from": "postluminal/docker/render.Dockerfile",
+  "status": "not published",
+  "client_image_variable": "POSTLUMINAL_CLIENT_IMAGE",
+  "no_install_smoke": "passed: with POSTLUMINAL_NO_INSTALL=1 in postluminal-render:dev (checkout mounted read-only), setup.json recorded apt_snapshot preinstalled, mesa 25.2.8-0ubuntu0.24.04.5, godot 4.7.2.stable.official.ed1daf0bf, setup_seconds 0; gen --split eval --seed 99 --count 4 kept 4 and gen.jsonl is byte-identical (cmp) to Task 9's from the Halo image",
+  "publish_route": "a GitHub Actions job in the public fork that builds docker/render.Dockerfile and pushes it to ghcr.io, named by digest; the box holds no GitHub token"
+}

@@ -1,0 +1,35 @@
+{
+  "ministral-3-8b": {
+    "provider": "mistral",
+    "model": "ministral-8b-2512",
+    "extra_body": {},
+    "max_tokens": 4096,
+    "usd_per_mtok_in": 0.15,
+    "usd_per_mtok_out": 0.15,
+    "why": "First choice: Mistral's own API lists ministral-8b-2512 (also -latest, 3b, 14b), the Dec 2025 Ministral 3 and not the 2410 model. Not a reasoning model, so no thinking switch. Price is the first-party rate OpenRouter shows for mistralai/ministral-8b-2512 (served only by Mistral); the models endpoint itself carries no price. Fallback: OpenRouter mistralai/ministral-8b-2512."
+  },
+  "qwen3.5-9b": {
+    "provider": "openrouter",
+    "model": "qwen/qwen3.5-9b",
+    "extra_body": {
+      "reasoning": {"enabled": false},
+      "provider": {"quantizations": ["bf16", "fp8"], "allow_fallbacks": false}
+    },
+    "max_tokens": 4096,
+    "usd_per_mtok_in": 0.17,
+    "usd_per_mtok_out": 0.25,
+    "why": "Nebius lists no Qwen3.5-9B (its Qwen/gpt-oss/ministral matches are only openai/gpt-oss-120b). OpenRouter lists bf16 hosts from $0.029/$0.043 (PrimeIntellect) to $0.17/$0.25 per Mtok, plus one fp8 (SiliconFlow) and one fp4 (Darkbloom, excluded by the quantization filter). The caps use the dearest allowed host, $0.17/$0.25, so the SpendGuard estimate cannot undercount whichever host serves."
+  },
+  "gpt-oss-20b": {
+    "provider": "openrouter",
+    "model": "openai/gpt-oss-20b",
+    "extra_body": {
+      "reasoning": {"effort": "low"},
+      "provider": {"quantizations": ["bf16"], "allow_fallbacks": false}
+    },
+    "max_tokens": 8192,
+    "usd_per_mtok_in": 0.03,
+    "usd_per_mtok_out": 0.14,
+    "why": "Nebius lists only gpt-oss-120b, not 20b. OpenRouter has DeepInfra at bf16 ($0.024/$0.112 and $0.03/$0.14 per Mtok); every other host is fp4/fp8/unknown. The release's own weights are MXFP4, so the bf16 pin is the full-precision reading of the brief; if a bf16-only pin finds no host at probe time, widen to [\"bf16\", \"fp4\"] (CoreWeave, Parasail serve the native format). Caps use $0.03/$0.14."
+  }
+}

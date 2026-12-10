@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "date": "2026-12-06",
+  "why_not_flagship": "gpt-6.2-astra ($8/$40) estimated $99.6 by the 300 x (1,500 in + 8,000 out) rule, over the $30 cap; the 6.2 generation has no mini, and sol is its cheaper general tier",
+  "prices_usd_per_mtok": {"in": 2.0, "out": 10.0, "source": "https://developers.openai.com/api/docs/models"},
+  "settings": {"attempts": 1, "prompt": "rulebook", "temperature": "not sent", "max_tokens": 16000},
+  "spend_usd_estimate": 3.49,
+  "tokens": {"prompt": 418485, "completion": 263195},
+  "finish_reasons": {"stop": 227},
+  "items": "the first 200 of fresh seed 1's scored items (work/eval/base-1/base-rulebook-s1/out/fresh-s1/items.jsonl, generator seed 1001) and all 27 of set 3",
+  "pass_at_1": {
+    "fresh-s1 first 200": {"n": 200, "pass": 200, "rate": 1.0},
+    "set3": {"n": 27, "pass": 26, "rate": 0.963, "failed": ["r-radiant-sugar-glass"]}
+  },
+  "failures": {"compile": 1},
+  "compile_share_of_failures": 1.0,
+  "fresh_worst_frame": {"psnr_min_db": 50.32, "psnr_median_db": 58.26, "share_within_min": 1.0},
+  "base_on_the_same_items": {
+    "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "fresh-s1 first 200": {"pass_at_1": 52, "both_pass": 52, "base_only": 0},
+    "set3": {"pass_at_1": 3}
+  },
+  "verdicts": "results/frontier.verdicts.jsonl"
+}

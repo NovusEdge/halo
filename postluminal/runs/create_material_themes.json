@@ -1,0 +1,2534 @@
+{
+  "themes": [
+    {
+      "theme": "Water",
+      "requests": [
+        "Create a rippling water material with gentle waves and shimmering reflections.",
+        "Generate a turbulent ocean surface with foamy crests and swirling eddies.",
+        "Design a clear flowing stream with sparkling highlights and soft caustics.",
+        "Make a deep blue water shader with slow rolling swells.",
+        "Build a rain-soaked puddle material with expanding circular ripples.",
+        "Produce a stylized water surface with animated cel-shaded wave bands.",
+        "Create a murky swamp water material with drifting ripples and bubbles.",
+        "Generate a tropical lagoon shader with moving sunlight refractions."
+      ]
+    },
+    {
+      "theme": "Lava",
+      "requests": [
+        "Create molten lava with flowing orange veins and dark cooling crust.",
+        "Generate a viscous lava shader with slowly pulsing glowing cracks.",
+        "Design a volcanic surface with drifting embers and bubbling magma.",
+        "Make a bright lava river with animated heat distortion.",
+        "Build a stylized lava material with chunky moving crust plates.",
+        "Produce a deep red magma shader with intermittent glowing eruptions.",
+        "Create a cooling lava flow with flickering fissures and smoke.",
+        "Generate an alien lava material with swirling green molten currents."
+      ]
+    },
+    {
+      "theme": "Frost",
+      "requests": [
+        "Create a frost material with slowly growing crystalline ice patterns.",
+        "Generate a frozen glass shader with shimmering moving frost veins.",
+        "Design a snowy ice surface with drifting sparkling frost particles.",
+        "Make a blue glacial material with pulsing frozen fractures.",
+        "Build a frosted metal shader with gradually spreading white crystals.",
+        "Produce a magical frost material with swirling icy mist.",
+        "Create thin ice with animated cracks and flickering frozen highlights.",
+        "Generate a stylized frost shader with crawling snowflake motifs."
+      ]
+    },
+    {
+      "theme": "Force Field",
+      "requests": [
+        "Create a translucent force field with traveling hexagonal energy pulses.",
+        "Generate a rippling blue barrier with animated impact waves.",
+        "Design a shimmering force field with flowing scanline distortions.",
+        "Make a spherical energy shield with rotating luminous grid lines.",
+        "Build a flickering force field with drifting electric arcs.",
+        "Produce a magical barrier with swirling runes and soft waves.",
+        "Create a red force field with pulsing cellular energy patterns.",
+        "Generate a transparent shield with moving refraction and edge glow."
+      ]
+    },
+    {
+      "theme": "Hologram",
+      "requests": [
+        "Create a cyan hologram material with scrolling scanlines and flicker.",
+        "Generate a translucent holographic shader with drifting digital noise.",
+        "Design a glitching hologram with animated color separation and static.",
+        "Make a wireframe hologram material with pulsing luminous vertices.",
+        "Build a holographic display with rotating data glyphs and bands.",
+        "Produce a soft hologram shader with shimmering vertical light sweeps.",
+        "Create a damaged hologram material with intermittent signal breakup.",
+        "Generate a rainbow hologram with flowing interference patterns."
+      ]
+    },
+    {
+      "theme": "Plasma",
+      "requests": [
+        "Create a plasma material with swirling violet electrical filaments.",
+        "Generate a glowing plasma shader with turbulent animated energy clouds.",
+        "Design a contained plasma surface with branching moving lightning.",
+        "Make a blue plasma material with pulsing bright magnetic arcs.",
+        "Build a stylized plasma shader with flowing neon ribbons.",
+        "Produce a solar plasma material with rolling incandescent loops.",
+        "Create a dark plasma shader with flickering green energy veins.",
+        "Generate a translucent plasma field with drifting sparkling particles."
+      ]
+    },
+    {
+      "theme": "Slime",
+      "requests": [
+        "Create a green slime material with wobbling ripples and rising bubbles.",
+        "Generate a glossy slime shader with slowly flowing translucent blobs.",
+        "Design a sticky slime surface with stretching animated drips.",
+        "Make a toxic slime material with pulsing glowing bubbles.",
+        "Build a cartoon slime shader with jiggling highlights and waves.",
+        "Produce a metallic slime material with undulating liquid reflections.",
+        "Create an alien slime shader with crawling bioluminescent spots.",
+        "Generate a clear slime material with moving refraction and foam."
+      ]
+    },
+    {
+      "theme": "Cloud",
+      "requests": [
+        "Create a volumetric cloud material with slowly billowing soft shapes.",
+        "Generate a storm cloud shader with rolling darkness and lightning flashes.",
+        "Design a wispy cloud surface with drifting translucent vapor.",
+        "Make a sunset cloud material with shifting warm luminous edges.",
+        "Build a stylized cloud shader with gently morphing puffy forms.",
+        "Produce a magical cloud material with swirling sparkling mist.",
+        "Create a low fog shader with flowing layered cloud wisps.",
+        "Generate an alien cloud material with pulsing colorful vapor."
+      ]
+    },
+    {
+      "theme": "Molten Metal",
+      "requests": [
+        "Create molten metal with flowing silver ripples and bright reflections.",
+        "Generate a liquid gold shader with slowly undulating glossy waves.",
+        "Design molten copper with moving orange heat and dark patches.",
+        "Make a liquid chrome material with animated distorted reflections.",
+        "Build a heavy molten metal shader with sluggish rolling currents.",
+        "Produce a glowing molten steel surface with drifting sparks.",
+        "Create an alien liquid metal shader with pulsing iridescent colors.",
+        "Generate a cooling molten metal material with shifting solid islands."
+      ]
+    },
+    {
+      "theme": "Bioluminescent Coral",
+      "requests": [
+        "Create glowing coral with gently pulsing blue bioluminescent polyps.",
+        "Generate a living coral shader with waving luminous tendrils.",
+        "Design bioluminescent coral with traveling pink light patterns.",
+        "Make a deep-sea coral material with flickering green spots.",
+        "Build a stylized coral shader with breathing neon colors.",
+        "Produce an alien coral surface with crawling glowing veins.",
+        "Create a reef material with shimmering animated bioluminescent tips.",
+        "Generate a soft coral shader with slowly flowing underwater illumination."
+      ]
+    },
+    {
+      "theme": "Molten Glass",
+      "requests": [
+        "Create a molten glass surface with slow swirling amber currents.",
+        "Make transparent molten glass with moving heat ripples and bright edges.",
+        "Generate molten glass flowing in thick, glossy orange folds.",
+        "Show molten glass with drifting bubbles and glowing internal streaks.",
+        "Build a molten glass material with pulsing furnace-hot highlights.",
+        "Create cooling molten glass with moving cracks and soft orange cores.",
+        "Make iridescent molten glass with continuously shifting liquid reflections.",
+        "Generate dark molten glass with slow red veins beneath the surface."
+      ]
+    },
+    {
+      "theme": "Aurora",
+      "requests": [
+        "Create an aurora material with flowing green and violet ribbons.",
+        "Make a translucent aurora surface with softly drifting luminous bands.",
+        "Generate an aurora shader with pulsing cyan waves and sparkling edges.",
+        "Show a dark aurora material with slow magenta curtains of light.",
+        "Build an aurora surface with shimmering colors that continuously change.",
+        "Create a bright aurora veil with rippling folds and moving stars.",
+        "Make a subtle aurora material with gentle teal light sweeping across.",
+        "Generate a turbulent aurora with fast color waves and glowing trails."
+      ]
+    },
+    {
+      "theme": "Oil Slick",
+      "requests": [
+        "Create an oil slick material with slowly drifting rainbow reflections.",
+        "Make a glossy oil slick with moving purple and green swirls.",
+        "Generate a thin oil film with continuously shifting iridescent bands.",
+        "Show a dark oil slick with flowing metallic rainbow highlights.",
+        "Build an oil slick surface with ripples that distort its colors.",
+        "Create viscous oil with slow marbled patterns and changing sheen.",
+        "Make a puddle-like oil material with animated concentric color rings.",
+        "Generate an oil slick with turbulent rainbow streaks and black patches."
+      ]
+    },
+    {
+      "theme": "Sandstorm",
+      "requests": [
+        "Create a sandstorm material with dense grains streaming sideways.",
+        "Make a golden sandstorm surface with rolling waves of dust.",
+        "Generate a dark sandstorm with fast swirling particles and flashes.",
+        "Show a layered sandstorm with slow dunes drifting through haze.",
+        "Build a sandstorm material with turbulent eddies and flying grit.",
+        "Create a red desert storm with pulsing clouds of moving sand.",
+        "Make a translucent sandstorm veil with streaks racing across it.",
+        "Generate a sandstorm with intermittent gusts revealing a rough surface."
+      ]
+    },
+    {
+      "theme": "Swamp Gas",
+      "requests": [
+        "Create swamp gas with slow green wisps curling above the surface.",
+        "Make toxic swamp gas with pulsing yellow clouds and drifting bubbles.",
+        "Generate murky swamp gas with rolling fog and faint moving sparks.",
+        "Show dense swamp gas with oily vapor swirling in layers.",
+        "Build a swamp gas material with breathing patches of luminous mist.",
+        "Create thin swamp gas with ghostly tendrils rising and fading.",
+        "Make brown-green swamp gas with turbulent fumes and floating specks.",
+        "Generate swamp gas that slowly gathers into glowing rolling billows."
+      ]
+    },
+    {
+      "theme": "Living Wood",
+      "requests": [
+        "Create living wood with growth rings slowly expanding and contracting.",
+        "Make living bark with glowing sap flowing through deep grooves.",
+        "Generate living wood whose grain continuously twists like gentle currents.",
+        "Show ancient living wood with small sprouts emerging and receding.",
+        "Build a living wood surface with knots that slowly open and close.",
+        "Create dark living timber with green veins pulsing beneath bark.",
+        "Make living wood with creeping moss and slowly shifting fibers.",
+        "Generate polished living wood with warm light traveling along its grain."
+      ]
+    },
+    {
+      "theme": "Rusting Metal",
+      "requests": [
+        "Create rusting metal with orange corrosion slowly spreading across steel.",
+        "Make wet rusted metal with dark streaks running down its surface.",
+        "Generate metal where rust flakes gradually darken and break away.",
+        "Show painted metal with rust creeping outward from moving scratches.",
+        "Build rusting iron with pulsing orange patches and drifting particles.",
+        "Create corroded copper with green oxidation slowly overtaking shiny areas.",
+        "Make old metal with rust patterns bubbling and changing over time.",
+        "Generate brushed steel with animated rust veins and glistening moisture."
+      ]
+    },
+    {
+      "theme": "Soap Bubble",
+      "requests": [
+        "Create a soap bubble material with flowing rainbow surface bands.",
+        "Make a thin soap film with gentle ripples and shifting colors.",
+        "Generate a soap bubble with swirling pink and blue reflections.",
+        "Show a delicate bubble surface with moving highlights and transparent patches.",
+        "Build a soap film with colors stretching as waves travel across.",
+        "Create an iridescent bubble with tiny droplets drifting over its surface.",
+        "Make a soap bubble with pulsing thickness and shimmering rainbow edges.",
+        "Generate a turbulent soap film with bright swirls continuously colliding."
+      ]
+    },
+    {
+      "theme": "Embers",
+      "requests": [
+        "Create an ember material with glowing cracks that slowly brighten.",
+        "Make blackened embers with orange sparks drifting across the surface.",
+        "Generate pulsing embers with red heat traveling through charcoal.",
+        "Show dying embers with intermittent flickers and fading golden veins.",
+        "Build a bed of embers with waves of heat passing through.",
+        "Create bright embers with tiny fragments lifting and glowing briefly.",
+        "Make blue-hot embers with animated white cores and dark crust.",
+        "Generate embers with glowing patches that spread, cool, and reignite."
+      ]
+    },
+    {
+      "theme": "Mercury",
+      "requests": [
+        "Create liquid mercury with slow rolling waves and mirror reflections.",
+        "Make mercury with small metallic droplets merging across the surface.",
+        "Generate rippling mercury with bright highlights circling dark valleys.",
+        "Show heavy mercury forming moving bulges and smooth silver folds.",
+        "Build mercury with concentric ripples continuously spreading and fading.",
+        "Create turbulent mercury with quicksilver currents beneath a glossy skin.",
+        "Make mercury with vibrating beads that drift and combine together.",
+        "Generate liquid mercury with slow tidal surges and distorted reflections."
+      ]
+    },
+    {
+      "theme": "Obsidian",
+      "requests": [
+        "Create a black obsidian surface with slowly pulsing orange cracks.",
+        "Make glossy obsidian with drifting violet reflections and subtle heat shimmer.",
+        "Generate fractured obsidian whose glowing fissures widen and fade over time.",
+        "Build a polished obsidian monolith with animated silver veins crawling across it.",
+        "Design wet obsidian with rippling highlights and slow flowing dark reflections.",
+        "Create volcanic obsidian with embers moving beneath its glassy surface.",
+        "Make chipped obsidian edges flicker with animated cold blue light.",
+        "Generate obsidian scales that subtly shift and reveal moving red cracks."
+      ]
+    },
+    {
+      "theme": "Porcelain",
+      "requests": [
+        "Create white porcelain with slowly traveling blue ink patterns.",
+        "Make cracked porcelain where golden repair lines gently pulse.",
+        "Generate glazed porcelain with soft reflections drifting across curved surfaces.",
+        "Build translucent porcelain that glows and breathes with warm interior light.",
+        "Design porcelain tiles with animated floral patterns blooming and fading.",
+        "Create aged porcelain with stains slowly spreading beneath the glaze.",
+        "Make delicate porcelain shimmer with moving rainbow iridescence.",
+        "Generate porcelain with fine cracks gradually branching before softly healing."
+      ]
+    },
+    {
+      "theme": "Velvet",
+      "requests": [
+        "Create deep red velvet with animated fibers catching moving light.",
+        "Make black velvet ripple gently like fabric in slow wind.",
+        "Generate crushed velvet whose highlights shift as surface waves travel.",
+        "Build velvet with drifting silver dust settling into its fibers.",
+        "Design blue velvet with subtle animated nap changes and soft sheen.",
+        "Create velvet curtains with slow folds continuously rolling through the material.",
+        "Make purple velvet sparkle with tiny lights appearing and disappearing.",
+        "Generate worn velvet where darker patches slowly spread and recede."
+      ]
+    },
+    {
+      "theme": "Bark",
+      "requests": [
+        "Create rough bark with slow sap trails glowing between ridges.",
+        "Make ancient bark breathe with subtle expanding and contracting grooves.",
+        " Generate mossy bark where moss gradually creeps across the surface.",
+        "Build charred bark with orange heat pulsing under blackened cracks.",
+        "Design wet bark with rainwater streaming through animated crevices.",
+        "Create birch bark with peeling layers gently lifting and settling.",
+        "Make bark ridges slowly shift like tectonic plates.",
+        "Generate dark bark with tiny insects of light crawling underneath."
+      ]
+    },
+    {
+      "theme": "Mycelium",
+      "requests": [
+        "Create white mycelium threads growing and branching across a surface.",
+        "Make glowing mycelium pulse in waves through a dark network.",
+        "Generate fuzzy mycelium with spores drifting from animated tips.",
+        "Build dense mycelium that slowly contracts like breathing tissue.",
+        "Design blue mycelium with light traveling along branching filaments.",
+        "Create mycelium spreading over stone while older strands fade away.",
+        "Make wet mycelium glisten with droplets moving along its threads.",
+        "Generate mycelium forming shifting patterns beneath a translucent skin."
+      ]
+    },
+    {
+      "theme": "Static",
+      "requests": [
+        "Create television static with animated grayscale noise and rolling bands.",
+        "Make colorful static flicker across a smooth reflective surface.",
+        "Generate static with intermittent horizontal tears and signal distortion.",
+        "Build electric static where bright pixels crawl and cluster together.",
+        "Design monochrome static that occasionally forms fleeting geometric patterns.",
+        "Create dense static with pulsing scanlines and drifting interference.",
+        "Make static fade between sharp noise and soft blurry snow.",
+        "Generate red static with random sparks jumping across the surface."
+      ]
+    },
+    {
+      "theme": "Ink",
+      "requests": [
+        "Create black ink slowly blooming through a clear surface.",
+        "Make liquid ink form swirling calligraphic shapes that continuously dissolve.",
+        "Generate glossy ink with reflective ripples spreading from moving points.",
+        "Build blue ink with darker tendrils branching and curling over time.",
+        "Design ink clouds that collide and blend into shifting gradients.",
+        "Create metallic ink with silver highlights flowing through black currents.",
+        "Make ink droplets crawl upward and merge into animated pools.",
+        "Generate translucent ink with slow marbled patterns folding into themselves."
+      ]
+    },
+    {
+      "theme": "Nacre",
+      "requests": [
+        "Create nacre with rainbow colors drifting across layered pearl surfaces.",
+        "Make mother of pearl shimmer with slow waves of iridescence.",
+        "Generate nacre whose thin layers reveal moving bands of color.",
+        "Build polished nacre with soft clouds sliding beneath its surface.",
+        "Design dark nacre with green and purple highlights continuously swirling.",
+        "Create cracked nacre with luminous color traveling along each fracture.",
+        "Make nacre tiles ripple with subtle changes in pearlescent orientation.",
+        "Generate translucent nacre with warm and cool tones slowly alternating."
+      ]
+    },
+    {
+      "theme": "Solar Flare",
+      "requests": [
+        "Create a solar flare surface with bright arcs rising and falling.",
+        "Make turbulent solar plasma with looping prominences and shifting hotspots.",
+        "Generate orange solar material with white flares erupting and fading.",
+        "Build a roiling solar surface with magnetic streams curling overhead.",
+        "Design solar flare ribbons that twist and pulse with intense light.",
+        "Create a dark solar patch surrounded by animated golden eruptions.",
+        "Make solar filaments stretch, snap, and reform in slow motion.",
+        "Generate layered solar fire with waves of heat rolling outward."
+      ]
+    },
+    {
+      "theme": "Tar",
+      "requests": [
+        "Create a viscous black tar surface with slow bulging bubbles that pop.",
+        "Show thick tar flowing down a slope with a glossy wet sheen.",
+        "Make a tar pit with rippling skin and occasional sticky tendrils.",
+        "Animate tar swirling around a rock with heavy delayed motion.",
+        "Build a tar material that stretches into strands when disturbed.",
+        "Render a tar pool with heat shimmer and sluggish rolling waves.",
+        "Create tar with rainbow reflections sliding across its sticky surface.",
+        "Show tar creeping upward in pulses as if breathing slowly."
+      ]
+    },
+    {
+      "theme": "Acid",
+      "requests": [
+        "Create a glowing green acid pool with fizzing bubbles and drifting vapor.",
+        "Show acid rippling in a vat while its surface eats at foam.",
+        "Make translucent acid dripping down metal with animated corrosion trails.",
+        "Animate acid swirling with bright caustics and rising sparks.",
+        "Build an acid material that pulses with toxic light and rolling waves.",
+        "Render acid splashing in slow motion with evaporating droplets.",
+        "Create acid with a boiling skin that constantly reforms and pops.",
+        "Show acid flowing through a channel with smoky wisps above it."
+      ]
+    },
+    {
+      "theme": "Mud",
+      "requests": [
+        "Create wet mud with slow ripples and bubbles bursting softly.",
+        "Show thick mud sliding down a bank with glossy clumps.",
+        "Make a mud material that cracks then rehydrates in looping motion.",
+        "Animate mud churning around footprints that gradually fill in.",
+        "Build a swampy mud surface with rolling lumps and watery highlights.",
+        "Render mud flowing like a heavy liquid with sticky waves.",
+        "Create mud with rain dimples that appear and fade over time.",
+        "Show mud bubbling with gas and subtle steaming patches."
+      ]
+    },
+    {
+      "theme": "Blood",
+      "requests": [
+        "Create dark blood with slow viscous ripples and wet highlights.",
+        "Show blood flowing in a thin stream with pulsing thickness.",
+        "Make a blood pool that gently swirls as if stirred unseen.",
+        "Animate blood dripping down glass with branching trails.",
+        "Build a coagulating blood material where a skin forms and breaks.",
+        "Render blood with subtle waves and floating reflective flecks.",
+        "Create blood creeping across a surface in rhythmic surges.",
+        "Show blood bubbling slightly with a glossy clotting texture."
+      ]
+    },
+    {
+      "theme": "Honey",
+      "requests": [
+        "Create golden honey flowing slowly with thick folding ribbons.",
+        "Show honey dripping from a ledge with stretching animated strands.",
+        "Make honey swirl in a jar with sparkling trapped bubbles.",
+        "Animate honey spreading across toast with glossy creeping edges.",
+        "Build a honey material with gentle waves and warm internal glow.",
+        "Render honey pouring in a coil that continuously loops.",
+        "Create honey with slow rising bubbles and amber refraction.",
+        "Show honey rippling around a dipper with sticky delayed motion."
+      ]
+    },
+    {
+      "theme": "Magnetic Fluid",
+      "requests": [
+        "Create ferrofluid spikes that rise and fall with a moving field.",
+        "Show magnetic fluid forming rippling cones across a dark pool.",
+        "Make ferrofluid crawl toward a magnet with animated branching peaks.",
+        "Animate magnetic fluid swirling into sharp rotating ridges.",
+        "Build a ferrofluid surface that pulses between smooth and spiky.",
+        "Render magnetic fluid climbing a pillar in flowing metallic tendrils.",
+        "Create ferrofluid with traveling waves that align into patterns.",
+        "Show magnetic fluid splitting into droplets that reconnect smoothly."
+      ]
+    },
+    {
+      "theme": "Crystalline Growth",
+      "requests": [
+        "Create crystals growing across a surface with shimmering facets.",
+        "Show translucent crystals branching outward while light travels inside.",
+        "Make a crystal material that continuously forms and dissolves sharp clusters.",
+        "Animate crystal spikes emerging in waves with sparkling reflections.",
+        "Build growing crystals with internal color bands that slowly shift.",
+        "Render crystalline growth creeping over rock with glittering edges.",
+        "Create crystals that pulse and rotate their facets over time.",
+        "Show frostlike crystals spreading in fractal patterns without using frost."
+      ]
+    },
+    {
+      "theme": "Smoke",
+      "requests": [
+        "Create volumetric smoke curling upward with soft rolling eddies.",
+        "Show dense smoke flowing across the ground and swirling around obstacles.",
+        "Make colored smoke billow gently with animated internal shadows.",
+        "Animate smoke forming rings that drift and dissipate.",
+        "Build a smoke material with wisps continuously stretching and folding.",
+        "Render smoke pulsing from vents with turbulent layered motion.",
+        "Create smoke that swirls into a slow vortex then unravels.",
+        "Show smoke rippling like fabric while fading at the edges."
+      ]
+    },
+    {
+      "theme": "Lightning",
+      "requests": [
+        "Create branching lightning crawling across a surface with flickering glow.",
+        "Show lightning arcs jumping between points with animated afterimages.",
+        "Make a material of electric bolts that continuously split and reconnect.",
+        "Animate lightning racing through cracks with pulsing white cores.",
+        "Build a stormy surface where lightning ripples outward in waves.",
+        "Render blue lightning swirling into a cage of moving filaments.",
+        "Create lightning that travels along edges with crackling sparks.",
+        "Show lightning veins surging beneath a dark translucent skin."
+      ]
+    },
+    {
+      "theme": "Jelly",
+      "requests": [
+        "Create translucent jelly that wobbles continuously with soft ripples.",
+        "Show colorful jelly jiggling while embedded fruit drifts slightly.",
+        "Make a jelly material with traveling waves and glossy highlights.",
+        "Animate jelly stretching and bouncing back in a slow loop.",
+        "Build jelly with internal bubbles that rise and deform the surface.",
+        "Render jelly quivering under invisible impacts with damped motion.",
+        "Create layered jelly where colors swirl gently inside.",
+        "Show jelly flowing slowly over edges with elastic sagging."
+      ]
+    },
+    {
+      "theme": "Liquid Chrome",
+      "requests": [
+        "Create a rippling liquid chrome surface with slowly shifting metallic reflections.",
+        "Make liquid chrome crawl across a sphere in thick flowing waves.",
+        "Generate liquid chrome with animated ripples and sharp moving highlights.",
+        "Build a liquid chrome puddle that continuously swirls and reforms.",
+        "Show liquid chrome stretching into animated droplets along a curved surface.",
+        "Create liquid chrome with slow viscous folds and traveling reflections.",
+        "Make a liquid chrome coating pulse and flow around sharp edges.",
+        "Generate liquid chrome waves that ripple outward from moving contact points."
+      ]
+    },
+    {
+      "theme": "Iridescent Fabric",
+      "requests": [
+        "Create iridescent fabric that ripples gently with shifting rainbow highlights.",
+        "Make a silk sheet flutter while its colors change with movement.",
+        "Generate flowing fabric with animated pearlescent bands across the folds.",
+        "Build an iridescent cloth surface with slow traveling waves.",
+        "Show shimmering fabric twisting in a continuous soft current.",
+        "Create layered fabric whose colors drift as the folds move.",
+        "Make iridescent ribbons undulate with smooth animated reflections.",
+        "Generate a fabric membrane pulsing with subtle color shifts and ripples."
+      ]
+    },
+    {
+      "theme": "Cracked Ice",
+      "requests": [
+        "Create cracked ice with fractures slowly spreading beneath the surface.",
+        "Make translucent ice shift while internal cracks pulse with cold light.",
+        "Generate an ice sheet with moving refractions and growing fissures.",
+        "Build cracked ice where frozen layers subtly grind and separate.",
+        "Show ice with drifting bubbles and slowly branching surface cracks.",
+        "Create dark ice with animated fractures traveling across its surface.",
+        "Make a frozen shell flex while cracks illuminate and fade.",
+        "Generate layered ice with sliding shards and moving internal reflections."
+      ]
+    },
+    {
+      "theme": "Neon Circuitry",
+      "requests": [
+        "Create neon circuitry with luminous signals racing through branching traces.",
+        "Make circuit patterns pulse sequentially across a dark metallic surface.",
+        "Generate animated circuitry where glowing paths reroute over time.",
+        "Build a circuit board material with traveling data pulses and flickers.",
+        "Show neon traces growing and fading across a smooth black panel.",
+        "Create circuitry with scanning lights and intermittent electrical surges.",
+        "Make glowing circuit lines flow around edges like moving current.",
+        "Generate a cybernetic surface with shifting traces and rhythmic pulses."
+      ]
+    },
+    {
+      "theme": "Black Sand",
+      "requests": [
+        "Create black sand with fine grains streaming across a rippling surface.",
+        "Make dark sand dunes slowly migrate under a steady invisible wind.",
+        "Generate black sand flowing upward in twisting animated streams.",
+        "Build a sandy surface with sparkling grains sliding through shallow waves.",
+        "Show black sand gathering into swirling patterns before dispersing again.",
+        "Create coarse black grains cascading continuously down a curved shell.",
+        "Make magnetic-looking black sand ripple into moving ridges and valleys.",
+        "Generate a dark granular material with drifting eddies and falling grains."
+      ]
+    },
+    {
+      "theme": "Spectral Mist",
+      "requests": [
+        "Create spectral mist curling slowly through a translucent ghostly surface.",
+        "Make pale mist swirl around a figure with drifting luminous wisps.",
+        "Generate layered fog that continuously folds into faint spectral shapes.",
+        "Build a misty membrane with traveling waves and softly glowing trails.",
+        "Show spectral vapor flowing downward like an invisible waterfall.",
+        "Create greenish mist that pulses and coils around surface details.",
+        "Make ghostly fog stream from cracks and dissolve into moving curls.",
+        "Generate a translucent mist material with slow turbulent motion throughout."
+      ]
+    },
+    {
+      "theme": "Living Stone",
+      "requests": [
+        "Create living stone with cracks that slowly open and close.",
+        "Make a rocky surface breathe through subtle rhythmic swelling.",
+        "Generate stone plates that grind together while glowing veins migrate.",
+        "Build ancient stone with moss-like patterns creeping across its surface.",
+        "Show a stone shell pulsing as mineral seams shift underneath.",
+        "Create living rock with slow fractures that heal behind moving waves.",
+        "Make carved stone ripple softly as though it were flexible.",
+        "Generate a rocky material with crawling veins and gradual surface deformation."
+      ]
+    },
+    {
+      "theme": "Digital Glitch",
+      "requests": [
+        "Create a digital glitch surface with blocks constantly shifting and flickering.",
+        "Make pixelated bands tear across an object in rapid animated bursts.",
+        "Generate a material where colors separate and fragments briefly displace.",
+        "Build a corrupted screen surface with rolling scanlines and jittering tiles.",
+        "Show geometric patches flickering between clean and heavily distorted states.",
+        "Create a glitch coating with intermittent horizontal slices sliding sideways.",
+        "Make digital noise crawl across the surface in rhythmic waves.",
+        "Generate a fragmented material with moving pixels and pulsing color errors."
+      ]
+    },
+    {
+      "theme": "Dragon Scales",
+      "requests": [
+        "Create dragon scales that flex and shimmer in overlapping waves.",
+        "Make armored scales subtly lift as a slow pulse travels beneath.",
+        "Generate iridescent dragon scales with moving highlights across each plate.",
+        "Build dark scales that ripple and tighten around a curved body.",
+        "Show crimson scales shifting while fiery light moves between their gaps.",
+        "Create dragon scales with sequential plate movements from base to tip.",
+        "Make metallic scales undulate like a living protective shell.",
+        "Generate layered scales whose colors drift as the surface slowly breathes."
+      ]
+    },
+    {
+      "theme": "Cosmic Dust",
+      "requests": [
+        "Create cosmic dust swirling slowly around a dark translucent surface.",
+        "Make tiny stars drift through a cloudy violet material in motion.",
+        "Generate a nebulous coating with sparkling particles orbiting softly.",
+        "Build cosmic dust streams that spiral and fade across a sphere.",
+        "Show shimmering dust gathering into rotating galaxies on a flat panel.",
+        "Create a deep space material with drifting grains and pulsing starlight.",
+        "Make colorful cosmic particles flow along invisible magnetic currents.",
+        "Generate a dusty celestial surface with slow turbulence and twinkling motion."
+      ]
+    },
+    {
+      "theme": "Bubbling Mud",
+      "requests": [
+        "Create bubbling mud with thick surface ripples and popping gas pockets.",
+        "Generate viscous mud that slowly churns and oozes across the ground.",
+        "Make swampy mud with rising bubbles and shifting wet highlights.",
+        "Design animated mud that swirls gently around submerged stones.",
+        "Produce sticky mud with slow flowing streaks and glistening patches.",
+        "Simulate heavy mud that heaves and settles with soft splashes.",
+        "Build dark mud with rolling waves and intermittent bubble bursts.",
+        "Create muddy terrain that continuously shifts and drips down slopes."
+      ]
+    },
+    {
+      "theme": "Shifting Sand",
+      "requests": [
+        "Create fine sand that streams and cascades in gentle dunes.",
+        "Generate animated sand with wind-driven ripples and drifting grains.",
+        "Make desert sand that slowly swirls into small vortices.",
+        "Design flowing sand that pours smoothly over rocky edges.",
+        "Produce golden sand with shimmering waves moving across the surface.",
+        "Simulate loose sand that shifts and settles around moving objects.",
+        "Build animated sand with sparkling particles carried by gusts.",
+        "Create soft sand that continuously reshapes into rolling patterns."
+      ]
+    },
+    {
+      "theme": "Glowing Gel",
+      "requests": [
+        "Create translucent gel that jiggles and pulses with inner light.",
+        "Generate soft gel with slow ripples and glowing inclusions.",
+        "Make elastic gel that wobbles and stretches with luminous veins.",
+        "Design shimmering gel that flows gently while emitting colored glows.",
+        "Produce viscous gel with moving bubbles and radiant highlights.",
+        "Simulate glowing gel that undulates and refracts shifting light.",
+        "Build squishy gel that deforms smoothly with pulsating brightness.",
+        "Create luminous gel that slowly oozes and sparkles internally."
+      ]
+    },
+    {
+      "theme": "Rippling Silk",
+      "requests": [
+        "Create silk fabric that ripples softly with flowing highlights.",
+        "Generate animated silk with gentle waves and shimmering folds.",
+        "Make luxurious silk that flutters and drapes in slow motion.",
+        "Design smooth silk with moving sheen and delicate wrinkles.",
+        "Produce glossy silk that undulates like a calm liquid surface.",
+        "Simulate lightweight silk that sways and twists in a breeze.",
+        "Build flowing silk with continuous ripples and soft reflections.",
+        "Create elegant silk that billows gently with animated texture."
+      ]
+    },
+    {
+      "theme": "Crackling Ice",
+      "requests": [
+        "Create ice that slowly fractures with spreading glowing cracks.",
+        "Generate frozen surface with shifting frost and subtle creaking motion.",
+        "Make translucent ice that flexes and splinters over time.",
+        "Design crystalline ice with moving internal fractures and reflections.",
+        "Produce brittle ice that gradually cracks and reforms in cycles.",
+        "Simulate icy material with drifting mist and expanding fissures.",
+        "Build cold ice that shimmers while tiny cracks propagate.",
+        "Create animated ice with slow melting drips and crackling veins."
+      ]
+    },
+    {
+      "theme": "Pulsing Flesh",
+      "requests": [
+        "Create organic flesh that pulsates with rhythmic subsurface movement.",
+        "Generate living tissue with slow ripples and shifting veins.",
+        "Make wet flesh that contracts and expands with soft motion.",
+        "Design fleshy material with animated pores and flowing highlights.",
+        "Produce warm tissue that gently throbs and glistens.",
+        "Simulate soft flesh with crawling textures and subtle deformations.",
+        "Build organic surface that breathes and undulates continuously.",
+        "Create moist flesh with moving wrinkles and pulsing coloration."
+      ]
+    },
+    {
+      "theme": "Flowing Ink",
+      "requests": [
+        "Create dark ink that blooms and swirls through clear liquid.",
+        "Generate animated ink with branching tendrils and drifting clouds.",
+        "Make glossy ink that flows smoothly and forms shifting patterns.",
+        "Design liquid ink that drips and spreads with organic motion.",
+        "Produce black ink with slow vortices and shimmering edges.",
+        "Simulate thick ink that creeps across surfaces in waves.",
+        "Build swirling ink with evolving marbled textures and trails.",
+        "Create fluid ink that continuously twists and disperses."
+      ]
+    },
+    {
+      "theme": "Sparkling Dust",
+      "requests": [
+        "Create fine dust that floats and sparkles in drifting currents.",
+        "Generate shimmering dust with slow swirling particle motion.",
+        "Make magical dust that rises and falls with gentle pulses.",
+        "Design glittering dust that streams through beams of light.",
+        "Produce soft dust clouds that billow and disperse gradually.",
+        "Simulate glowing dust that orbits and settles over surfaces.",
+        "Build animated dust with twinkling specks and flowing trails.",
+        "Create airborne dust that continuously drifts and shimmers."
+      ]
+    },
+    {
+      "theme": "Melting Wax",
+      "requests": [
+        "Create soft wax that slowly melts and drips down edges.",
+        "Generate warm wax with flowing rivulets and glossy surfaces.",
+        "Make thick wax that sags and reshapes under gentle heat.",
+        "Design translucent wax with moving bubbles and liquid trails.",
+        "Produce candle wax that continuously pools and solidifies.",
+        "Simulate melting wax with slow ripples and drooping forms.",
+        "Build waxy material that oozes and stretches over time.",
+        "Create animated wax with shimmering drips and soft deformation."
+      ]
+    },
+    {
+      "theme": "Whispering Mist",
+      "requests": [
+        "Create thin mist that curls and drifts through the air.",
+        "Generate soft mist with slow rolling waves and fading wisps.",
+        "Make glowing mist that swirls gently around solid objects.",
+        "Design layered mist that flows horizontally with subtle pulses.",
+        "Produce cool mist that thickens and thins over time.",
+        "Simulate drifting mist with animated tendrils and soft turbulence.",
+        "Build mysterious mist that continuously twists and disperses.",
+        "Create low mist that creeps across the ground in waves."
+      ]
+    },
+    {
+      "theme": "Living Marble",
+      "requests": [
+        "Animate deep emerald veins crawling through polished white marble",
+        "Create a marble surface where gold fractures slowly heal and reopen",
+        "Show black marble with cloudy mineral layers drifting beneath its gloss",
+        "Make rose marble veins pulse softly like slow underground currents",
+        "Build translucent marble with luminous veins migrating across the stone",
+        "Animate blue-gray marble swirls circulating beneath a wet reflective finish",
+        "Create cracked marble whose glowing seams travel toward its edges",
+        "Show marble patterns gradually blooming into branching mineral formations"
+      ]
+    },
+    {
+      "theme": "Stained Glass",
+      "requests": [
+        "Animate colored light flowing between leaded stained glass panels",
+        "Make stained glass colors ripple as sunlight passes across them",
+        "Create ruby glass panes with bright caustics drifting over their surfaces",
+        "Show cobalt stained glass slowly cycling through violet and cyan",
+        "Build fractured stained glass whose glowing cracks wander between pieces",
+        "Animate amber glass segments brightening sequentially around a geometric mosaic",
+        "Make translucent floral glass patterns sway like plants in wind",
+        "Create stained glass with liquid pigments circulating inside each pane"
+      ]
+    },
+    {
+      "theme": "Brushed Titanium",
+      "requests": [
+        "Animate fine machining lines shimmering across brushed titanium armor",
+        "Create titanium with rainbow heat stains slowly spreading from welds",
+        "Make brushed titanium reflections slide smoothly over curved panels",
+        "Show blue oxidation waves traveling across a titanium turbine shell",
+        "Build titanium whose directional grain gradually rotates under moving light",
+        "Animate tiny scratches appearing and fading across polished titanium",
+        "Create warm bronze discoloration creeping over cool brushed titanium",
+        "Make titanium panels ripple subtly while retaining a metallic finish"
+      ]
+    },
+    {
+      "theme": "Woven Carbon Fiber",
+      "requests": [
+        "Animate glossy highlights traveling across woven carbon fiber strands",
+        "Create carbon fiber with cyan energy pulsing beneath its weave",
+        "Make individual carbon filaments flex in a slow rhythmic wave",
+        "Show resin-coated carbon fiber with reflections flowing over curves",
+        "Build carbon fiber whose weave tightens and relaxes like breathing",
+        "Animate golden threads illuminating sequentially through black carbon fabric",
+        "Create damaged carbon fiber with sparks running along exposed strands",
+        "Make carbon fiber shift between matte and glossy in moving bands"
+      ]
+    },
+    {
+      "theme": "Opal",
+      "requests": [
+        "Animate rainbow fire drifting through a translucent white opal",
+        "Create black opal with electric blue flashes moving beneath its surface",
+        "Make opal color patches bloom and dissolve as the object rotates",
+        "Show milky opal with green and magenta veins slowly circulating",
+        "Build opal whose internal iridescence ripples like liquid light",
+        "Animate tiny spectral sparks wandering through a polished opal cabochon",
+        "Create cracked opal with luminous color leaking along its fractures",
+        "Make layered opal bands shimmer in a continuous traveling sequence"
+      ]
+    },
+    {
+      "theme": "Jellyfish Membrane",
+      "requests": [
+        "Animate a translucent jellyfish membrane contracting in gentle pulses",
+        "Create soft membrane with glowing organs drifting beneath its skin",
+        "Make rainbow iridescence ripple across a trembling gelatinous surface",
+        "Show transparent membrane deforming around slow internal currents",
+        "Build jellyfish skin with bioluminescent dots traveling toward its rim",
+        "Animate delicate membrane wrinkles spreading after each soft contraction",
+        " Create pink gelatinous membrane with cyan waves beneath its surface",
+        "Make thin transparent membrane flutter while maintaining a wet sheen"
+      ]
+    },
+    {
+      "theme": "Volcanic Ash",
+      "requests": [
+        "Animate gray ash flakes tumbling across a dark porous surface",
+        "Create volcanic ash with dull red embers glowing beneath drifting layers",
+        "Make wind carve moving ripples through a deep ash deposit",
+        "Show fine ash streaming off jagged rock in turbulent gusts",
+        "Build wet volcanic ash slowly drying into shifting pale patches",
+        "Animate glowing cinders circulating within a cloud of heavy ash",
+        "Create ash dunes whose crests continuously crumble and reform",
+        "Make black ash swirl into vortices before settling over stone"
+      ]
+    },
+    {
+      "theme": "Copper Patina",
+      "requests": [
+        "Animate turquoise patina spreading across a polished copper surface",
+        "Create copper with green corrosion creeping outward from engraved lines",
+        "Make rain wash dark trails through oxidized copper plating",
+        "Show copper patina flaking away to reveal bright moving highlights",
+        "Build layered copper oxidation cycling through brown green and blue",
+        "Animate salty moisture beads accelerating corrosion across copper sheets",
+        "Create verdigris patterns branching slowly over a copper statue",
+        "Make polished copper islands shrink as patina consumes their edges"
+      ]
+    },
+    {
+      "theme": "Moonlit Spider Silk",
+      "requests": [
+        "Animate silver spider silk trembling under a gentle night breeze",
+        "Create dew drops sliding along glowing moonlit silk strands",
+        "Make a spider web ripple outward from a moving central point",
+        "Show silk threads catching traveling blue highlights in darkness",
+        "Build layered webs whose fine strands sway at different speeds",
+        "Animate broken spider silk curling and drifting through moonlight",
+        "Create iridescent dew pulsing softly along a vibrating web",
+        "Make moonlit silk tighten and slacken in slow rhythmic waves"
+      ]
+    },
+    {
+      "theme": "Petrified Lightning",
+      "requests": [
+        "Animate white energy crawling through branching glassy lightning scars",
+        "Create fulgurite with blue sparks traveling along its rough exterior",
+        "Make petrified lightning flicker internally beneath sandy translucent crust",
+        "Show violet electrical veins pulsing through a jagged mineral branch",
+        "Build fulgurite whose glowing tips gradually extend and retract",
+        "Animate heat shimmering around a smoking petrified lightning formation",
+        "Create golden charge racing between connected glassy lightning tubes",
+        "Make petrified lightning discharge brief arcs across its cracked surface"
+      ]
+    },
+    {
+      "theme": "Bioluminescent Algae",
+      "requests": [
+        "Create a glowing algae material with waves of light moving across its surface.",
+        "Design algae that pulses softly while drifting in slow currents.",
+        "Make bioluminescent algae brighten and fade as ripples pass through it.",
+        "Build a slimy algae surface with animated blue-green glimmers.",
+        "Create algae whose luminous specks swirl gently over time.",
+        "Design a dense algae mat with traveling patches of cold light.",
+        "Make algae flicker beneath flowing water-like distortions.",
+        "Create algae with tiny glowing organisms circulating continuously."
+      ]
+    },
+    {
+      "theme": "Heat Haze",
+      "requests": [
+        "Create a heat haze material with constantly rising refractive distortions.",
+        "Design shimmering air that bends the background in wavering bands.",
+        "Make heat haze intensify and drift above an invisible hot surface.",
+        "Build a mirage shader with slow horizontal ripples and vertical shimmer.",
+        "Create heat haze with intermittent waves of stronger distortion.",
+        "Design hot air that trembles rapidly while flowing upward.",
+        "Make a heat haze material with soft rolling currents.",
+        "Create desert heat shimmer with animated layered refraction."
+      ]
+    },
+    {
+      "theme": "Ferrofluid Spikes",
+      "requests": [
+        "Create ferrofluid spikes that rise and fall beneath moving magnetic fields.",
+        "Design glossy spikes that sway together in slow rhythmic waves.",
+        "Make sharp ferrofluid peaks continuously form and collapse.",
+        "Build ferrofluid with traveling ridges and twitching needle-like tips.",
+        "Create ferrofluid spikes responding to an orbiting invisible magnet.",
+        "Design oily spikes that merge, stretch, and separate over time.",
+        "Make ferrofluid ripple while its spikes rotate in circular patterns.",
+        "Create dense ferrofluid with animated branching peaks."
+      ]
+    },
+    {
+      "theme": "Caustic Crystal",
+      "requests": [
+        "Create a crystal material with bright caustics crawling through its facets.",
+        "Design transparent crystal whose internal light patterns slowly rotate.",
+        "Make caustic crystal shimmer as refracted bands sweep across it.",
+        "Build faceted crystal with animated pools of focused light.",
+        "Create crystal that splits moving highlights into shifting rainbow patterns.",
+        "Design clear crystal with rippling caustics beneath its surface.",
+        "Make crystal facets flash sequentially as light circulates inside.",
+        "Create smoky crystal with drifting luminous caustic ribbons."
+      ]
+    },
+    {
+      "theme": "Kinetic Sand",
+      "requests": [
+        "Create kinetic sand that slowly crumbles and reforms into soft ridges.",
+        "Design damp sand with grains sliding down animated miniature dunes.",
+        "Make kinetic sand dimple and recover beneath invisible moving pressure.",
+        "Build sand that gathers into traveling mounds before collapsing.",
+        "Create cohesive sand with slow flowing folds and falling grains.",
+        "Design kinetic sand whose surface continuously carves smooth channels.",
+        "Make sand stretch into soft peaks that gradually slump.",
+        "Create kinetic sand with animated clumps breaking into fine particles."
+      ]
+    },
+    {
+      "theme": "Radioactive Sludge",
+      "requests": [
+        "Create radioactive sludge with thick bubbles and pulsing toxic light.",
+        "Design glowing sludge that churns slowly beneath a oily skin.",
+        "Make radioactive sludge release drifting sparks and expanding ripples.",
+        "Build viscous sludge with luminous veins circulating through it.",
+        "Create sludge that swells, pops, and reforms continuously.",
+        "Design radioactive sludge with green currents folding into dark patches.",
+        "Make sludge glow brighter around slowly rising gas bubbles.",
+        "Create toxic sludge with crawling highlights and sluggish waves."
+      ]
+    },
+    {
+      "theme": "Quantum Foam",
+      "requests": [
+        "Create quantum foam with tiny bubbles appearing and vanishing continuously.",
+        "Design shimmering foam whose cells divide and merge unpredictably.",
+        "Make quantum foam flicker between translucent and luminous states.",
+        "Build a foam surface with rippling probability-like distortions.",
+        "Create quantum foam with sparkling voids drifting through its structure.",
+        "Design dense foam that constantly reorganizes into new cellular patterns.",
+        "Make quantum foam pulse with waves of soft violet energy.",
+        "Create foam with microscopic flashes orbiting its moving bubbles."
+      ]
+    },
+    {
+      "theme": "Chameleon Skin",
+      "requests": [
+        "Create chameleon skin with colors traveling across fine animated scales.",
+        "Design reptilian skin that slowly shifts between camouflage patterns.",
+        "Make chameleon skin ripple with expanding rings of saturated color.",
+        "Build textured skin whose spots crawl and change hue over time.",
+        "Create chameleon skin with iridescent bands flowing across its scales.",
+        "Design skin that reacts with waves of color moving head to tail.",
+        "Make chameleon skin alternate between mottled patches and smooth gradients.",
+        "Create fine scales with continuously drifting chromatic patterns."
+      ]
+    },
+    {
+      "theme": "Ectoplasm",
+      "requests": [
+        "Create ectoplasm with translucent tendrils drifting through a glowing membrane.",
+        "Design ghostly ectoplasm that stretches and curls like slow smoke.",
+        "Make ectoplasm pulse with pale light while dripping upward.",
+        "Build viscous ectoplasm with faces briefly forming and dissolving.",
+        "Create ectoplasm whose luminous strands orbit a dark hollow center.",
+        "Design spectral slime with rolling waves and fading afterimages.",
+        "Make ectoplasm flow against gravity in soft animated ribbons.",
+        "Create translucent ectoplasm with drifting sparks and breathing glow."
+      ]
+    },
+    {
+      "theme": "Solar Plasma Membrane",
+      "requests": [
+        "Create a solar membrane with incandescent currents streaming across its surface.",
+        "Design a thin fiery membrane that ripples with magnetic waves.",
+        "Make solar plasma arc and fold beneath a translucent golden skin.",
+        "Build a glowing membrane with slowly traveling prominences.",
+        "Create a solar surface where bright granules continuously form and dissolve.",
+        "Design a plasma membrane with looping filaments sliding along it.",
+        "Make the membrane flare in moving patches of white-hot light.",
+        "Create a solar membrane with turbulent ribbons circulating endlessly."
+      ]
+    },
+    {
+      "theme": "Molten Sulfur",
+      "requests": [
+        "Create a slowly flowing molten sulfur surface with glowing yellow crusts.",
+        "Generate molten sulfur bubbling and swirling with thick viscous motion.",
+        "Build a molten sulfur shader where bright veins pulse beneath dark skin.",
+        "Make molten sulfur ooze downhill while its surface wrinkles and cools.",
+        "Design turbulent molten sulfur with drifting fumes and rolling liquid folds.",
+        "Animate molten sulfur churning in a pool with intermittent gas bursts.",
+        "Produce molten sulfur streams that stretch, sag, and continuously reshape.",
+        "Create molten sulfur with rippling waves and flickering subsurface heat."
+      ]
+    },
+    {
+      "theme": "Liquid Oxygen",
+      "requests": [
+        "Create pale blue liquid oxygen sloshing gently with cold vapor trails.",
+        "Generate liquid oxygen rippling in a container while frost patterns migrate.",
+        "Build liquid oxygen with slow convection currents and shimmering surface tension.",
+        "Make liquid oxygen swirl around obstacles with continuously evaporating edges.",
+        "Design liquid oxygen waves that bounce softly and shed drifting mist.",
+        "Animate liquid oxygen droplets trembling and merging across a chilled surface.",
+        "Produce liquid oxygen flowing in a thin stream with turbulent boiling.",
+        "Create liquid oxygen with magnetic-looking ripples and pulsing blue highlights."
+      ]
+    },
+    {
+      "theme": "Liquid Nitrogen",
+      "requests": [
+        "Create liquid nitrogen rapidly boiling with rolling vapor across the floor.",
+        "Generate liquid nitrogen flowing over edges in a restless steaming cascade.",
+        "Build liquid nitrogen with dancing droplets skittering on a warm surface.",
+        "Make liquid nitrogen ripple violently while cold fog curls above it.",
+        "Design liquid nitrogen swirling in a vortex with flickering condensation.",
+        "Animate liquid nitrogen spreading into thin sheets that evaporate over time.",
+        "Produce liquid nitrogen waves breaking softly against a frozen metal rim.",
+        "Create liquid nitrogen with bubbling patches that wander and vanish."
+      ]
+    },
+    {
+      "theme": "Molten Salt",
+      "requests": [
+        "Create molten salt flowing slowly with translucent orange waves.",
+        "Generate molten salt swirling with sparkling crystals forming and dissolving.",
+        "Build molten salt where bright convection cells drift beneath the surface.",
+        "Make molten salt drip in heavy threads that stretch and snap.",
+        "Design molten salt with rolling ripples and intermittent vapor shimmer.",
+        "Animate molten salt cooling into moving crust islands on a glowing pool.",
+        "Produce molten salt cascading down steps with smooth viscous folds.",
+        "Create molten salt pulsing with heat while surface films continuously circulate."
+      ]
+    },
+    {
+      "theme": "Liquid Glass",
+      "requests": [
+        "Create liquid glass flowing in clear ribbons with slowly bending highlights.",
+        "Generate liquid glass rippling like syrup while internal reflections drift.",
+        "Build liquid glass with stretching filaments that wobble and reconnect.",
+        "Make liquid glass ooze into rounded lobes that gradually merge.",
+        "Design liquid glass waves with moving caustics and soft chromatic distortion.",
+        "Animate liquid glass rotating in a vortex with suspended bubbles rising.",
+        "Produce liquid glass sagging over a frame with continuous viscous motion.",
+        "Create liquid glass skin that wrinkles, smooths, and ripples repeatedly."
+      ]
+    },
+    {
+      "theme": "Molten Wax",
+      "requests": [
+        "Create molten wax creeping downward with thick translucent drips.",
+        "Generate molten wax pooling and rippling around a flickering heat source.",
+        "Build molten wax with slow rolling folds and cooling skin movement.",
+        "Make molten wax stretch into dangling strands that gradually thicken.",
+        "Design molten wax swirling in layers of cream and amber tones.",
+        "Animate molten wax droplets sliding, merging, and reshaping over time.",
+        "Produce molten wax flowing across a surface with soft wobbling edges.",
+        "Create molten wax waves that solidify briefly before melting again."
+      ]
+    },
+    {
+      "theme": "Molten Plastic",
+      "requests": [
+        "Create molten plastic undulating with glossy folds and trapped bubbles.",
+        "Generate molten plastic stretching into elastic sheets that slowly sag.",
+        "Build molten plastic with marbled colors circulating through viscous currents.",
+        "Make molten plastic drip in sticky ropes that sway and contract.",
+        "Design molten plastic rippling under heat with shimmering surface reflections.",
+        "Animate molten plastic bubbling gently while dark flecks drift inside.",
+        "Produce molten plastic flowing around corners with smooth elastic deformation.",
+        "Create molten plastic skin that pulses, wrinkles, and relaxes continuously."
+      ]
+    },
+    {
+      "theme": "Liquid Rubber",
+      "requests": [
+        "Create liquid rubber sloshing heavily with soft elastic surface waves.",
+        "Generate liquid rubber stretching into membranes that quiver and rebound.",
+        "Build liquid rubber with slow black currents and glossy rolling highlights.",
+        "Make liquid rubber drip in thick strands that bounce as they fall.",
+        "Design liquid rubber swirling with embedded pigments that continuously mix.",
+        "Animate liquid rubber forming bubbles that inflate, wobble, and collapse.",
+        "Produce liquid rubber flowing over a mesh while sagging between gaps.",
+        "Create liquid rubber with rippling dents traveling across its surface."
+      ]
+    },
+    {
+      "theme": "Viscous Resin",
+      "requests": [
+        "Create viscous resin flowing slowly with golden internal light movement.",
+        "Generate viscous resin stretching into clear threads that gradually thin.",
+        "Build viscous resin with suspended particles drifting through gentle currents.",
+        "Make viscous resin ripple around trapped leaves and shifting bubbles.",
+        "Design viscous resin dripping over edges with smooth elastic lobes.",
+        "Animate viscous resin swirling in layers while highlights bend continuously.",
+        "Produce viscous resin spreading across a surface with slow advancing ripples.",
+        "Create viscous resin with waves that settle unevenly and keep creeping."
+      ]
+    },
+    {
+      "theme": "Living Gelatin",
+      "requests": [
+        "Create living gelatin jiggling with traveling waves and breathing motions.",
+        "Generate living gelatin that pulses softly while internal colors circulate.",
+        "Build living gelatin with quivering lobes that split and recombine.",
+        "Make living gelatin ripple when touched and continue oscillating afterward.",
+        "Design living gelatin with translucent veins contracting beneath its surface.",
+        "Animate living gelatin crawling slowly through rhythmic elastic deformations.",
+        "Produce living gelatin bubbles that rise, stretch, and burst gently.",
+        "Create living gelatin with rolling folds and intermittent whole-body shivers."
+      ]
+    },
+    {
+      "theme": "Living Moss",
+      "requests": [
+        "Animate moss creeping over stone with tiny unfurling fronds.",
+        "Create dew-soaked moss that pulses gently with each breath.",
+        "Make moss sway in wind while spores drift upward slowly.",
+        "Show moss spreading across ruins with glowing green veins.",
+        "Animate moss rippling like fur when touched by rain.",
+        "Create moss that contracts in shadow and blooms in light.",
+        "Make moss fibers writhe softly around a buried relic.",
+        "Show moss breathing mist through velvety moving cushions."
+      ]
+    },
+    {
+      "theme": "Shifting Porcelain Glaze",
+      "requests": [
+        "Animate porcelain glaze flowing into hairline crack patterns.",
+        "Create glaze that ripples beneath a glossy ceramic surface.",
+        "Make porcelain colors migrate while reflections slide overhead.",
+        "Show glaze thickening and thinning like slow liquid glass.",
+        "Animate ceramic glaze crawling with delicate blue branches.",
+        "Create porcelain whose glossy skin trembles under vibration.",
+        "Make glaze swirl between celadon and ivory continuously.",
+        "Show porcelain glaze crawling over seams in luminous rivulets."
+      ]
+    },
+    {
+      "theme": "Living Rope",
+      "requests": [
+        "Animate rope fibers tightening and loosening like muscles.",
+        "Create a hemp surface that twists beneath sliding knots.",
+        "Make rope strands crawl over one another in waves.",
+        "Show frayed fibers reaching outward then curling back.",
+        "Animate rope braiding itself while the core slowly rotates.",
+        "Create wet rope that pulses and sheds dripping strands.",
+        "Make rope fibers slither around a wooden post continuously.",
+        "Show rope unraveling and rewinding in a seamless loop."
+      ]
+    },
+    {
+      "theme": "Flowing Paper",
+      "requests": [
+        "Animate paper fibers rippling like liquid across a sheet.",
+        "Create folded paper that continuously opens and closes itself.",
+        "Make inkless paper waves travel through layered parchment.",
+        "Show paper edges fluttering while creases migrate inward.",
+        "Animate translucent paper breathing with soft crumpling motion.",
+        "Create paper pulp swirling before settling into fibers.",
+        "Make parchment wrinkles flow like dunes in wind.",
+        "Show layered paper peeling and rejoining in slow motion."
+      ]
+    },
+    {
+      "theme": "Breathing Leather",
+      "requests": [
+        "Animate leather pores opening and closing with slow breaths.",
+        "Create leather that flexes in waves across stitched seams.",
+        "Make worn leather wrinkles travel like restless dunes.",
+        "Show leather tightening around a form then relaxing.",
+        "Animate oiled leather with moving highlights and creeping creases.",
+        "Create leather scales lifting slightly as the surface breathes.",
+        "Make stitched leather pulse while threads tug rhythmically.",
+        "Show leather grain flowing beneath a glossy changing finish."
+      ]
+    },
+    {
+      "theme": "Migrating Rust Patina",
+      "requests": [
+        "Animate colorful patina migrating across a polished bronze surface.",
+        "Create oxidation blooms that spread then recede in cycles.",
+        "Make green patina crawl along engraved metal channels.",
+        "Show bronze darkening while turquoise islands drift slowly.",
+        "Animate patina flakes lifting and regrowing without stopping.",
+        "Create metallic oxidation swirling around rivets and seams.",
+        "Make verdigris veins branch across copper in real time.",
+        "Show patina rippling under rain with changing colors."
+      ]
+    },
+    {
+      "theme": "Writhing Roots",
+      "requests": [
+        "Animate pale roots twisting beneath a translucent soil surface.",
+        "Create root tips that probe forward and curl backward.",
+        "Make intertwined roots squeeze and slide around stones.",
+        "Show root hairs trembling while thicker strands slowly writhe.",
+        "Animate roots branching across a surface in searching waves.",
+        "Create wet roots pulsing as nutrients travel through them.",
+        "Make roots coil and uncoil around a buried crystal.",
+        "Show a root network shifting like a living maze."
+      ]
+    },
+    {
+      "theme": "Swarming Insect Wing",
+      "requests": [
+        "Animate translucent wing membranes vibrating with iridescent waves.",
+        "Create overlapping insect wings that shiver in coordinated patterns.",
+        "Make wing veins pulse while tiny scales flicker.",
+        "Show delicate wings fluttering without leaving their surface.",
+        "Animate beetle wing covers opening and closing rhythmically.",
+        "Create moth-wing scales rippling through changing color bands.",
+        "Make dragonfly wings buzz with subtle refractive distortion.",
+        "Show wing patterns crawling across a trembling membrane."
+      ]
+    },
+    {
+      "theme": "Drifting Snow",
+      "requests": [
+        "Animate powder snow streaming across a crusted surface.",
+        "Create snow crystals tumbling and merging into shifting drifts.",
+        "Make snow ripple in wind while sparkling grains migrate.",
+        "Show snow sublimating into wisps then settling again.",
+        "Animate snow dunes slowly swallowing exposed dark rocks.",
+        "Create granular snow cascading in soft miniature avalanches.",
+        "Make frost-free snow swirl around obstacles continuously.",
+        "Show snowflakes skittering across a reflective frozen plane."
+      ]
+    },
+    {
+      "theme": "Crawling Concrete",
+      "requests": [
+        "Animate wet concrete creeping into cracks before hardening.",
+        "Create concrete pores that open and close like breathing skin.",
+        "Make aggregate stones drift beneath a slow cement skin.",
+        "Show concrete dust flowing across a weathered surface.",
+        "Animate concrete fractures spreading and knitting themselves shut.",
+        "Create curing concrete with moisture stains that migrate.",
+        "Make concrete ripple subtly while bubbles rise and burst.",
+        "Show rough cement crawling over rebar in thick folds."
+      ]
+    },
+    {
+      "theme": "Amber Resin",
+      "requests": [
+        "Make golden amber flow around suspended ancient fragments",
+        "Animate warm resin rippling beneath a glossy crust",
+        "Create amber veins that slowly brighten and circulate",
+        "Let translucent amber swell with moving internal bubbles",
+        "Make honey-colored resin stretch into trembling threads",
+        "Animate amber layers folding around drifting particles",
+        "Create glowing inclusions wandering through thick amber",
+        "Make amber harden and soften in looping waves"
+      ]
+    },
+    {
+      "theme": "Tidal Foam",
+      "requests": [
+        "Make sea foam gather and dissolve along moving edges",
+        "Animate white bubbles racing through branching foam channels",
+        "Create foam patches stretching into delicate lace",
+        "Let frothy clusters drift and collide continuously",
+        "Make tidal foam swell before breaking into spray",
+        "Animate tiny bubbles popping across a rolling surface",
+        "Create foam tendrils advancing and retreating rhythmically",
+        "Make dense froth churn with soft coastal motion"
+      ]
+    },
+    {
+      "theme": "Shifting Dunes",
+      "requests": [
+        "Make dune ridges migrate under steady desert wind",
+        "Animate sand avalanches spilling down glowing slopes",
+        "Create fine grains streaming over changing dune crests",
+        "Let golden dunes breathe with slow rolling waves",
+        "Make wind carve moving ripples across soft sand",
+        "Animate layered dunes merging and separating gradually",
+        "Create sand streams curling around buried stone",
+        "Make dune shadows travel as the surface reshapes"
+      ]
+    },
+    {
+      "theme": "Shifting Terrazzo",
+      "requests": [
+        "Animate terrazzo chips slowly drifting and recombining across a polished floor.",
+        "Create pastel terrazzo with fragments migrating toward bright light sources.",
+        "Make black terrazzo whose metallic flecks orbit each embedded stone chip.",
+        "Generate terrazzo tiles with colorful aggregates rising and sinking continuously.",
+        "Show translucent terrazzo with glowing chips circulating beneath its surface.",
+        "Build coarse terrazzo where cracks open, wander, and seal over time.",
+        "Create wet terrazzo with reflections sliding between slowly rotating fragments.",
+        "Make terrazzo aggregate rearrange into flowing geometric bands and spirals."
+      ]
+    },
+    {
+      "theme": "Breathing Origami Paper",
+      "requests": [
+        "Animate folded paper panels flexing and refolding with a slow breathing rhythm.",
+        "Create fibrous origami paper whose creases travel across a suspended sculpture.",
+        "Make translucent origami sheets ripple while printed fibers drift underneath.",
+        "Generate damp origami paper that softens, sags, and gradually tightens again.",
+        "Show metallic origami paper unfolding into sequential angular waves.",
+        "Build scorched origami paper with glowing creases advancing through each fold.",
+        "Create layered origami paper with edges fluttering at different frequencies.",
+        "Make origami creases migrate while colored pulp patterns flow between facets."
+      ]
+    },
+    {
+      "theme": "Migrating Damascus Steel",
+      "requests": [
+        "Animate Damascus steel layers flowing into new rippling forged patterns.",
+        "Create polished Damascus steel with dark bands slowly orbiting the blade.",
+        "Make heated Damascus steel whose layered stripes brighten and circulate.",
+        "Generate brushed Damascus steel with wavy lamination crawling across its surface.",
+        "Show Damascus steel patterns stretching around dents as they form.",
+        "Build blue tempered Damascus steel with migrating iridescent layer boundaries.",
+        "Create coarse Damascus steel whose etched ridges rise and recede continuously.",
+        "Make folded steel layers visibly shear, twist, and recombine over time."
+      ]
+    },
+    {
+      "theme": "Drifting Soot Velvet",
+      "requests": [
+        "Animate black velvet releasing soot wisps that drift along its nap.",
+        "Create velvet with smoky fibers leaning toward a moving virtual light.",
+        "Make crushed velvet where soot-dark patches migrate through soft highlights.",
+        "Generate velvet upholstery with fine ash circulating above its pile.",
+        "Show velvet fibers rippling while embedded soot sparkles fade and reignite.",
+        "Build damp velvet whose heavy pile slowly recovers from passing pressure.",
+        "Create silver velvet with charcoal dust streaming between changing folds.",
+        "Make velvet nap continuously reverse direction in broad traveling waves."
+      ]
+    },
+    {
+      "theme": "Flowing Ceramic Crackle",
+      "requests": [
+        "Animate ceramic glaze crackle lines slowly branching across a curved vessel.",
+        "Create celadon ceramic with dark crackle channels widening and healing.",
+        "Make glossy ceramic whose fine fractures circulate beneath moving reflections.",
+        "Generate porcelain-like ceramic with crackle patterns migrating around embossed details.",
+        "Show ceramic glaze islands sliding apart to reveal pulsing clay beneath.",
+        "Build raku ceramic with metallic crackle veins shimmering and shifting.",
+        "Create thick ceramic glaze where bubbles travel through branching fissures.",
+        "Make ceramic fractures propagate in waves without breaking the underlying form."
+      ]
+    },
+    {
+      "theme": "Wandering Lichen Stone",
+      "requests": [
+        "Animate lichen colonies slowly spreading across rough stone in branching patches.",
+        "Create pale stone with green lichen creeping toward moving moisture trails.",
+        "Make lichen-covered rock where tiny lobes lift and settle rhythmically.",
+        "Generate wet slate with orange lichen migrating along its mineral veins.",
+        "Show lichen patterns receding from light and regrowing in cool shadows.",
+        "Build porous stone whose lichen fringe ripples in a gentle breeze.",
+        "Create crustose lichen that gradually changes color across a stone surface.",
+        "Make stone and lichen textures flow together through slow organic transitions."
+      ]
+    },
+    {
+      "theme": "Undulating Woven Wire",
+      "requests": [
+        "Animate woven wire mesh with interlaced strands sliding through each junction.",
+        "Create copper wire cloth whose weave tightens and loosens in waves.",
+        "Make stainless wire fabric ripple while individual strands rotate subtly.",
+        "Generate fine woven wire with openings expanding around moving pressure points.",
+        "Show blackened wire mesh slowly reweaving itself across a torn region.",
+        "Build brass wire weave with highlights traveling along undulating filaments.",
+        "Create layered wire cloth whose strands migrate between separate sheets.",
+        "Make woven wire continuously shift from dense basket patterns to open grids."
+      ]
+    },
+    {
+      "theme": "Creeping Salt Efflorescence",
+      "requests": [
+        "Animate white salt crystals creeping across damp masonry in branching blooms.",
+        "Create salt efflorescence that grows, dissolves, and reforms along moving wet edges.",
+        "Make powdery salt deposits migrate upward through a rough concrete wall.",
+        "Generate translucent salt crusts spreading over brick with sparkling crystal growth.",
+        "Show salt filaments advancing across stone while older patches crumble away.",
+        "Build mineral efflorescence with delicate needles swaying before collapsing into dust.",
+        "Create blue-gray masonry where salt patterns follow circulating moisture channels.",
+        "Make crystalline salt ridges slowly travel across tiles and around grout lines."
+      ]
+    },
+    {
+      "theme": "Sliding Mother-of-Pearl Veneer",
+      "requests": [
+        "Animate thin mother-of-pearl veneer pieces slowly sliding across curved furniture.",
+        "Create layered shell veneer with iridescent seams drifting between adjacent tiles.",
+        "Make translucent nacre veneer whose fragments rotate to catch changing light.",
+        "Generate mother-of-pearl inlay flowing along grooves without leaving its surface.",
+        "Show veneer flakes lifting, overlapping, and settling into new mosaic patterns.",
+        "Build dark lacquer with shell veneer colors streaming beneath its glossy coat.",
+        "Create cracked nacre veneer where luminous fragments migrate toward repaired seams.",
+        "Make mother-of-pearl grain undulate while its thin layers separate and recombine."
+      ]
+    },
+    {
+      "theme": "Roiling Bone Marrow",
+      "requests": [
+        "Animate porous bone with creamy marrow slowly circulating through visible cavities.",
+        "Create translucent bone where dark marrow channels pulse beneath the surface.",
+        "Make cut bone cross-sections with fatty lobules drifting and merging continuously.",
+        "Generate fossil-like bone with glowing marrow moving through branching pores.",
+        "Show marrow rippling inside bone while fine surface cracks flex gently.",
+        " Build wet bone material with suspended marrow droplets sliding along its walls.",
+        "Create ivory bone whose internal marrow currents deform a soft outer membrane.",
+        "Make porous bone cavities fill and drain with slow viscous marrow waves."
+      ]
+    },
+    {
+      "theme": "Breathing Coral Stone",
+      "requests": [
+        "Make the coral stone slowly expand and contract like a lung.",
+        "Coral stone with pores that pulse open and closed rhythmically.",
+        "Animate coral stone ridges swelling gently beneath a chalky surface.",
+        "Coral stone that breathes in waves from its base upward.",
+        "Add slow breathing motion to coral stone with drifting mineral dust.",
+        "Coral stone whose cavities inhale and exhale visible vapor.",
+        "Make coral stone flex softly while keeping its rough mineral texture.",
+        "Coral stone with synchronized breathing pulses across branching formations."
+      ]
+    },
+    {
+      "theme": "Migrating Oil Paint",
+      "requests": [
+        "Oil paint colors migrate slowly across the surface in thick ribbons.",
+        "Make wet oil paint crawl and blend without losing visible brushstrokes.",
+        "Oil paint with pigments drifting into new marbled patterns over time.",
+        "Animate oil paint ridges sliding and folding like soft paste.",
+        "Oil paint whose colors separate and reunite in slow currents.",
+        "Make oil paint migrate around bumps and pool in recessed areas.",
+        "Oil paint with traveling impasto waves and shifting glossy highlights.",
+        "Create migrating oil paint that continually redraws its swirling palette."
+      ]
+    },
+    {
+      "theme": "Pulsing Circuit Slime Mold",
+      "requests": [
+        "Slime mold branches pulse as luminous signals travel through them.",
+        "Make circuit slime mold grow veins that reroute around obstacles.",
+        "Pulsing slime mold with electrical nodes brightening in sequence.",
+        "Animate slime mold tendrils searching outward with rhythmic contractions.",
+        "Slime mold circuitry that pulses faster near connected junctions.",
+        "Make slime mold pathways thicken and fade like living circuits.",
+        "Pulsing circuit slime mold with traveling waves of yellow light.",
+        "Slime mold network continually branching, retracting, and transmitting pulses."
+      ]
+    },
+    {
+      "theme": "Flowing Basalt Columns",
+      "requests": [
+        "Basalt columns slowly shear past one another like viscous stone.",
+        "Make hexagonal basalt columns flow downward while retaining sharp edges.",
+        "Flowing basalt with columns bending in a slow geological current.",
+        "Animate basalt columns rising, sinking, and interlocking continuously.",
+        "Basalt columns that ripple horizontally as though made of dense liquid.",
+        "Make flowing basalt columns grind together with glowing seams.",
+        "Basalt column surface with traveling waves through its hexagonal joints.",
+        "Create basalt columns that stream around curves without breaking apart."
+      ]
+    },
+    {
+      "theme": "Shifting Fish Scales",
+      "requests": [
+        "Fish scales shimmer as overlapping plates ripple across the body.",
+        "Make fish scales lift and settle in a traveling wave.",
+        "Shifting fish scales with colors changing along moving iridescent bands.",
+        "Animate fish scales rotating subtly to catch changing light.",
+        "Fish scales that slide into new alignments like flowing armor.",
+        "Make fish scales flutter from head to tail in continuous motion.",
+        "Shifting fish scales with alternating silver and blue waves.",
+        "Create fish scales whose overlapping rows constantly circulate and gleam."
+      ]
+    },
+    {
+      "theme": "Drifting Pollen Veil",
+      "requests": [
+        "A translucent pollen veil drifts with slow swirling currents.",
+        "Make golden pollen gather into sheets then scatter apart.",
+        "Drifting pollen veil with density waves moving through suspended grains.",
+        "Animate pollen streaming softly around surface contours and edges.",
+        "Pollen veil that billows like gauze while individual grains sparkle.",
+        "Make drifting pollen form luminous clouds that continually dissolve.",
+        "Pollen veil with gentle vortices carrying fine yellow particles.",
+        "Create a pollen veil that ebbs and flows in slow layers."
+      ]
+    },
+    {
+      "theme": "Undulating Jelly Membrane",
+      "requests": [
+        "Jelly membrane undulates in slow transparent waves across its surface.",
+        "Make the jelly membrane ripple inward from its outer rim.",
+        "Undulating jelly membrane with soft dents traveling beneath the skin.",
+        "Animate a jelly membrane stretching and relaxing like a breathing sheet.",
+        "Jelly membrane whose thickness shifts as waves pass through it.",
+        "Make clear jelly membrane wobble continuously with restrained elastic motion.",
+        "Undulating jelly membrane with moving highlights and faint internal bubbles.",
+        "Create jelly membrane folds that roll smoothly without tearing."
+      ]
+    },
+    {
+      "theme": "Wandering Firefly Light",
+      "requests": [
+        "Firefly lights wander beneath a dark translucent material surface.",
+        "Make tiny firefly glows drift, pause, and fade unpredictably.",
+        "Wandering firefly light with soft trails weaving through smoky depth.",
+        "Animate clusters of firefly illumination migrating across the object.",
+        "Firefly lights that orbit slowly then disperse into dim sparks.",
+        "Make wandering firefly light pulse gently as it changes direction.",
+        "Firefly illumination drifting in layered currents beneath frosted skin.",
+        "Create roaming firefly glows that gather and scatter over time."
+      ]
+    },
+    {
+      "theme": "Creeping Pewter Oxidation",
+      "requests": [
+        "Pewter oxidation creeps outward in dull gray branching patterns.",
+        "Make polished pewter darken as oxidation slowly crosses the surface.",
+        "Creeping pewter oxidation with soft mottling spreading around engraved details.",
+        "Animate pewter tarnish advancing and retreating in irregular patches.",
+        "Pewter oxidation that flows along scratches before filling broader areas.",
+        "Make creeping oxidation reveal bright pewter islands within dark metal.",
+        "Pewter surface with traveling tarnish fronts and subtle roughness changes.",
+        "Create pewter oxidation that gradually migrates without stopping its motion."
+      ]
+    },
+    {
+      "theme": "Rolling Clouded Quartz",
+      "requests": [
+        "Clouded quartz contains milky formations rolling slowly inside the crystal.",
+        "Make internal quartz clouds circulate while facets remain perfectly still.",
+        "Rolling clouded quartz with translucent wisps folding through its core.",
+        "Animate cloudy quartz inclusions drifting between clear mineral layers.",
+        "Quartz clouds that billow and stretch beneath polished geometric faces.",
+        "Make rolling clouded quartz reveal moving veils of white translucency.",
+        "Clouded quartz with slow internal currents and shifting refractive depth.",
+        "Create quartz whose cloudy interior continually churns in gentle vortices."
+      ]
+    },
+    {
+      "theme": "Flowing Caramel",
+      "requests": [
+        "Create flowing caramel with slow golden ribbons and glossy moving highlights.",
+        "Make salted caramel stretch into thin threads that continuously curl and settle.",
+        "Design dark caramel currents swirling around a rotating glass orb.",
+        "Build animated caramel with traveling ripples and soft amber folds.",
+        "Create thick caramel that slowly bubbles while viscous waves roll outward.",
+        "Make warm caramel ooze downward with shifting butterscotch streaks.",
+        "Design marbled caramel with cream veins folding through a glossy base.",
+        "Create translucent caramel sheets that gently collapse into looping spirals."
+      ]
+    },
+    {
+      "theme": "Molten Cheese",
+      "requests": [
+        "Create molten cheese with elastic strands slowly stretching and drooping.",
+        "Make golden cheese flow in thick folds with animated oily highlights.",
+        "Design bubbling cheese with rising blisters that softly burst and reform.",
+        "Build creamy cheese currents swirling around a floating bread cube.",
+        "Create melted cheese ribbons that sag, reconnect, and ripple continuously.",
+        "Make toasted cheese patches drift across a glossy undulating surface.",
+        "Design stretchy cheese with slow viscous waves and warm color variation.",
+        "Create molten cheese cascading in sheets that fold over themselves."
+      ]
+    },
+    {
+      "theme": "Liquid Gold",
+      "requests": [
+        "Create liquid gold with heavy flowing ribbons and brilliant moving reflections.",
+        "Make molten gold swirl around a sphere with slow luminous currents.",
+        "Design liquid gold with traveling ripples and tiny drifting impurities.",
+        "Build animated gold that thickens into folds before smoothing again.",
+        "Create glowing gold streams branching and merging across dark stone.",
+        "Make liquid gold ooze downward with soft rolling surface waves.",
+        "Design marbled gold with darker metallic streaks continuously folding together.",
+        "Create liquid gold droplets that stretch, coalesce, and shimmer in motion."
+      ]
+    },
+    {
+      "theme": "Flowing Paint",
+      "requests": [
+        "Create flowing paint with thick colorful ribbons and wet animated highlights.",
+        "Make acrylic paint slowly fold into marbled waves without losing pigment.",
+        "Design glossy paint currents swirling around a floating ceramic sphere.",
+        "Build animated paint with traveling drips and softly changing viscosity.",
+        "Create layered paint where contrasting colors continuously stretch and blend.",
+        "Make heavy paint ooze downward while fine surface ripples keep moving.",
+        "Design metallic paint with drifting flakes and slow liquid folds.",
+        "Create translucent paint films that billow, overlap, and curl gently."
+      ]
+    },
+    {
+      "theme": "Drifting Fog",
+      "requests": [
+        "Create drifting fog with soft layered wisps and slowly evolving density.",
+        "Make ground fog curl around obstacles in continuous rolling currents.",
+        "Design luminous fog with faint internal light moving through translucent billows.",
+        "Build animated fog that gathers into tendrils before gently dispersing.",
+        "Create cold blue fog flowing downhill with delicate turbulent eddies.",
+        "Make patchy fog reveal and conceal a surface in looping motion.",
+        "Design dense fog with slow waves and softly shifting silver edges.",
+        "Create thin fog ribbons that braid together and drift apart."
+      ]
+    },
+    {
+      "theme": "Shimmering Pearl",
+      "requests": [
+        "Create shimmering pearl with iridescent bands sliding across a curved surface.",
+        "Make liquid pearl flow in gentle folds with soft rainbow reflections.",
+        "Design pearlescent skin whose colors drift as the material slowly undulates.",
+        "Build animated pearl with traveling satin ripples and milky depth.",
+        "Create layered pearl sheets that rotate their hues through continuous motion.",
+        "Make glowing pearl currents swirl around a floating dark sphere.",
+        "Design translucent pearl with drifting clouds and moving opalescent highlights.",
+        "Create viscous pearl ribbons that stretch and fold with silky shimmer."
+      ]
+    },
+    {
+      "theme": "Living Clay",
+      "requests": [
+        "Create living clay with slow breathing bulges and traveling surface dents.",
+        "Make wet clay fold over itself while fingerprints gradually appear and fade.",
+        "Design cracked clay whose fissures open and close with gentle motion.",
+        "Build animated clay with crawling ridges and softly shifting earthy colors.",
+        "Create heavy clay currents that swell, sag, and smooth themselves.",
+        "Make terracotta clay ripple subtly while dark moisture spreads across it.",
+        "Design pale clay with moving thumbprint whorls and viscous folds.",
+        "Create living clay tendrils that slowly curl around a floating stone."
+      ]
+    },
+    {
+      "theme": "Flowing Syrup",
+      "requests": [
+        "Create flowing syrup with transparent amber ribbons and glossy moving reflections.",
+        "Make maple syrup cascade slowly while delicate ripples travel downward.",
+        "Design thick syrup currents swirling around a floating silver sphere.",
+        "Build animated syrup with drifting bubbles and gradually changing viscosity.",
+        "Create golden syrup sheets that stretch, fold, and merge continuously.",
+        "Make dark syrup ooze across a surface with soft rolling waves.",
+        "Design fruit syrup with suspended pulp drifting through viscous currents.",
+        "Create clear syrup tendrils that curl into loops and slowly relax."
+      ]
+    },
+    {
+      "theme": "Rippling Watercolor",
+      "requests": [
+        "Create rippling watercolor with translucent pigments blooming across wet paper.",
+        "Make blue and violet washes drift together in slow fluid currents.",
+        "Design watercolor tides whose soft edges continuously spread and retreat.",
+        "Build animated watercolor with traveling ripples and granulating pigment clouds.",
+        "Create layered watercolor glazes that gently swirl without fully mixing.",
+        "Make crimson pigment branch through damp fibers in living rivulets.",
+        "Design pale watercolor pools that breathe between transparent and saturated states.",
+        "Create watercolor ribbons folding around a floating sphere with bleeding edges."
+      ]
+    },
+    {
+      "theme": "Breathing Fabric",
+      "requests": [
+        "Create breathing fabric with slow inflation and traveling woven ripples.",
+        "Make translucent gauze billow gently while its fibers shimmer and shift.",
+        "Design heavy tapestry that rises and falls like a sleeping chest.",
+        "Build animated fabric with moving folds and subtly migrating woven patterns.",
+        "Create elastic cloth that stretches into soft waves before relaxing again.",
+        "Make layered fabric currents flow around a floating sphere without tearing.",
+        "Design embroidered cloth whose raised threads undulate through continuous breathing motion.",
+        "Create sheer fabric ribbons that twist, overlap, and pulse softly."
+      ]
+    },
+    {
+      "theme": "Molten Chocolate",
+      "requests": [
+        "Create flowing dark chocolate with slow viscous ribbons and glossy animated highlights.",
+        "Make milk chocolate cascade in gentle sheets, continuously folding over itself.",
+        "Design white chocolate currents that swirl slowly around a floating sphere.",
+        "Build an animated chocolate material with traveling ripples and soft creamy waves.",
+        "Create bittersweet chocolate that thickens and thins in looping viscous motion.",
+        "Make glossy chocolate ganache ooze downward while delicate surface waves keep moving.",
+        "Design marbled chocolate with animated cocoa streaks folding through a creamy base.",
+        "Create warm chocolate with drifting air bubbles and slowly rolling surface folds."
+      ]
+    },
+    {
+      "theme": "Weathered Bronze",
+      "requests": [
+        "Create weathered bronze with slowly spreading verdigris and drifting oxidation clouds.",
+        "Make polished bronze highlights travel across a surface while dark patina gradually blooms.",
+        "Design ancient bronze where turquoise corrosion creeps through engraved channels over time.",
+        "Build brushed bronze with moving warm reflections and softly pulsing tarnished patches.",
+        "Create submerged bronze with wavering green deposits and slow underwater surface shimmer.",
+        "Make hammered bronze dimples catch migrating light while oxidation deepens in recesses.",
+        "Design rain-washed bronze with thin water trails revealing brighter metal beneath patina.",
+        "Create ceremonial bronze whose golden worn edges brighten and fade in a loop."
+      ]
+    },
+    {
+      "theme": "Prismatic Oil Film",
+      "requests": [
+        "Create a thin prismatic film whose rainbow bands drift across a dark surface.",
+        "Make iridescent oil colors swirl slowly around surface ripples without stopping.",
+        "Design soap-free oil film with stretching magenta and cyan interference ribbons.",
+        "Build a transparent oily coating where spectral highlights slide over moving bumps.",
+        "Create gasoline film with turbulent rainbow eddies and continuously changing thickness.",
+        "Make delicate oil sheen flow around obstacles in looping chromatic currents.",
+        "Design metallic oil film with sharp traveling colors and soft black valleys.",
+        "Create warm sunset oil film whose hues migrate gently across a curved shell."
+      ]
+    },
+    {
+      "theme": "Breathing Bamboo",
+      "requests": [
+        "Create living bamboo whose fibers flex subtly while nodes slowly expand and contract.",
+        "Make green bamboo skin ripple with traveling growth waves and drifting highlights.",
+        "Design cut bamboo with animated grain lines flowing between raised joints.",
+        "Build golden bamboo whose narrow leaves cast moving shadows across breathing culms.",
+        "Create young bamboo shoots with fresh green bands gradually climbing the surface.",
+        "Make aged bamboo fibers darken and lighten as slow moisture waves pass.",
+        "Design woven bamboo strips that gently tighten and loosen in a continuous rhythm.",
+        "Create polished bamboo with soft reflections gliding along subtly undulating segments."
+      ]
+    },
+    {
+      "theme": "Drifting Dandelion Seeds",
+      "requests": [
+        "Create a translucent seed veil with tiny parachutes drifting across the surface.",
+        "Make dandelion filaments sway and separate while soft seeds float through light.",
+        "Design a porous white seed material with slow currents and delicate rotating tufts.",
+        "Build a sunlit seed cloud where individual fibers shimmer and continuously wander.",
+        "Create dandelion seeds clustering into soft patches before gently dispersing again.",
+        "Make backlit seed filaments pulse with warm highlights as they drift sideways.",
+        "Design a sparse floating seed layer with occasional tufts rising and sinking.",
+        "Create moonlit dandelion fluff whose pale strands ripple in an endless breeze."
+      ]
+    },
+    {
+      "theme": "Flowing Ink Marbling",
+      "requests": [
+        "Create suminagashi marbling with black rings slowly stretching into delicate ribbons.",
+        "Make colored inks fold into feathered veins across a gently moving pale base.",
+        "Design monochrome marbling where fine concentric lines continuously warp and divide.",
+        "Build vivid ink marbling with turquoise and vermilion currents curling around each other.",
+        "Create dense black marbling whose glossy swirls reveal brief silver reflections.",
+        "Make translucent ink veins spread softly while crisp edges keep migrating.",
+        "Design paper-like marbling with animated pigment blooms and slow rotational flow.",
+        "Create layered ink marbling where dark filaments repeatedly braid and unwind."
+      ]
+    },
+    {
+      "theme": "Shifting Butterfly Wings",
+      "requests": [
+        "Create butterfly wing scales whose blue iridescence travels in soft waves.",
+        "Make tiny overlapping wing tiles shimmer as color bands sweep across them.",
+        "Design black butterfly wings with animated electric-blue patches and drifting dust.",
+        "Build translucent wings where delicate veins pulse beneath moving rainbow scales.",
+        "Create monarch wing patterns whose orange fields subtly flow around dark borders.",
+        "Make morpho wings shift from cyan to violet as highlights glide over scales.",
+        "Design tattered butterfly wings with gently fluttering edges and migrating speckles.",
+        "Create dense wing scales that ripple in sequence like a living mosaic."
+      ]
+    },
+    {
+      "theme": "Creeping Frost Ferns",
+      "requests": [
+        "Create branching frost ferns that slowly extend delicate crystals across dark glass.",
+        "Make icy feather patterns grow, branch, and retreat in a seamless loop.",
+        "Design silver frost ferns with sparkling tips advancing along invisible cold fronts.",
+        "Build translucent frozen fronds whose fine needles continuously form and dissolve.",
+        "Create blue-tinted frost ferns spreading from edges toward a warmer clear center.",
+        "Make intricate ice feathers shimmer as growth waves travel through each branch.",
+        "Design thick white frost ferns with soft crystalline pulses and drifting frozen dust.",
+        "Create moonlit frost ferns whose sharp dendrites slowly curl across the surface."
+      ]
+    },
+    {
+      "theme": "Rolling Thundercloud",
+      "requests": [
+        "Create a dense thundercloud surface with slow rolling billows and internal flashes.",
+        "Make dark storm vapor churn while faint lightning illuminates moving cavities.",
+        "Design layered thunderclouds with rotating gray folds and traveling electric veins.",
+        "Build a soft volumetric storm material whose towering lobes continuously collide.",
+        "Create blue-black thunderclouds with silent pulses glowing beneath turbulent surfaces.",
+        "Make rain-heavy clouds stretch into streaks while diffuse flashes wander inside.",
+        "Design an ominous cloud shell with slow vortices and brief violet illumination.",
+        "Create warm sunset thunderclouds whose crimson edges shift around rolling dark cores."
+      ]
+    },
+    {
+      "theme": "Migrating Topographic Lines",
+      "requests": [
+        "Create glowing topographic contours that slowly migrate over a matte black landscape.",
+        "Make fine elevation lines bend and reconnect as soft terrain waves pass.",
+        "Design colorful map contours flowing around peaks with continuously changing spacing.",
+        "Build embossed topographic lines that rise and settle in a looping sequence.",
+        "Create white survey contours drifting across dark slate with subtle animated relief.",
+        "Make neon elevation bands travel smoothly through valleys and around circular summits.",
+        "Design layered contour ribbons whose colors shift while the terrain gently breathes.",
+        "Create delicate copper map lines that wander across a slowly undulating surface."
+      ]
+    },
+    {
+      "theme": "Brushed Aluminum",
+      "requests": [
+        "Create brushed aluminum with slowly traveling highlights across fine animated grain.",
+        "Make satin aluminum panels ripple with soft moving reflections and subtle scratches.",
+        "Design cool aluminum whose machining lines drift gently beneath a glossy sheen.",
+        "Build brushed aluminum with rotating light bands and faint pulsing surface roughness.",
+        "Create warm aluminum with flowing micro-scratches and slow anisotropic glints.",
+        "Make dark brushed aluminum shimmer as narrow reflections sweep across its surface.",
+        "Design aluminum with gently undulating grain and intermittent bright edge flashes.",
+        "Build polished brushed aluminum whose fine lines continuously slide and realign."
+      ]
+    },
+    {
+      "theme": "Rain-Slick Asphalt",
+      "requests": [
+        "Create rain-slick asphalt with flowing water films and wandering reflected lights.",
+        "Make dark asphalt glisten while tiny rivulets weave between animated aggregate.",
+        "Design wet asphalt with expanding ripples and slowly drifting oily highlights.",
+        "Build asphalt where shallow puddles continuously spread, shrink, and reflect neon.",
+        "Create coarse asphalt with raindrops crawling across its glossy uneven surface.",
+        "Make midnight asphalt shimmer with moving reflections and pulsing wet patches.",
+        "Design asphalt with streaming runoff and sparkling grains beneath passing light.",
+        "Build rain-soaked asphalt whose reflective ribbons slowly fold around small stones."
+      ]
+    },
+    {
+      "theme": "Hammered Brass",
+      "requests": [
+        "Create hammered brass with warm glints roaming across gently pulsing dimples.",
+        "Make aged brass shimmer as soft highlights travel over its hammered texture.",
+        "Design golden brass with slowly shifting tarnish and animated reflected bands.",
+        "Build hammered brass whose dents catch rolling waves of bright light.",
+        "Create dark brass with creeping patina and flickering polished hammer marks.",
+        "Make satin brass undulate subtly while amber reflections drift across its surface.",
+        "Design brass with moving concentric highlights and gradually deepening golden tones.",
+        "Build antique hammered brass with wandering oxidation and softly breathing luster."
+      ]
+    },
+    {
+      "theme": "Wet Slate",
+      "requests": [
+        "Create wet slate with silvery reflections sliding across its layered surface.",
+        "Make blue-black slate glisten as thin water streams trace animated fissures.",
+        "Design slate with slowly migrating damp patches and soft mineral sparkles.",
+        "Build wet slate whose fine layers reveal traveling bands of reflected light.",
+        "Create mossy slate with moisture creeping through cracks and glossy ripples.",
+        "Make rain-darkened slate pulse with drifting highlights and tiny flowing droplets.",
+        "Design fractured slate with shimmering water films moving between rough ridges.",
+        "Build polished slate where cloudy reflections continuously flow across dark layers."
+      ]
+    },
+    {
+      "theme": "Knitted Wool",
+      "requests": [
+        "Create knitted wool with gently breathing loops and slowly traveling fibers.",
+        "Make soft wool undulate while individual stitches subtly tighten and relax.",
+        "Design chunky wool with drifting fuzz and waves moving through braided yarn.",
+        "Build knitted wool whose interlocking loops continuously flex beneath warm light.",
+        "Create heathered wool with migrating color flecks and softly rippling stitches.",
+        "Make wool fabric breathe slowly as loose fibers sway across its surface.",
+        "Design cable-knit wool with rolling highlights following its animated woven ridges.",
+        "Build fuzzy wool whose dense fibers ripple in slow rhythmic currents."
+      ]
+    },
+    {
+      "theme": "Cracked Dry Earth",
+      "requests": [
+        "Create dry earth whose cracks slowly widen while dust drifts between plates.",
+        "Make parched soil shift subtly as loose grains tumble into moving fissures.",
+        "Design cracked earth with creeping fractures and softly rolling surface dust.",
+        "Build sunbaked ground where clay plates gently lift, settle, and separate.",
+        "Create dry mud with branching cracks that gradually spread across its surface.",
+        "Make dusty earth pulse with slow subsidence and drifting clouds of grit.",
+        "Design arid soil whose fractured islands grind together with tiny falling particles.",
+        "Build cracked earth with traveling dryness patterns and continuously crumbling edges."
+      ]
+    },
+    {
+      "theme": "Sea Foam",
+      "requests": [
+        "Create sea foam with bubbles forming, merging, and popping in gentle waves.",
+        "Make white foam crawl across a surface while delicate bubbles continuously collapse.",
+        "Design sea foam with drifting froth islands and slowly swirling briny channels.",
+        "Build thick foam whose tiny bubbles rise, stretch, and dissolve rhythmically.",
+        "Create translucent sea foam with rolling clusters and shimmering wet membranes.",
+        "Make foamy surf flow in soft sheets while lacy holes open and close.",
+        "Design sea foam with pulsing bubble clusters and wandering pearlescent highlights.",
+        "Build frothy foam that continuously folds into drifting ribbons and bursting cells."
+      ]
+    },
+    {
+      "theme": "Glazed Donut Icing",
+      "requests": [
+        "Create glossy icing that slowly drips while soft highlights travel across swirls.",
+        "Make pink donut icing flow in thick ribbons and gently pulsing waves.",
+        "Design vanilla icing with creamy folds continuously sliding around a curved surface.",
+        "Build glazed icing whose sugary sheen ripples above slowly moving drips.",
+        "Create chocolate icing with animated marbling and glossy descending trails.",
+        "Make pastel icing thicken and stretch while tiny bubbles drift beneath it.",
+        "Design translucent glaze with rolling reflections and gradually lengthening sticky threads.",
+        "Build donut icing that swirls slowly as colorful sprinkles gently migrate."
+      ]
+    },
+    {
+      "theme": "Rattan Weave",
+      "requests": [
+        "Create rattan weave with flexible strands slowly bending and sliding together.",
+        "Make woven rattan breathe gently while warm highlights travel along its fibers.",
+        "Design natural rattan whose interlaced strips ripple in soft alternating waves.",
+        "Build rattan with animated cane fibers and gradually shifting woven shadows.",
+        "Create weathered rattan with fraying fibers swaying above a flexing lattice.",
+        "Make dark rattan undulate subtly as its woven strands tighten and loosen.",
+        "Design golden rattan with moving grain lines and softly pulsing intersections.",
+        "Build woven rattan whose open lattice slowly twists without breaking apart."
+      ]
+    },
+    {
+      "theme": "Candle Soot",
+      "requests": [
+        "Create candle soot with soft black particles drifting across a smoky surface.",
+        "Make velvety soot accumulate in slow patches while fine dust lifts away.",
+        "Design soot with wandering gray streaks and gently pulsing powdery texture.",
+        "Build candle soot whose delicate flakes continuously curl, settle, and dissolve.",
+        "Create oily soot with faint moving reflections beneath drifting carbon particles.",
+        "Make dry soot ripple like black dust while tiny embers dimly flicker.",
+        "Design soot deposits that slowly spread, thin, and swirl around warm highlights.",
+        "Build charcoal soot with breathing matte patches and continuously falling powder."
+      ]
+    },
+    {
+      "theme": "Crystalline Frost",
+      "requests": [
+        "Form frost crystals that grow and branch across the surface.",
+        "Make ice flowers bloom outward in looping crystalline waves.",
+        "Create creeping frost veins that shimmer as they extend.",
+        "Animate delicate frost needles sliding over frozen glass.",
+        "Build frost patterns that thicken then recede smoothly.",
+        "Let icy dendrites race along edges with sparkling motion.",
+        "Design frost that swirls into feathery crystalline spirals.",
+        "Make frozen lace ripple while tiny crystals continuously form."
+      ]
+    },
+    {
+      "theme": "Molten Copper",
+      "requests": [
+        "Flow molten copper in heavy ribbons with orange highlights.",
+        "Make liquid copper swirl around a central heated core.",
+        "Create copper streams that fold slowly into glowing pools.",
+        "Animate molten copper ripples traveling across a crucible.",
+        "Build copper currents with drifting dark oxide islands.",
+        "Let molten copper stretch into glossy metallic threads.",
+        "Design rolling copper waves with pulsing furnace reflections.",
+        "Make liquid copper ooze downward in thick luminous sheets."
+      ]
+    },
+    {
+      "theme": "Singing Glass",
+      "requests": [
+        "Create transparent glass that ripples with traveling vibration rings.",
+        "Make thin glass membranes tremble in smooth resonant waves.",
+        "Animate glass surfaces bending light with pulsing distortions.",
+        "Build glass panels where concentric ripples continuously radiate.",
+        "Let clear glass quiver while reflections slide across it.",
+        "Design resonant glass with soft waves circling its rim.",
+        "Make glass vibrate in looping patterns of moving refraction.",
+        "Create glass ribbons that oscillate with fluid harmonic motion."
+      ]
+    },
+    {
+      "theme": "Living Inkstone",
+      "requests": [
+        "Make dark inkstone breathe with slow mineral undulations.",
+        "Create stone veins that circulate glossy black pigment.",
+        "Animate inkstone surfaces grinding themselves into swirling pools.",
+        "Build wet stone ridges that migrate through black ink.",
+        "Let inkstone pores open and close with rhythmic motion.",
+        "Design mineral layers sliding beneath a glossy inky skin.",
+        "Make carved inkstone channels pulse with flowing pigment.",
+        "Create inkstone textures that slowly erode and reform."
+      ]
+    },
+    {
+      "theme": "Aurora Silk",
+      "requests": [
+        "Weave silk ribbons that shimmer with drifting aurora colors.",
+        "Make luminous fabric billow while green light travels through.",
+        "Create silk folds animated by waves of polar color.",
+        "Animate translucent cloth with flowing magenta and cyan bands.",
+        "Build aurora silk curtains that ripple in slow wind.",
+        "Let glowing threads migrate across softly undulating silk.",
+        "Design silk sheets where auroral hues continuously intertwine.",
+        "Make fabric flutter while curtains of light slide underneath."
+      ]
+    },
+    {
+      "theme": "Storm Pearl",
+      "requests": [
+        "Create pearl surfaces with storm clouds swirling beneath nacre.",
+        "Make tiny lightning flashes travel through rolling pearlescent layers.",
+        "Animate gray thunderheads drifting inside a glossy pearl skin.",
+        "Build pearls whose iridescence pulses with approaching storms.",
+        "Let dark cloud bands rotate beneath shimmering pearl highlights.",
+        "Design storm pearls with moving rain streaks and soft flashes.",
+        "Make pearl shells ripple as miniature tempests circulate within.",
+        "Create nacre waves carrying flickers of blue electrical light."
+      ]
+    },
+    {
+      "theme": "Breathing Brick",
+      "requests": [
+        "Make brick walls expand and contract with slow breathing.",
+        "Create mortar lines that pulse while clay surfaces shift.",
+        "Animate brick faces swelling gently in a traveling sequence.",
+        "Build porous bricks that inhale dust and exhale warmth.",
+        "Let brick courses undulate like a heavy sleeping chest.",
+        "Design terracotta blocks with rhythmic cracks opening and closing.",
+        "Make brick textures crawl through cycles of dampness.",
+        "Create masonry that flexes in soft continuous waves."
+      ]
+    },
+    {
+      "theme": "Drifting Star Sand",
+      "requests": [
+        "Make star-shaped sand grains tumble in glowing currents.",
+        "Create luminous sand streams that orbit a floating stone.",
+        "Animate tiny stellar grains drifting through spiral dunes.",
+        "Build sparkling sand waves with slowly migrating constellations.",
+        "Let star sand cascade upward in weightless glittering ribbons.",
+        "Design cosmic grains that gather and scatter rhythmically.",
+        "Make dark sand shimmer as bright particles circulate within.",
+        "Create drifting star sand trails that continuously reshape themselves."
+      ]
+    },
+    {
+      "theme": "Oozing Sap",
+      "requests": [
+        "Make golden sap crawl down bark in sticky strands.",
+        "Create thick sap bubbles that swell and slowly burst.",
+        "Animate amber sap folding into glossy viscous ribbons.",
+        "Build resinous currents that stretch before dripping downward.",
+        "Let tree sap pulse through cracks with warm highlights.",
+        "Design slow sap waves carrying trapped pollen and debris.",
+        "Make translucent sap ooze outward then retract gently.",
+        "Create sticky sap threads that sway and elongate continuously."
+      ]
+    },
+    {
+      "theme": "Echoing Metal",
+      "requests": [
+        "Make brushed metal ripple with expanding acoustic rings.",
+        "Create steel surfaces where vibrations travel as visible waves.",
+        "Animate metal panels flexing in repeating resonant patterns.",
+        "Build chrome sheets with concentric echoes crossing their reflections.",
+        "Let metallic membranes shiver with smooth rhythmic oscillations.",
+        "Design titanium ridges that pulse outward from moving impacts.",
+        "Make metal grain shimmer as vibration bands sweep past.",
+        "Create resonant alloy surfaces with endlessly traveling ripples."
+      ]
+    },
+    {
+      "theme": "Rainbow Pearl",
+      "requests": [
+        "Create rainbow pearl with drifting pastel bands and slow luminous rolling highlights.",
+        "Make pink pearl shimmer as soft color waves travel across rounded surfaces.",
+        "Design blue pearl with rotating iridescence and gently pulsing cloudy depth.",
+        "Build black pearl whose green and violet reflections slowly orbit moving forms.",
+        "Create layered pearl with nacreous ripples flowing beneath a glossy animated shell.",
+        "Make warm cream pearl breathe with subtle golden sheen and wandering reflections.",
+        "Design fractured pearl plates that shimmer while their colors continuously migrate.",
+        "Build liquid-looking pearl skin with slow swirls and changing rainbow glints."
+      ]
+    },
+    {
+      "theme": "Breathing Terracotta",
+      "requests": [
+        "Create terracotta that slowly expands and contracts like warm breathing clay.",
+        "Make fired terracotta pores open and close in a gentle looping rhythm.",
+        "Design terracotta tiles with traveling heat waves and subtly shifting earthy color.",
+        "Build cracked terracotta whose fissures widen and soften without breaking apart.",
+        "Create polished terracotta with moving kiln clouds and soft glossy undulations.",
+        "Make damp terracotta darken in spreading patches before gradually drying again.",
+        "Design carved terracotta relief that swells gently while dust drifts across grooves.",
+        "Build terracotta with slow mineral blooms migrating beneath its matte surface."
+      ]
+    },
+    {
+      "theme": "Drifting Candle Smoke",
+      "requests": [
+        "Create candle smoke that curls upward in thin continuously unraveling ribbons.",
+        "Make blue-gray smoke spiral slowly around objects before dissolving into wisps.",
+        "Design layered smoke with soft turbulent folds and drifting translucent edges.",
+        "Build smoke trails that bend, branch, and reconnect in gentle motion.",
+        "Create backlit smoke with warm glowing filaments rolling through cooler haze.",
+        "Make dense smoke descend briefly before rising in delicate animated threads.",
+        "Design smoke sheets that ripple like fabric while gradually fading away.",
+        "Build faint smoke whose wisps respond with slow swirling motion around corners."
+      ]
+    },
+    {
+      "theme": "Wandering Graphite",
+      "requests": [
+        "Create graphite with silvery streaks wandering across a dark matte surface.",
+        "Make pencil graphite smudges slowly spread and gather in looping patterns.",
+        "Design graphite flakes that slide over one another with soft metallic flickers.",
+        "Build layered graphite whose fine lines drift like animated contour drawings.",
+        "Create polished graphite with moving reflections and subtle flowing gray grain.",
+        "Make graphite dust travel through shallow grooves while continuously redrawing them.",
+        "Design graphite scales that shift gently between charcoal black and silver.",
+        "Build graphite veins that branch slowly beneath a lightly reflective skin."
+      ]
+    },
+    {
+      "theme": "Undulating Sea Glass",
+      "requests": [
+        "Create sea glass with frosted waves slowly rolling beneath its translucent surface.",
+        "Make green sea glass glow as cloudy currents drift through rounded edges.",
+        "Design blue sea glass whose internal bubbles rise in gentle looping streams.",
+        "Build sea glass with traveling soft highlights and gradually shifting opacity.",
+        "Create amber sea glass with slow internal swirls and animated sandy inclusions.",
+        "Make sea glass fragments shimmer while frosted patterns migrate across them.",
+        "Design milky sea glass that pulses softly with submerged tidal motion.",
+        "Build sea glass whose worn surface ripples without losing its matte texture."
+      ]
+    },
+    {
+      "theme": "Migrating Indigo Dye",
+      "requests": [
+        "Create indigo dye that bleeds through pale fabric in slow branching waves.",
+        "Make deep blue pigment migrate outward while lighter halos continuously follow.",
+        "Design indigo clouds folding through cloth with gentle flowing gradients.",
+        "Build resist-dyed patterns whose dark edges creep and soften over time.",
+        "Create layered indigo washes that circulate in looping tides across surfaces.",
+        "Make indigo dye pool in creases before slowly draining into surrounding fibers.",
+        "Design shifting blue motifs that emerge, blur, and reform without stopping.",
+        "Build saturated indigo veins that pulse through textured woven material."
+      ]
+    },
+    {
+      "theme": "Rolling Thunderhead Metal",
+      "requests": [
+        "Create dark metal with thunderhead shapes rolling beneath a polished reflective skin.",
+        "Make storm-gray metallic clouds churn slowly across curved armored surfaces.",
+        "Design steel with traveling blue flashes buried inside turbulent dark reflections.",
+        "Build metal whose cloudy bands collide and separate in continuous slow motion.",
+        "Create blackened silver with rolling vapor-like shading and wandering bright glints.",
+        "Make turbulent metal breathe with dim pulses resembling distant internal lightning.",
+        "Design layered metallic storms that circulate around edges and raised details.",
+        "Build reflective gunmetal with drifting thundercloud masses and soft moving highlights."
+      ]
+    },
+    {
+      "theme": "Creeping Verdigris Lace",
+      "requests": [
+        "Create verdigris lace that slowly spreads across copper in delicate branching threads.",
+        "Make turquoise oxidation weave itself into animated floral patterns over bronze.",
+        "Design green patina filaments that creep through engraved lines and tiny recesses.",
+        "Build lacy corrosion whose edges advance, pause, and bloom in looping cycles.",
+        "Create verdigris webs drifting across metal while exposed highlights gently travel.",
+        "Make blue-green crust form intricate moving meshes without hiding the underlying shape.",
+        "Design oxidation lace that thickens around corners and thins across flat areas.",
+        "Build copper with slowly migrating verdigris embroidery and soft shimmering edges."
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "theme": "Amber",
+      "why": "overlaps set 4 theme 'amber with a trapped insect'"
+    },
+    {
+      "theme": "Flowing Paper",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Breathing Leather",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Migrating Rust Patina",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Writhing Roots",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Swarming Insect Wing",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Drifting Snow",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Crawling Concrete",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Shifting Terrazzo",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Breathing Origami Paper",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Migrating Damascus Steel",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Drifting Soot Velvet",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Flowing Ceramic Crackle",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Wandering Lichen Stone",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Undulating Woven Wire",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Creeping Salt Efflorescence",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Sliding Mother-of-Pearl Veneer",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Roiling Bone Marrow",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Create flowing dark chocolate with slow viscous ribbons and glossy animated highlights.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Make milk chocolate cascade in gentle sheets, continuously folding over itself.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Design white chocolate currents that swirl slowly around a floating sphere.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Build an animated chocolate material with traveling ripples and soft creamy waves.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Create bittersweet chocolate that thickens and thins in looping viscous motion.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Make glossy chocolate ganache ooze downward while delicate surface waves keep moving.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Design marbled chocolate with animated cocoa streaks folding through a creamy base.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Create warm chocolate with drifting air bubbles and slowly rolling surface folds.",
+      "why": "no theme text"
+    },
+    {
+      "theme": "Molten Cheese",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Liquid Gold",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Flowing Paint",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Drifting Fog",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Shimmering Pearl",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Living Clay",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Flowing Syrup",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Rippling Watercolor",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Breathing Fabric",
+      "why": "duplicate of an earlier theme"
+    },
+    {
+      "theme": "Weathered Bronze",
+      "why": "duplicate of an earlier theme"
+    }
+  ],
+  "reserved": [
+    10,
+    24,
+    35,
+    55,
+    64,
+    66,
+    72,
+    77,
+    91,
+    98,
+    103,
+    107,
+    122,
+    124,
+    129,
+    130,
+    136,
+    149,
+    154,
+    158
+  ],
+  "training": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    65,
+    67,
+    68,
+    69,
+    70,
+    71,
+    73,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    99,
+    100,
+    101,
+    102,
+    104,
+    105,
+    106,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    123,
+    125,
+    126,
+    127,
+    128,
+    131,
+    132,
+    133,
+    134,
+    135,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    150,
+    151,
+    152,
+    153,
+    155,
+    156,
+    157,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169
+  ]
+}

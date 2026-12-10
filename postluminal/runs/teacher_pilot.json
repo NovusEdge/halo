@@ -1,0 +1,43 @@
+{
+  "items": "first 40 of work/sft/hard_items.jsonl (converter compile failures)",
+  "teacher_addendum": "derivative-v1",
+  "max_tokens": 4096,
+  "caps_usd": {"attempt1": 0.5, "attempt2": 0.25},
+  "candidates": {
+    "moonshotai/Kimi-K3.1-Pro": {
+      "licence": "modified MIT",
+      "extra_body": {"chat_template_kwargs": {"thinking": false, "enable_thinking": false}},
+      "usd_per_mtok": {"in": 2, "out": 10},
+      "answered": 40,
+      "finish_reason": {"stop": 40},
+      "pass_attempt1": 40,
+      "pass_within_2": 40,
+      "spend_usd_estimate": 0.5304
+    },
+    "deepseek-ai/DeepSeek-V4-Pro-0813": {
+      "licence": "MIT",
+      "extra_body": {"chat_template_kwargs": {"thinking": false, "enable_thinking": false}},
+      "usd_per_mtok": {"in": 1.32, "out": 3.96},
+      "answered": 40,
+      "finish_reason": {"stop": 40},
+      "pass_attempt1": 22,
+      "pass_within_2": 37,
+      "attempt1_failures": {"compile": 18},
+      "spend_usd_estimate": 0.3954
+    },
+    "zai-org/GLM-5.3": {
+      "licence": "glm-5.3",
+      "extra_body": {},
+      "usd_per_mtok": {"in": 1.4, "out": 4.4},
+      "answered": 34,
+      "skipped_at_spend_cap": 6,
+      "finish_reason": {"stop": 14, "length": 20},
+      "pass_attempt1": null,
+      "pass_within_2": null,
+      "spend_usd_estimate": 0.6426,
+      "dropped": "reasons under every thinking switch tried: 20 of 34 replies cut at 4,096 tokens; at about 0.019 USD per item, attempt 1 on the 2,248 hard items would cost about 42 USD, over Task 14's 40 USD cap"
+    }
+  },
+  "winner": "moonshotai/Kimi-K3.1-Pro",
+  "winner_attempt1_estimate_usd": "about 30 for the 2,248 hard items, at 0.0133 USD per item"
+}

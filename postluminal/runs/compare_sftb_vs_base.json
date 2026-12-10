@@ -1,0 +1,249 @@
+{
+  "fresh-s1": {
+    "labels": [
+      "fresh-s1"
+    ],
+    "pass_at_1": {
+      "n": 600,
+      "first": 0.28,
+      "second": 0.9783,
+      "diff": 0.6983,
+      "ci95": [
+        0.66,
+        0.735
+      ]
+    },
+    "pass_within_3": {
+      "n": 600,
+      "first": 0.4733,
+      "second": 0.985,
+      "diff": 0.5117,
+      "ci95": [
+        0.4717,
+        0.5517
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 220,
+      "first": 0.1091,
+      "second": 0.9409,
+      "diff": 0.8318,
+      "ci95": [
+        0.7818,
+        0.8818
+      ]
+    }
+  },
+  "fresh-s2": {
+    "labels": [
+      "fresh-s2"
+    ],
+    "pass_at_1": {
+      "n": 600,
+      "first": 0.2717,
+      "second": 0.9783,
+      "diff": 0.7067,
+      "ci95": [
+        0.67,
+        0.7417
+      ]
+    },
+    "pass_within_3": {
+      "n": 600,
+      "first": 0.4467,
+      "second": 0.9833,
+      "diff": 0.5367,
+      "ci95": [
+        0.4967,
+        0.5767
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 217,
+      "first": 0.1429,
+      "second": 0.9401,
+      "diff": 0.7972,
+      "ci95": [
+        0.7419,
+        0.8479
+      ]
+    }
+  },
+  "fresh-s3": {
+    "labels": [
+      "fresh-s3"
+    ],
+    "pass_at_1": {
+      "n": 600,
+      "first": 0.2667,
+      "second": 0.9867,
+      "diff": 0.72,
+      "ci95": [
+        0.685,
+        0.755
+      ]
+    },
+    "pass_within_3": {
+      "n": 600,
+      "first": 0.4483,
+      "second": 0.9867,
+      "diff": 0.5383,
+      "ci95": [
+        0.4983,
+        0.5783
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 241,
+      "first": 0.1079,
+      "second": 0.971,
+      "diff": 0.8631,
+      "ci95": [
+        0.8174,
+        0.9046
+      ]
+    }
+  },
+  "set2": {
+    "labels": [
+      "set2"
+    ],
+    "pass_at_1": {
+      "n": 200,
+      "first": 0.315,
+      "second": 0.855,
+      "diff": 0.54,
+      "ci95": [
+        0.46,
+        0.62
+      ]
+    },
+    "pass_within_3": {
+      "n": 200,
+      "first": 0.495,
+      "second": 0.89,
+      "diff": 0.395,
+      "ci95": [
+        0.315,
+        0.4751
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 21,
+      "first": 0.0476,
+      "second": 0.2857,
+      "diff": 0.2381,
+      "ci95": [
+        0.0,
+        0.4762
+      ]
+    }
+  },
+  "set3": {
+    "labels": [
+      "set3"
+    ],
+    "pass_at_1": {
+      "n": 27,
+      "first": 0.1111,
+      "second": 0.5926,
+      "diff": 0.4815,
+      "ci95": [
+        0.2222,
+        0.7037
+      ]
+    },
+    "pass_within_3": {
+      "n": 27,
+      "first": 0.1852,
+      "second": 0.7407,
+      "diff": 0.5556,
+      "ci95": [
+        0.3333,
+        0.7778
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 9,
+      "first": 0.1111,
+      "second": 0.5556,
+      "diff": 0.4444,
+      "ci95": [
+        0.0,
+        0.8889
+      ]
+    }
+  },
+  "set4": {
+    "labels": [
+      "set4"
+    ],
+    "pass_at_1": {
+      "n": 525,
+      "first": 0.5962,
+      "second": 0.8667,
+      "diff": 0.2705,
+      "ci95": [
+        0.2229,
+        0.3181
+      ]
+    },
+    "pass_within_3": {
+      "n": 525,
+      "first": 0.6971,
+      "second": 0.939,
+      "diff": 0.2419,
+      "ci95": [
+        0.2,
+        0.2838
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 42,
+      "first": 0.1905,
+      "second": 0.2143,
+      "diff": 0.0238,
+      "ci95": [
+        -0.1429,
+        0.1905
+      ]
+    }
+  },
+  "fresh": {
+    "labels": [
+      "fresh-s1",
+      "fresh-s2",
+      "fresh-s3"
+    ],
+    "pass_at_1": {
+      "n": 1800,
+      "first": 0.2728,
+      "second": 0.9811,
+      "diff": 0.7083,
+      "ci95": [
+        0.6872,
+        0.7294
+      ]
+    },
+    "pass_within_3": {
+      "n": 1800,
+      "first": 0.4561,
+      "second": 0.985,
+      "diff": 0.5289,
+      "ci95": [
+        0.5061,
+        0.5522
+      ]
+    },
+    "pass_at_1_on_converter_failures": {
+      "n": 678,
+      "first": 0.1195,
+      "second": 0.9513,
+      "diff": 0.8319,
+      "ci95": [
+        0.8024,
+        0.8599
+      ]
+    }
+  }
+}

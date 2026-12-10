@@ -1,0 +1,59 @@
+{
+ "recorded": "2026-12-08",
+ "shipping_model": "SFT-C",
+ "default_gguf": "Q4_K_M",
+ "ports_train_sha256": "51ffe7708ba68a4f89d0393b97422ce6137349c1e3971703792dc9870c7def3b",
+ "ports_rows": {
+  "sft": 5610
+ },
+ "ports_equals_volume_data_sft_train_jsonl": true,
+ "repos": {
+  "NovusEdge/postluminal-ministral-3-8b": {
+   "type": "model",
+   "private": true,
+   "commit": "6ebb764cc412d8613994cfaefb4152e6d2a7ccf5",
+   "files": 13,
+   "bytes": 17853301285
+  },
+  "NovusEdge/postluminal-ministral-3-8b-sft-lora": {
+   "type": "model",
+   "private": true,
+   "commit": "dc7b9d244f18337f6ff5312de291b8c868368686",
+   "files": 4,
+   "bytes": 356591143
+  },
+  "NovusEdge/postluminal-ministral-3-8b-GGUF": {
+   "type": "model",
+   "private": true,
+   "commit": "086dc50b76fc3d3b53ea87f99d0dd339624b437c",
+   "files": 6,
+   "bytes": 14227273863
+  },
+  "NovusEdge/postluminal-ports": {
+   "type": "dataset",
+   "private": true,
+   "commit": "9b7ec642c0ebf389274e727da24cf498f02ece27",
+   "files": 4,
+   "bytes": 45194214
+  },
+  "NovusEdge/postluminal-evalsets": {
+   "type": "dataset",
+   "private": true,
+   "commit": "46021de8478729f7e6efab22723c50dc251a7713",
+   "files": 61,
+   "bytes": 5159954
+  },
+  "NovusEdge/postluminal-trajectories": {
+   "type": "dataset",
+   "private": true,
+   "commit": "5237b9b396730950a1e3ccbcfbca03c43175d13f",
+   "files": 2,
+   "bytes": 20073459,
+   "archive_sha256": "c0a14f20203663c68875908aa87f04d0fe42e59a8eec607ecfd6af5aa440668d",
+   "sessions": 2,
+   "transcripts": 113,
+   "trufflehog_scanned": true,
+   "recorded": "2026-12-08"
+  }
+ }
+}

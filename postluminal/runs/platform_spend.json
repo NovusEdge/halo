@@ -1,0 +1,60 @@
+{
+  "note": "What each platform billed, read from the platform itself. runs/plan3_spend.json holds Modal stage reservations (prices at stage timeouts), not spend. Per-stage figures elsewhere in runs/ are token-count estimates at listed prices; OpenRouter billed 24% above its estimate on the material top-up because it routed Kimi to a provider priced above the listing. A figure marked owner_billing_page needs the owner to read it.",
+  "modal": {
+    "metered_usd": 137.89,
+    "by_resource_usd": {"ephemeral_apps": 137.02, "volumes": 0.80, "network_egress": 0.07},
+    "credits_applied_usd": -137.02,
+    "free_storage_usd": -0.80,
+    "egress_allowance_usd": -0.07,
+    "billed_usd": 0.0,
+    "november_metered_usd": 0.0,
+    "read_from": "modal billing summary --for 2026-12 (and --for 2026-11)",
+    "read_at": "2026-12-08T11:59+02:00",
+    "while_running": "No Task 13, 14, 16 or 22 stage has run yet, so December's figure will rise; read again at the end",
+    "guard_spent_usd_at_read": 129.65,
+    "guard_cap_usd": 180.0
+  },
+  "openrouter": {
+    "billed_usd": 12.3621,
+    "limit_usd": 15.0,
+    "remaining_usd": 2.6379,
+    "used_before_create_usd": 0.124,
+    "read_from": "GET https://openrouter.ai/api/v1/key (usage, limit, limit_remaining); used_before_create from runs/create_spend.json first_checks.billing.openrouter",
+    "read_at": "2026-12-08T00:35+02:00",
+    "covers": "the probe (qwen3.5-9b, gpt-oss-20b), the Kimi edit pilot, the Kimi material top-up (billed 10.92) and test calls; the critic has not run yet"
+  },
+  "nebius": {
+    "billed_usd": 0.0,
+    "billing_read": {"read_at": "2026-12-08T19:00+02:00", "read_from": "owner's Token Factory dashboard (coordinator relay)", "account_balance_usd": 1.10, "payments": "no documents, nothing paid by card"},
+    "credit_left_usd_2026_12_07": 24.69,
+    "credit_left_read_from": "runs/create_spend.json first_checks.billing.nebius (owner's billing page, before the Create stages)",
+    "recorded_estimates_usd": {
+      "set2_writer": 4.78,
+      "teacher_pilot": 1.568,
+      "teacher_rounds": 29.7275,
+      "grpo_pool_writer": 35.78,
+      "create_mat_pilot": 1.2223,
+      "create_mat_shaders": 13.926,
+      "create_eval_writer": 0.2041,
+      "create_image_check": 0.0002,
+      "sftc_kimi_repairs": 3.0309
+    },
+    "sftc_kimi_repairs_note": "Token-count estimate, not billed. 100 Kimi-K3.1-Pro requests (75 + 20 + 5 over three attempts, all answered, no errors), of which 73 became SFT-C's repair rows. Summed prompt_tokens 557,590 and completion_tokens 191,576 from work/sftc/kimi/attempt{1,2,3}.jsonl, priced at runs/create_spend.json prices[kimi-nebius] (2.0 / 10.0 USD per Mtok): 557,590 x 2.0 / 1e6 + 191,576 x 10.0 / 1e6 = 3.0309. The per-attempt spent_usd_estimate in work/logs/sftc_kimi_{1,2,3}.log (2.2717, 0.612, 0.1471) sums to 3.0308.",
+    "estimate_sources": "api_out/set2_generation.json; runs/teacher_pilot.json; runs/teacher_rounds.json; runs/grpo_pool.json writer; runs/create_spend.json stages",
+    "not_recorded": ["set 4 writer (about 6.18 by token count, facts sheet)"]
+  },
+  "mistral": {
+    "billed_eur": 0.0,
+    "billing_read": {"read_at": "2026-12-08T19:00+02:00", "read_from": "owner's Mistral billing page (coordinator relay)", "grant_received": "2026-12-06", "remaining_eur": 100.0, "expires": "2027-01-05", "payment_method": "none", "note": "usage may not be deducted from the shown balance yet; recorded as read"},
+    "grant_eur": 100.0,
+    "recorded_estimates_usd": {"create_stages_and_fixer": 9.96, "probe_ministral_8b": 0.15},
+    "estimate_sources": "runs/create_spend.json stages with provider mistral; api_out/probe/ministral-3-8b token counts"
+  },
+  "openai": {
+    "billed_usd": 0.0,
+    "billing_read": {"read_at": "2026-12-08T19:00+02:00", "read_from": "owner's OpenAI dashboard (coordinator relay)", "grant_usd": 100.0, "grant_received": "2026-12-01", "used_usd": 3.68, "left_usd": 96.32, "expires": "2026-12-31", "payment_method": "none (free trial)"},
+    "recorded_estimates_usd": {"frontier_row_gpt_6_2_sol": 3.49},
+    "estimate_sources": "runs/frontier.json spend_usd_estimate",
+    "why_not_read": "the organization costs API needs an admin key; the project key gets HTTP 403"
+  }
+}

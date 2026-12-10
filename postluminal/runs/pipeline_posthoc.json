@@ -1,0 +1,128 @@
+{
+ "post_hoc": true,
+ "note": "Computed after the results were seen, from per-item verdicts already recorded; the pipeline was not pre-registered and no run was made for it. Union means converter passes OR the model passes, on the same item, with the model's attempts as the eval ran them (temperature 0, up to 3). Set 3 has 27 items.",
+ "sources": [
+  "results/eval_sftc.verdicts.jsonl",
+  "results/converter_set2.verdicts.jsonl",
+  "results/converter_set3.verdicts.jsonl",
+  "evalsets/budget.json",
+  "runs/frontier.json"
+ ],
+ "model": "SFT-C (runs/eval_sftc.json)",
+ "sets": {
+  "set3": {
+   "n": 27,
+   "converter": 18,
+   "model_at_1": 18,
+   "model_within_3": 22,
+   "union_at_1": 24,
+   "union_within_3": 26,
+   "converter_only_vs_model_at_1": 6,
+   "model_at_1_only_vs_converter": 6,
+   "converter_only_vs_model_within_3": 4,
+   "model_within_3_only_vs_converter": 8
+  },
+  "set2": {
+   "n": 200,
+   "converter": 179,
+   "model_at_1": 197,
+   "model_within_3": 197,
+   "union_at_1": 198,
+   "union_within_3": 198,
+   "converter_only_vs_model_at_1": 1,
+   "model_at_1_only_vs_converter": 19,
+   "converter_only_vs_model_within_3": 1,
+   "model_within_3_only_vs_converter": 19
+  },
+  "set4": {
+   "n": 525,
+   "converter": 483,
+   "model_at_1": 503,
+   "model_within_3": 518,
+   "union_at_1": 505,
+   "union_within_3": 518,
+   "converter_only_vs_model_at_1": 2,
+   "model_at_1_only_vs_converter": 22,
+   "converter_only_vs_model_within_3": 0,
+   "model_within_3_only_vs_converter": 35
+  },
+  "fresh-s1": {
+   "n": 600,
+   "converter": 380,
+   "model_at_1": 599,
+   "model_within_3": 600,
+   "union_at_1": 599,
+   "union_within_3": 600,
+   "converter_only_vs_model_at_1": 0,
+   "model_at_1_only_vs_converter": 219,
+   "converter_only_vs_model_within_3": 0,
+   "model_within_3_only_vs_converter": 220
+  },
+  "fresh-s2": {
+   "n": 600,
+   "converter": 383,
+   "model_at_1": 600,
+   "model_within_3": 600,
+   "union_at_1": 600,
+   "union_within_3": 600,
+   "converter_only_vs_model_at_1": 0,
+   "model_at_1_only_vs_converter": 217,
+   "converter_only_vs_model_within_3": 0,
+   "model_within_3_only_vs_converter": 217
+  },
+  "fresh-s3": {
+   "n": 600,
+   "converter": 359,
+   "model_at_1": 600,
+   "model_within_3": 600,
+   "union_at_1": 600,
+   "union_within_3": 600,
+   "converter_only_vs_model_at_1": 0,
+   "model_at_1_only_vs_converter": 241,
+   "converter_only_vs_model_within_3": 0,
+   "model_within_3_only_vs_converter": 241
+  },
+  "fresh_pooled": {
+   "n": 1800,
+   "converter": 1122,
+   "model_at_1": 1799,
+   "model_within_3": 1800,
+   "union_at_1": 1799,
+   "union_within_3": 1800,
+   "converter_only_vs_model_at_1": 0,
+   "model_at_1_only_vs_converter": 677,
+   "converter_only_vs_model_within_3": 0,
+   "model_within_3_only_vs_converter": 678
+  },
+  "set3_within_budget": {
+   "n": 21,
+   "converter": 12,
+   "model_at_1": 17,
+   "model_within_3": 20,
+   "union_at_1": 18,
+   "union_within_3": 20,
+   "converter_only_vs_model_at_1": 1,
+   "model_at_1_only_vs_converter": 6,
+   "converter_only_vs_model_within_3": 0,
+   "model_within_3_only_vs_converter": 8
+  }
+ },
+ "frontier": {
+  "model": "gpt-6.2-sol",
+  "set3": {
+   "n": 27,
+   "pass": 26,
+   "rate": 0.963,
+   "failed": [
+    "r-radiant-sugar-glass"
+   ]
+  },
+  "fresh-s1 first 200": {
+   "n": 200,
+   "pass": 200,
+   "rate": 1.0
+  },
+  "attempts": 1,
+  "spend_usd": 3.49
+ }
+}

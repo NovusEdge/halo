@@ -1,0 +1,50 @@
+{
+ "model": "SFT-B2 (merged /mnt/pl/merged/sft-b2), served as sftb2-1",
+ "conditions": "rulebook prompt, temperature 0, max_tokens 4096, harness version 1; same as base-1 and sftb-1",
+ "eval_dirs": [
+  "work/eval/sftb2-1/sft-b2-s1/out",
+  "work/eval/sftb2-1/sft-b2-s2/out",
+  "work/eval/sftb2-1/sft-b2-s3/out",
+  "work/eval/sftb2-1/sft-b2-sets/out"
+ ],
+ "pass_at_1": {
+  "fresh-s1": 0.9933,
+  "fresh-s2": 0.9933,
+  "fresh-s3": 0.9933,
+  "fresh_pooled": 0.9933,
+  "fresh_pooled_on_converter_failures": 0.9823,
+  "set2": 0.875,
+  "set3": 0.6667,
+  "set3_within_budget": 0.8095
+ },
+ "pass_within_3": {
+  "fresh_pooled": 0.9944,
+  "set2": 0.925,
+  "set3": 0.7407
+ },
+ "faults": {
+  "harness_or_source": 0,
+  "request_failures": 0,
+  "timeouts": 0,
+  "cut_at_length": {
+   "set2": 0,
+   "set3": 5,
+   "fresh": 0
+  }
+ },
+ "paired_vs_base": {
+  "fresh_pooled_pass_at_1_points": [72.06, 69.94, 74.11],
+  "set2_pass_at_1_points": [56.0, 48.0, 64.0],
+  "set3_within_budget_pass_at_1_points": [71.43, 52.38, 90.48],
+  "note": "diff and 95% paired bootstrap interval, in points; set 3 within budget is 21 items (base 2/21, SFT-B2 17/21)"
+ },
+ "paired_vs_sftb": {
+  "fresh_pooled_pass_at_1_points": [1.22, 0.61, 1.89],
+  "fresh_pooled_on_converter_failures_points": [3.10, 1.47, 4.87],
+  "set2_pass_at_1_points": [2.0, -2.0, 6.0],
+  "set3_within_budget_pass_at_1_points": [4.76, -19.05, 28.57],
+  "note": "SFT-B2 against SFT-B on the same items; set 3 within budget: SFT-B 16/21, SFT-B2 17/21"
+ },
+ "general_check": "passes on IFEval's 541 prompts (runs/general_check_sftb2.json); the 300-prompt verdict, a lower-bound fail, is kept as runs/general_check_sftb2_300.json",
+ "compare": ["runs/compare_sftb2_vs_base.json", "runs/compare_sftb2_vs_sftb.json"]
+}

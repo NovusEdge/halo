@@ -1,0 +1,18 @@
+{
+  "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "merged": "/mnt/pl/merged/sft-0",
+  "set": {"pool": 8000, "converter_passes": 5752, "selected_pairs": 5000, "selected_hard": 0, "teacher_passes": 0, "fix_rows": 0, "general_rows": 1585, "rows": 6585, "mirror_threshold": 0.9068},
+  "rows_check": {"rows": 6585, "max_tokens": 4583, "p99_tokens": 3864, "over_max_length": 0, "render_errors": 0, "span_checked": 300, "span_mismatches": 0, "serve_prefix_mismatches": 0},
+  "finalize": {"kept": 6585, "dropped": 0},
+  "smoke": {"steps": 10, "trainable_params": 178257920, "loss_first": 0.1043, "loss_last": 0.04588},
+  "train": {"epochs": 1, "steps": 412, "train_seconds": 2730, "final_logged_loss": 0.0106, "merge_returncode": 0},
+  "serve": {"run_id": "sft0-1", "load_s": 121.1},
+  "eval": {"runs": ["work/eval/sft0-1/sft-0-s1/out", "work/eval/sft0-1/sft-0-sets/out"], "compare": "runs/compare_sft0_vs_base.json"},
+  "single_attempt_pass": {
+    "fresh-s1": {"n": 600, "base": 0.28, "sft0": 0.6333, "converter": 0.6333},
+    "fresh-s1_on_converter_failures": {"n": 220, "base": 0.1091, "sft0": 0.0},
+    "set2": {"n": 200, "base": 0.315, "sft0": 0.865},
+    "set3": {"n": 27, "base": 0.1111, "sft0": 0.4444}
+  },
+  "learned_the_converter": "on fresh-s1, SFT-0's first-attempt passes are exactly the converter's 380 items (380 both, 0 only one side); trained on converter ports alone, it reproduces the converter and solves none of its failures, where the base solves 24 of 220"
+}

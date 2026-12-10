@@ -1,0 +1,13 @@
+```glsl
+shader_type canvas_item;
+
+uniform vec4 iMouse;
+uniform float iTime;
+uniform vec2 SCREEN_PIXEL_SIZE;
+
+void fragment() {
+    vec2 uv = vec2(FRAGCOORD.x, SCREEN_PIXEL_SIZE.y - FRAGCOORD.y) / SCREEN_PIXEL_SIZE.xy;
+    vec3 col = 0.5 + 0.5 * cos(iTime + uv.xyx + vec3(0.0, 2.0, 4.0));
+    COLOR = vec4(col, 1.0);
+}
+```

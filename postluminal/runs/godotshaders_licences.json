@@ -1,0 +1,24 @@
+{
+  "site": "godotshaders.com",
+  "fetched": "2026-12-07",
+  "fetched_note": "Local time (UTC+2), no later than 16:56 EET. The fetch wrote no dated record: this is the creation time of work/external/godotshaders/ (16:13:41) and the last write of posts.jsonl and summary.json (16:56:07). Pages were read at no more than 1 request per second through the site's shader sitemaps (2,411 URLs, 15 duplicates, 2,396 unique pages).",
+  "pages_parsed": 2396,
+  "by_licence_at_fetch_all_pages": {"cc0": 1715, "mit": 558, "shadertoy_port": 102, "gnu_gpl3": 21},
+  "posts_kept_at_fetch": {
+    "total": 1641,
+    "by_license": {"CC0-1.0": 1312, "MIT": 329},
+    "note": "After the licence filter (shadertoy_port 102 and gnu_gpl3 21 dropped) and the shader-type and Godot 3 filters (shader_type missing 321, godot3 marker 268, sky 29, particles 8, fog 6, counted over the cc0 and mit pages)."
+  },
+  "rows_g": {
+    "candidates": 72,
+    "rows": 70,
+    "by_license": {"CC0-1.0": 62, "MIT": 8},
+    "candidates_by_license": {"CC0-1.0": 64, "MIT": 8}
+  },
+  "sources": {
+    "fetched": "mtimes under work/external/godotshaders/ (`ls -la --time-style=full-iso`); fetch method from /home/novusedge/research_notes/halo-competition/plans/create-notes/collect-report.md (Job 2)",
+    "pages_parsed, by_licence_at_fetch_all_pages": "work/external/godotshaders/summary.json (pages_parsed, by_licence_all)",
+    "posts_kept_at_fetch": "work/external/godotshaders/summary.json (kept_total, drops); work/external/godotshaders/posts.jsonl (1,641 rows, counted by `license`)",
+    "rows_g": "work/create/g-rows/attribution.jsonl (70 rows, counted by `license`); work/create/g-rows/check.items.jsonl (72 candidates, counted by `license`); runs/create_data.json:rows_g.rows"
+  }
+}

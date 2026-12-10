@@ -1,0 +1,27 @@
+{
+  "teacher": "moonshotai/Kimi-K3.1-Pro",
+  "extra_body": {"chat_template_kwargs": {"thinking": false, "enable_thinking": false}},
+  "teacher_addendum": "derivative-v1",
+  "hard_items": 2248,
+  "attempts": {
+    "1": {"requests": 2248, "passed": 2231, "pass_rate": 0.9924, "pass_ci95": [0.9879, 0.9953], "failures": {"compile": 17}, "compile_share_of_failures": 1.0, "finish_reason": {"stop": 2248}, "spent_usd_estimate": 29.5121, "cap_usd": 40, "elapsed_s": 1337.0},
+    "2": {"requests": 17, "passed": 17, "pass_rate": 1.0, "failures": {}, "compile_share_of_failures": null, "spent_usd_estimate": 0.2154, "cap_usd": 12, "elapsed_s": 16.3},
+    "3": {"requests": 0, "skipped": "no item left failing after attempt 2"}
+  },
+  "passed_within_3": 2248,
+  "spent_usd_estimate": 29.7275,
+  "attempt1_pass_rate_by_construct": {
+    "int_float": {"n": 649, "pass_rate": 0.9877},
+    "mod": {"n": 944, "pass_rate": 0.9883},
+    "atan2": {"n": 873, "pass_rate": 0.9828},
+    "const_array": {"n": 234, "pass_rate": 1.0},
+    "mutable_global": {"n": 983, "pass_rate": 0.9908},
+    "struct": {"n": 246, "pass_rate": 0.9959},
+    "define_object": {"n": 257, "pass_rate": 1.0},
+    "define_function": {"n": 228, "pass_rate": 0.9912},
+    "imouse": {"n": 133, "pass_rate": 0.985},
+    "loop_nonconst": {"n": 198, "pass_rate": 0.9848},
+    "resolution_in_helper": {"n": 1086, "pass_rate": 1.0},
+    "mat_scalars": {"n": 263, "pass_rate": 0.9924}
+  }
+}

@@ -1,0 +1,19 @@
+```glsl
+shader_type canvas_item;
+
+uniform vec4 iMouse;
+
+void fragment() {
+    vec2 coord = vec2(FRAGCOORD.x, SCREEN_PIXEL_SIZE.y - FRAGCOORD.y);
+    vec2 res = 1.0 / SCREEN_PIXEL_SIZE;
+    float time = TIME;
+
+    int x = int(coord.x * res.x) + int(time * 40.0);
+    int y = int(coord.y * res.y);
+    int v = (x ^ y) & 255;
+    int w = (x & y) & 255;
+    int u = (x ^ (y * 2)) & 255;
+
+    COLOR = vec4(float(v) / 255.0, float(u) / 255.0 * 0.6, float(w) / 255.0, 1.0);
+}
+```

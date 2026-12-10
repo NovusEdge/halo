@@ -1,0 +1,464 @@
+{
+  "items": "evalsets/probe.jsonl",
+  "items_sha256": "324d230d16b7b022b80d3f39327a934026ea8dbec5e69e3f886017162268d9c0",
+  "limit": 100,
+  "prompt": "rulebook",
+  "harness_version": "1",
+  "systems": {
+    "converter": {
+      "n": 100,
+      "pass_rate": 0.56,
+      "pass_ci95": [
+        0.4623,
+        0.6533
+      ],
+      "compile_rate": 0.56,
+      "failures": {
+        "no_port": 0,
+        "compile": 44,
+        "timeout": 0,
+        "mismatch": 0,
+        "source": 0,
+        "harness": 0
+      },
+      "compiled_blank_or_static": 0,
+      "pass_rate_by_construct": {
+        "int_float": {
+          "n": 33,
+          "pass_rate": 0.4848
+        },
+        "mod": {
+          "n": 36,
+          "pass_rate": 0.5
+        },
+        "atan2": {
+          "n": 38,
+          "pass_rate": 0.5526
+        },
+        "const_array": {
+          "n": 18,
+          "pass_rate": 0.8889
+        },
+        "mutable_global": {
+          "n": 29,
+          "pass_rate": 0.0
+        },
+        "struct": {
+          "n": 20,
+          "pass_rate": 0.7
+        },
+        "define_object": {
+          "n": 9,
+          "pass_rate": 0.5556
+        },
+        "define_function": {
+          "n": 18,
+          "pass_rate": 0.7222
+        },
+        "imouse": {
+          "n": 23,
+          "pass_rate": 0.1739
+        },
+        "loop_nonconst": {
+          "n": 23,
+          "pass_rate": 0.4783
+        },
+        "resolution_in_helper": {
+          "n": 15,
+          "pass_rate": 0.0
+        },
+        "mat_scalars": {
+          "n": 12,
+          "pass_rate": 0.5
+        }
+      },
+      "rows": 100,
+      "attempts_scored": 1,
+      "pass_within_attempts": [
+        0.56
+      ],
+      "on_converter_failures": {
+        "n": 44,
+        "pass_within_attempts": [
+          0.0
+        ]
+      },
+      "first_attempt_compile_share": 1.0,
+      "top_compile_errors": [
+        [
+          "Expected initialization of constant.",
+          29
+        ],
+        [
+          "Unknown identifier in expression: 'iResolution'.",
+          12
+        ],
+        [
+          "Invalid arguments for the built-in function: \"vec3(int,int,int)\".",
+          3
+        ]
+      ],
+      "generation_errors": 0,
+      "truncated": 0,
+      "mean_completion_tokens": 0.0
+    },
+    "gpt-oss-20b": {
+      "n": 100,
+      "pass_rate": 0.75,
+      "pass_ci95": [
+        0.657,
+        0.8245
+      ],
+      "compile_rate": 0.75,
+      "failures": {
+        "no_port": 0,
+        "compile": 25,
+        "timeout": 0,
+        "mismatch": 0,
+        "source": 0,
+        "harness": 0
+      },
+      "compiled_blank_or_static": 0,
+      "pass_rate_by_construct": {
+        "int_float": {
+          "n": 33,
+          "pass_rate": 0.6364
+        },
+        "mod": {
+          "n": 36,
+          "pass_rate": 0.6944
+        },
+        "atan2": {
+          "n": 38,
+          "pass_rate": 0.7368
+        },
+        "const_array": {
+          "n": 18,
+          "pass_rate": 0.8889
+        },
+        "mutable_global": {
+          "n": 29,
+          "pass_rate": 0.3793
+        },
+        "struct": {
+          "n": 20,
+          "pass_rate": 0.85
+        },
+        "define_object": {
+          "n": 9,
+          "pass_rate": 0.6667
+        },
+        "define_function": {
+          "n": 18,
+          "pass_rate": 0.7778
+        },
+        "imouse": {
+          "n": 23,
+          "pass_rate": 0.4783
+        },
+        "loop_nonconst": {
+          "n": 23,
+          "pass_rate": 0.6522
+        },
+        "resolution_in_helper": {
+          "n": 15,
+          "pass_rate": 0.6667
+        },
+        "mat_scalars": {
+          "n": 12,
+          "pass_rate": 0.4167
+        }
+      },
+      "rows": 100,
+      "attempts_scored": 3,
+      "pass_within_attempts": [
+        0.75,
+        0.93,
+        0.96
+      ],
+      "on_converter_failures": {
+        "n": 44,
+        "pass_within_attempts": [
+          0.5,
+          0.8636,
+          0.9318
+        ]
+      },
+      "first_attempt_compile_share": 1.0,
+      "top_compile_errors": [
+        [
+          "Expected initialization of constant.",
+          14
+        ],
+        [
+          "Redefinition of 'PI'.",
+          7
+        ],
+        [
+          "Invalid arguments for the built-in function: \"vec3(int,float,int)\".",
+          2
+        ],
+        [
+          "Invalid arguments for the built-in function: \"mat2(float,float,float,float)\".",
+          1
+        ],
+        [
+          "Invalid arguments for the built-in function: \"vec3(int,int,int)\".",
+          1
+        ]
+      ],
+      "generation_errors": 0,
+      "truncated": 0,
+      "mean_completion_tokens": 1135.2
+    },
+    "ministral-3-8b": {
+      "n": 100,
+      "pass_rate": 0.17,
+      "pass_ci95": [
+        0.1089,
+        0.2555
+      ],
+      "compile_rate": 0.46,
+      "failures": {
+        "no_port": 0,
+        "compile": 54,
+        "timeout": 0,
+        "mismatch": 29,
+        "source": 0,
+        "harness": 0
+      },
+      "compiled_blank_or_static": 0,
+      "pass_rate_by_construct": {
+        "int_float": {
+          "n": 33,
+          "pass_rate": 0.2424
+        },
+        "mod": {
+          "n": 36,
+          "pass_rate": 0.0833
+        },
+        "atan2": {
+          "n": 38,
+          "pass_rate": 0.1842
+        },
+        "const_array": {
+          "n": 18,
+          "pass_rate": 0.3889
+        },
+        "mutable_global": {
+          "n": 29,
+          "pass_rate": 0.0
+        },
+        "struct": {
+          "n": 20,
+          "pass_rate": 0.35
+        },
+        "define_object": {
+          "n": 9,
+          "pass_rate": 0.0
+        },
+        "define_function": {
+          "n": 18,
+          "pass_rate": 0.2778
+        },
+        "imouse": {
+          "n": 23,
+          "pass_rate": 0.087
+        },
+        "loop_nonconst": {
+          "n": 23,
+          "pass_rate": 0.2174
+        },
+        "resolution_in_helper": {
+          "n": 15,
+          "pass_rate": 0.0
+        },
+        "mat_scalars": {
+          "n": 12,
+          "pass_rate": 0.0
+        }
+      },
+      "rows": 100,
+      "attempts_scored": 3,
+      "pass_within_attempts": [
+        0.17,
+        0.29,
+        0.3
+      ],
+      "on_converter_failures": {
+        "n": 44,
+        "pass_within_attempts": [
+          0.0,
+          0.1364,
+          0.1364
+        ]
+      },
+      "first_attempt_compile_share": 0.6506,
+      "top_compile_errors": [
+        [
+          "Expected initialization of constant.",
+          23
+        ],
+        [
+          "Invalid arguments for the built-in function: \"mat2(float,float,float,float)\".",
+          7
+        ],
+        [
+          "Unknown identifier in expression: 'SCREEN_PIXEL_SIZE'.",
+          7
+        ],
+        [
+          "Redefinition of 'PI'.",
+          4
+        ],
+        [
+          "Invalid arguments for the built-in function: \"vec3(int,int,int)\".",
+          3
+        ]
+      ],
+      "generation_errors": 0,
+      "truncated": 0,
+      "mean_completion_tokens": 1106.1
+    },
+    "qwen3.5-9b": {
+      "n": 100,
+      "pass_rate": 0.16,
+      "pass_ci95": [
+        0.101,
+        0.2442
+      ],
+      "compile_rate": 0.16,
+      "failures": {
+        "no_port": 0,
+        "compile": 84,
+        "timeout": 0,
+        "mismatch": 0,
+        "source": 0,
+        "harness": 0
+      },
+      "compiled_blank_or_static": 0,
+      "pass_rate_by_construct": {
+        "int_float": {
+          "n": 33,
+          "pass_rate": 0.1515
+        },
+        "mod": {
+          "n": 36,
+          "pass_rate": 0.0556
+        },
+        "atan2": {
+          "n": 38,
+          "pass_rate": 0.1053
+        },
+        "const_array": {
+          "n": 18,
+          "pass_rate": 0.5556
+        },
+        "mutable_global": {
+          "n": 29,
+          "pass_rate": 0.0345
+        },
+        "struct": {
+          "n": 20,
+          "pass_rate": 0.35
+        },
+        "define_object": {
+          "n": 9,
+          "pass_rate": 0.1111
+        },
+        "define_function": {
+          "n": 18,
+          "pass_rate": 0.1667
+        },
+        "imouse": {
+          "n": 23,
+          "pass_rate": 0.087
+        },
+        "loop_nonconst": {
+          "n": 23,
+          "pass_rate": 0.2174
+        },
+        "resolution_in_helper": {
+          "n": 15,
+          "pass_rate": 0.2
+        },
+        "mat_scalars": {
+          "n": 12,
+          "pass_rate": 0.0
+        }
+      },
+      "rows": 100,
+      "attempts_scored": 3,
+      "pass_within_attempts": [
+        0.16,
+        0.19,
+        0.24
+      ],
+      "on_converter_failures": {
+        "n": 44,
+        "pass_within_attempts": [
+          0.0909,
+          0.1136,
+          0.1364
+        ]
+      },
+      "first_attempt_compile_share": 1.0,
+      "top_compile_errors": [
+        [
+          "Expected a ',' or ';'.",
+          46
+        ],
+        [
+          "Unknown identifier in expression: 'iResolution'.",
+          15
+        ],
+        [
+          "No matching function found for: 'rot2'.",
+          5
+        ],
+        [
+          "Unknown identifier in expression: 'iTime'.",
+          5
+        ],
+        [
+          "Invalid arguments for the built-in function: \"mat2(float,float,float,float)\".",
+          3
+        ]
+      ],
+      "generation_errors": 0,
+      "truncated": 0,
+      "mean_completion_tokens": 1152.5
+    }
+  },
+  "missing_candidates": [],
+  "paired_zero_shot": {
+    "gpt-oss-20b vs ministral-3-8b": {
+      "shared": 100,
+      "only_first": 59,
+      "only_second": 1,
+      "p_value": 0.0
+    },
+    "gpt-oss-20b vs qwen3.5-9b": {
+      "shared": 100,
+      "only_first": 60,
+      "only_second": 1,
+      "p_value": 0.0
+    },
+    "ministral-3-8b vs qwen3.5-9b": {
+      "shared": 100,
+      "only_first": 10,
+      "only_second": 9,
+      "p_value": 1.0
+    }
+  },
+  "recommendation": {
+    "model": "qwen3.5-9b",
+    "track": "ft-hf",
+    "rule": "most headroom among candidates passing 10-70%",
+    "tied_with": [
+      "ministral-3-8b"
+    ],
+    "note": "a tie goes to the less crowded track, which the orchestrator settles with the owner"
+  },
+  "repair_notes": []
+}

@@ -1,0 +1,17 @@
+{
+  "ifeval": {
+    "harness": "lm-eval[api,ifeval]==0.4.13",
+    "task": "ifeval",
+    "task_version": 4.0,
+    "dataset": "google/IFEval",
+    "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+    "revision_note": "The task does not pin a revision (dataset_kwargs is null in the results files) and the run recorded none. This sha is the Hub's head (`hf datasets info`, read 2026-12-08), last modified 2024-08-14, before every IFEval run here, so it is the head they read.",
+    "licence": "apache-2.0",
+    "licence_source": "the Hub dataset's tag license:apache-2.0 (`hf datasets info google/IFEval`); the card_data field came back empty, so the tag is the only machine-readable statement read",
+    "role": "instruction arm of the general-skills check (all 541 prompts)",
+    "sources": {
+      "harness, task, task_version, dataset": "modal/serve.py:LM_EVAL and ifeval_remote (`--tasks ifeval`); work/general/ifeval/sftc-1/ifeval/__mnt__pl__merged__sft-c/results_2026-12-07T10-16-24.339836.json (lm_eval_version 0.4.13, configs.ifeval.dataset_path google/IFEval, dataset_kwargs null, versions.ifeval 4.0)",
+      "revision, licence": "Hub metadata read with `hf datasets info google/IFEval --format json` (sha, last_modified, tags)"
+    }
+  }
+}

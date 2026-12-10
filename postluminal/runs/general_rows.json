@@ -1,0 +1,17 @@
+{
+  "base_model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "answered": {"requests": 1900, "temperature": 0, "max_tokens": 3584, "completion_tokens": 1367770, "elapsed_s": 721.3},
+  "kept": {"chat": 771, "math": 339, "knowledge": 252, "tools": 223},
+  "kept_total": 1585,
+  "dropped": {"chat:length": 29, "math:wrong": 61, "knowledge:wrong": 48, "tools:wrong": 177},
+  "tools_dropped_by_kind": {"arguments_differ": 82, "different_function": 50, "no_call": 45},
+  "grader_note": "tool arguments compare by value, so 1 and 1.0 match (2 rows); knowledge rows keep only a reply that opens with the right bare letter, as their prompt asks (all 252); the rest of the drops are real mismatches",
+  "sources": {
+    "chat": {"dataset": "HuggingFaceH4/ultrachat_200k", "split": "train_sft", "licence": "MIT"},
+    "math": {"dataset": "openai/gsm8k", "split": "main/train", "licence": "MIT"},
+    "knowledge": {"dataset": "cais/mmlu", "split": "all/auxiliary_train", "licence": "MIT"},
+    "tools": {"dataset": "NousResearch/hermes-function-calling-v1", "split": "func_calling_singleturn/train", "licence": "Apache-2.0"}
+  },
+  "answers": {"by": "mistralai/Ministral-3-8B-Instruct-2512-BF16", "licence": "Apache-2.0"},
+  "source_revisions_and_hashes": "runs/general_sources.json"
+}

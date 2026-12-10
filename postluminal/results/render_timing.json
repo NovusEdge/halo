@@ -1,0 +1,189 @@
+{
+  "rows": [
+    {
+      "pair": "01_gradient_time",
+      "frames": 6,
+      "reference_s_per_frame": 0.00868742016670391,
+      "godot_s_per_frame": 0.024094424166681467
+    },
+    {
+      "pair": "02_checker_intdiv",
+      "frames": 6,
+      "reference_s_per_frame": 0.005657442499947744,
+      "godot_s_per_frame": 0.01817696750003961
+    },
+    {
+      "pair": "03_rings_mouse_array",
+      "frames": 12,
+      "reference_s_per_frame": 0.0036909695833552783,
+      "godot_s_per_frame": 0.013820279750007103
+    },
+    {
+      "pair": "04_sdf_circle_aa",
+      "frames": 6,
+      "reference_s_per_frame": 0.00490956033324134,
+      "godot_s_per_frame": 0.018163036500027374
+    },
+    {
+      "pair": "05_sdf_box_rotate",
+      "frames": 6,
+      "reference_s_per_frame": 0.006377145166576763,
+      "godot_s_per_frame": 0.02743316399998245
+    },
+    {
+      "pair": "06_polar_flower",
+      "frames": 6,
+      "reference_s_per_frame": 0.00702758483339494,
+      "godot_s_per_frame": 0.020953144333361706
+    },
+    {
+      "pair": "07_mod_tiling_negative",
+      "frames": 6,
+      "reference_s_per_frame": 0.005820992500048305,
+      "godot_s_per_frame": 0.017497799166752277
+    },
+    {
+      "pair": "08_fract_stripes",
+      "frames": 6,
+      "reference_s_per_frame": 0.003937981833435818,
+      "godot_s_per_frame": 0.018548938333424303
+    },
+    {
+      "pair": "09_value_noise_sinhash",
+      "frames": 6,
+      "reference_s_per_frame": 0.005864405500081678,
+      "godot_s_per_frame": 0.03503559000000678
+    },
+    {
+      "pair": "10_value_noise_inthash",
+      "frames": 6,
+      "reference_s_per_frame": 0.005952356999993451,
+      "godot_s_per_frame": 0.029830762833322904
+    },
+    {
+      "pair": "11_fbm_clouds",
+      "frames": 6,
+      "reference_s_per_frame": 0.014706408833414267,
+      "godot_s_per_frame": 0.037653982666597585
+    },
+    {
+      "pair": "12_domain_warp",
+      "frames": 6,
+      "reference_s_per_frame": 0.04627520199998495,
+      "godot_s_per_frame": 0.060541178333399635
+    },
+    {
+      "pair": "13_cosine_palette",
+      "frames": 6,
+      "reference_s_per_frame": 0.00543949049991473,
+      "godot_s_per_frame": 0.017428948500006907
+    },
+    {
+      "pair": "14_raymarch_sphere",
+      "frames": 6,
+      "reference_s_per_frame": 0.007497935000022456,
+      "godot_s_per_frame": 0.019137413333434477
+    },
+    {
+      "pair": "15_raymarch_repeat",
+      "frames": 6,
+      "reference_s_per_frame": 0.010963111999899411,
+      "godot_s_per_frame": 0.029973270000027696
+    },
+    {
+      "pair": "16_struct_material",
+      "frames": 6,
+      "reference_s_per_frame": 0.007307577999957478,
+      "godot_s_per_frame": 0.027443904166678596
+    },
+    {
+      "pair": "17_define_macros",
+      "frames": 6,
+      "reference_s_per_frame": 0.006798126166662162,
+      "godot_s_per_frame": 0.020379133166746517
+    },
+    {
+      "pair": "18_global_mutable",
+      "frames": 6,
+      "reference_s_per_frame": 0.004480043333387584,
+      "godot_s_per_frame": 0.016524985000008503
+    },
+    {
+      "pair": "19_dynamic_loop_bound",
+      "frames": 6,
+      "reference_s_per_frame": 0.006095147999985784,
+      "godot_s_per_frame": 0.019671444666679843
+    },
+    {
+      "pair": "20_matrix_ops",
+      "frames": 6,
+      "reference_s_per_frame": 0.008121946499917007,
+      "godot_s_per_frame": 0.021481939166733355
+    },
+    {
+      "pair": "21_swizzle_heavy",
+      "frames": 6,
+      "reference_s_per_frame": 0.006394789833393588,
+      "godot_s_per_frame": 0.029084672166694265
+    },
+    {
+      "pair": "22_smooth_min",
+      "frames": 6,
+      "reference_s_per_frame": 0.00496861933334003,
+      "godot_s_per_frame": 0.027203783999993902
+    },
+    {
+      "pair": "23_voronoi",
+      "frames": 6,
+      "reference_s_per_frame": 0.021149662999960128,
+      "godot_s_per_frame": 0.03166268433339307
+    },
+    {
+      "pair": "24_plasma",
+      "frames": 6,
+      "reference_s_per_frame": 0.006909182833320908,
+      "godot_s_per_frame": 0.031913629666632914
+    },
+    {
+      "pair": "25_starfield_layers",
+      "frames": 6,
+      "reference_s_per_frame": 0.011616882666658057,
+      "godot_s_per_frame": 0.027755472000080772
+    },
+    {
+      "pair": "26_mouse_click",
+      "frames": 12,
+      "reference_s_per_frame": 0.0030842703333746613,
+      "godot_s_per_frame": 0.021896049750012025
+    },
+    {
+      "pair": "27_aspect_sensitive",
+      "frames": 6,
+      "reference_s_per_frame": 0.005393724500057336,
+      "godot_s_per_frame": 0.0238923251667984
+    },
+    {
+      "pair": "28_gamma_tonemap",
+      "frames": 6,
+      "reference_s_per_frame": 0.006448239999978493,
+      "godot_s_per_frame": 0.018228524166715943
+    },
+    {
+      "pair": "29_early_return",
+      "frames": 6,
+      "reference_s_per_frame": 0.00757185350009119,
+      "godot_s_per_frame": 0.021033550333262003
+    },
+    {
+      "pair": "30_xor_bits",
+      "frames": 6,
+      "reference_s_per_frame": 0.005244167499919665,
+      "godot_s_per_frame": 0.021198522833401512
+    }
+  ],
+  "median_godot_s_per_frame": 0.02168899445837269,
+  "median_reference_s_per_frame": 0.006385967499985176,
+  "grpo_render_hours_one_container": 0.5783731855566051,
+  "cpu_model": "AMD EPYC",
+  "container_vcpus": 4.0
+}

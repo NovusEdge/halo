@@ -1,0 +1,295 @@
+{
+  "scene": {
+    "sun_shadows": true,
+    "changes": [
+      "Sun shadow_enabled false -> true"
+    ]
+  },
+  "features": [
+    {
+      "name": "VERTEX",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.25011799566664195,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "NORMAL",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.24766504533333014,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "NORMAL_MAP",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.265222195666676,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "ROUGHNESS",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.21619245599996853,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "METALLIC",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.12637587666669484,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "SPECULAR",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.21638963666665254,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "EMISSION",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.21901996666667856,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "RIM",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.22017160666666769,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "CLEARCOAT",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.2444318036666573,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "ANISOTROPY",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.23766360533333378,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "SSS_STRENGTH",
+      "compiled": true,
+      "visible": false,
+      "deterministic": true,
+      "seconds_per_frame": 0.2349515096666437,
+      "allowed": false,
+      "reason": "has no effect in the Compatibility renderer",
+      "compile_error": null
+    },
+    {
+      "name": "BACKLIGHT",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.2361560983333296,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "AO",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.20922188700001243,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "ALPHA",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.18103501566664212,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "ALPHA_SCISSOR_THRESHOLD",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.2317827253333462,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "hint_screen_texture",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.19327287833334594,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "hint_depth_texture",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.17533207033333534,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "hint_normal_roughness_texture",
+      "compiled": false,
+      "visible": false,
+      "deterministic": false,
+      "seconds_per_frame": 0.005747925666658678,
+      "allowed": false,
+      "reason": "does not compile here",
+      "compile_error": "'hint_normal_roughness_texture' is only available when using the Forward+ renderer."
+    },
+    {
+      "name": "light()",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.22037910833334232,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "unshaded",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.1340190780000133,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "cull_disabled",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.24643237066663914,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "blend_add",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.16465938866663996,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "diffuse_toon",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.2449206483333152,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "varying",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.24547601200000221,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "FRAGCOORD",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.2286548299999822,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "CAMERA_POSITION_WORLD",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.21847790300000725,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    },
+    {
+      "name": "instance uniform",
+      "compiled": true,
+      "visible": true,
+      "deterministic": true,
+      "seconds_per_frame": 0.23170818233332588,
+      "allowed": true,
+      "reason": null,
+      "compile_error": null
+    }
+  ],
+  "shadows": {
+    "allowed": true,
+    "deterministic": true,
+    "seconds_per_frame_on": 0.13958569699999165,
+    "seconds_per_frame_off": 0.08154784666665667
+  },
+  "seconds_per_frame": {
+    "640x360": 0.14744073300001523,
+    "960x540": 0.19612768266665626
+  },
+  "slowest_request_s": 0.7956665870000279,
+  "create_timeout_s": 20.0,
+  "godot": "4.7.2.stable.official.ed1daf0bf",
+  "mesa": "Mesa 25.2.8-0ubuntu0.24.04.5",
+  "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)"
+}

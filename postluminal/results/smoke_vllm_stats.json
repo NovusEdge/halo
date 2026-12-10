@@ -1,0 +1,209 @@
+{
+  "rows": [
+    {
+      "pair": "01_gradient_time",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "02_checker_intdiv",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "03_rings_mouse_array",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "04_sdf_circle_aa",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "05_sdf_box_rotate",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "06_polar_flower",
+      "variant": "smoke",
+      "compiled": true,
+      "min_share": {
+        "2": 0.12285698784722222,
+        "3": 0.1743435329861111,
+        "4": 0.2223849826388889,
+        "5": 0.2682020399305556,
+        "6": 0.3066677517361111,
+        "8": 0.3804796006944444,
+        "12": 0.5164659288194444,
+        "16": 0.6150173611111112
+      },
+      "max_mean_abs": 27.799560546875
+    },
+    {
+      "pair": "07_mod_tiling_negative",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "08_fract_stripes",
+      "variant": "smoke",
+      "compiled": true,
+      "min_share": {
+        "2": 0.0023328993055555555,
+        "3": 0.008707682291666666,
+        "4": 0.03125,
+        "5": 0.03125,
+        "6": 0.03333333333333333,
+        "8": 0.0625,
+        "12": 0.07123480902777778,
+        "16": 0.1
+      },
+      "max_mean_abs": 63.998923972800924
+    },
+    {
+      "pair": "09_value_noise_sinhash",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "10_value_noise_inthash",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "11_fbm_clouds",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "12_domain_warp",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "13_cosine_palette",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "14_raymarch_sphere",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "15_raymarch_repeat",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "16_struct_material",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "17_define_macros",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "18_global_mutable",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "19_dynamic_loop_bound",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "20_matrix_ops",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "21_swizzle_heavy",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "22_smooth_min",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "23_voronoi",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "24_plasma",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "25_starfield_layers",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "26_mouse_click",
+      "variant": "smoke",
+      "compiled": true,
+      "min_share": {
+        "2": 0.04332139756944445,
+        "3": 0.06041124131944445,
+        "4": 0.07527669270833333,
+        "5": 0.09171549479166667,
+        "6": 0.10877821180555555,
+        "8": 0.1416015625,
+        "12": 0.2170681423611111,
+        "16": 0.2951931423611111
+      },
+      "max_mean_abs": 27.252531828703702
+    },
+    {
+      "pair": "27_aspect_sensitive",
+      "variant": "smoke",
+      "compiled": true,
+      "min_share": {
+        "2": 0.09133680555555555,
+        "3": 0.12131944444444444,
+        "4": 0.15163194444444444,
+        "5": 0.18069444444444444,
+        "6": 0.20822916666666666,
+        "8": 0.26166666666666666,
+        "12": 0.36711805555555554,
+        "16": 0.47625
+      },
+      "max_mean_abs": 31.793125
+    },
+    {
+      "pair": "28_gamma_tonemap",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "29_early_return",
+      "variant": "smoke",
+      "compiled": false
+    },
+    {
+      "pair": "30_xor_bits",
+      "variant": "smoke",
+      "compiled": true,
+      "min_share": {
+        "2": 0.00010416666666666667,
+        "3": 0.00022569444444444443,
+        "4": 0.0005729166666666667,
+        "5": 0.0009201388888888889,
+        "6": 0.0013368055555555555,
+        "8": 0.0026041666666666665,
+        "12": 0.005669487847222222,
+        "16": 0.010606553819444444
+      },
+      "max_mean_abs": 68.060546875
+    }
+  ]
+}

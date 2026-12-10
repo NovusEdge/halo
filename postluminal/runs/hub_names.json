@@ -1,0 +1,11 @@
+{
+  "namespace": "NovusEdge",
+  "model": "NovusEdge/postluminal-ministral-3-8b",
+  "sft_adapter": "NovusEdge/postluminal-ministral-3-8b-sft-lora",
+  "gguf": "NovusEdge/postluminal-ministral-3-8b-GGUF",
+  "ports": "NovusEdge/postluminal-ports",
+  "evalsets": "NovusEdge/postluminal-evalsets",
+  "trajectories": "NovusEdge/postluminal-trajectories",
+  "space": "NovusEdge/postluminal",
+  "base_model": "mistralai/Ministral-3-8B-Instruct-2512-BF16"
+}

@@ -1,0 +1,1664 @@
+{
+  "model": "base-bare",
+  "seeds": [
+    1
+  ],
+  "prompt": "bare",
+  "temperature": 0.0,
+  "attempts": 3,
+  "harness_version": "1",
+  "max_tokens": 4096,
+  "extra_body": {},
+  "timeout": 20.0,
+  "budget": {
+    "tokenizer": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "tokenizer_revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+    "completion_budget": 4096,
+    "split_applied": true
+  },
+  "environment": {
+    "apt_snapshot": "20261206T000000Z",
+    "mesa": "25.2.8-0ubuntu0.24.04.5",
+    "godot": "4.7.2.stable.official.ed1daf0bf",
+    "setup_seconds": 41,
+    "mesa_measured_cross_host": "25.2.8-0ubuntu0.24.04.5",
+    "mesa_matches_measured": true,
+    "renderers": {
+      "reference": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "godot": "llvmpipe (LLVM 20.1.2, 256 bits)"
+    },
+    "cpu": {
+      "vendor_id": "GenuineIntel",
+      "model_name": "unknown",
+      "avx2": true,
+      "fma": true
+    },
+    "server": {
+      "vllm_version": "0.32.0",
+      "max_model_len": 16384,
+      "canary_prompt_tokens": 728
+    }
+  },
+  "sets": {
+    "fresh-s1": {
+      "n": 600,
+      "converter": {
+        "pass_at_1": 0.6333,
+        "by_construct": {
+          "int_float": {
+            "n": 194,
+            "pass_at_1": 0.567
+          },
+          "mod": {
+            "n": 232,
+            "pass_at_1": 0.6681
+          },
+          "atan2": {
+            "n": 224,
+            "pass_at_1": 0.6786
+          },
+          "const_array": {
+            "n": 148,
+            "pass_at_1": 0.6149
+          },
+          "mutable_global": {
+            "n": 138,
+            "pass_at_1": 0.0
+          },
+          "struct": {
+            "n": 150,
+            "pass_at_1": 0.7
+          },
+          "define_object": {
+            "n": 83,
+            "pass_at_1": 0.6988
+          },
+          "define_function": {
+            "n": 141,
+            "pass_at_1": 0.6454
+          },
+          "imouse": {
+            "n": 138,
+            "pass_at_1": 0.3551
+          },
+          "loop_nonconst": {
+            "n": 137,
+            "pass_at_1": 0.6423
+          },
+          "resolution_in_helper": {
+            "n": 77,
+            "pass_at_1": 0.0
+          },
+          "mat_scalars": {
+            "n": 84,
+            "pass_at_1": 0.631
+          }
+        }
+      },
+      "model": {
+        "n": 600,
+        "pass_at_1": 0.0,
+        "pass_within": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "mean_attempts": 3.0,
+        "harness_or_source_failures": 0,
+        "request_failures": 0,
+        "timeouts": 0,
+        "last_attempt_cut_short": {
+          "length": {
+            "n": 70,
+            "ids": [
+              "eval-1001000012",
+              "eval-1001000064",
+              "eval-1001000070",
+              "eval-1001000073",
+              "eval-1001000080",
+              "eval-1001000082",
+              "eval-1001000085",
+              "eval-1001000095",
+              "eval-1001000101",
+              "eval-1001000121",
+              "eval-1001000128",
+              "eval-1001000131",
+              "eval-1001000135",
+              "eval-1001000148",
+              "eval-1001000156",
+              "eval-1001000157",
+              "eval-1001000170",
+              "eval-1001000174",
+              "eval-1001000192",
+              "eval-1001000197",
+              "eval-1001000201",
+              "eval-1001000203",
+              "eval-1001000206",
+              "eval-1001000215",
+              "eval-1001000218",
+              "eval-1001000229",
+              "eval-1001000238",
+              "eval-1001000244",
+              "eval-1001000250",
+              "eval-1001000261",
+              "eval-1001000263",
+              "eval-1001000277",
+              "eval-1001000282",
+              "eval-1001000293",
+              "eval-1001000300",
+              "eval-1001000315",
+              "eval-1001000317",
+              "eval-1001000325",
+              "eval-1001000330",
+              "eval-1001000335",
+              "eval-1001000337",
+              "eval-1001000358",
+              "eval-1001000359",
+              "eval-1001000366",
+              "eval-1001000367",
+              "eval-1001000369",
+              "eval-1001000376",
+              "eval-1001000377",
+              "eval-1001000391",
+              "eval-1001000395",
+              "eval-1001000405",
+              "eval-1001000413",
+              "eval-1001000416",
+              "eval-1001000428",
+              "eval-1001000446",
+              "eval-1001000448",
+              "eval-1001000456",
+              "eval-1001000458",
+              "eval-1001000465",
+              "eval-1001000484",
+              "eval-1001000496",
+              "eval-1001000519",
+              "eval-1001000524",
+              "eval-1001000534",
+              "eval-1001000556",
+              "eval-1001000562",
+              "eval-1001000563",
+              "eval-1001000572",
+              "eval-1001000575",
+              "eval-1001000593"
+            ]
+          },
+          "overflow": {
+            "n": 0,
+            "ids": []
+          }
+        },
+        "completion_tokens": 2642889,
+        "tokens_per_passing_port": null,
+        "compiled": 0,
+        "mean_worst_psnr": null,
+        "mean_worst_ssim": null,
+        "by_construct": {
+          "int_float": {
+            "n": 194,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mod": {
+            "n": 232,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "atan2": {
+            "n": 224,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "const_array": {
+            "n": 148,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mutable_global": {
+            "n": 138,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "struct": {
+            "n": 150,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "define_object": {
+            "n": 83,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "define_function": {
+            "n": 141,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "imouse": {
+            "n": 138,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "loop_nonconst": {
+            "n": 137,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "resolution_in_helper": {
+            "n": 77,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mat_scalars": {
+            "n": 84,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          }
+        }
+      },
+      "model_on_converter_failures": {
+        "n": 220,
+        "pass_at_1": 0.0,
+        "pass_within": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "mean_attempts": 3.0,
+        "harness_or_source_failures": 0,
+        "request_failures": 0,
+        "timeouts": 0,
+        "last_attempt_cut_short": {
+          "length": {
+            "n": 32,
+            "ids": [
+              "eval-1001000012",
+              "eval-1001000064",
+              "eval-1001000073",
+              "eval-1001000080",
+              "eval-1001000082",
+              "eval-1001000085",
+              "eval-1001000095",
+              "eval-1001000121",
+              "eval-1001000156",
+              "eval-1001000157",
+              "eval-1001000170",
+              "eval-1001000174",
+              "eval-1001000201",
+              "eval-1001000218",
+              "eval-1001000238",
+              "eval-1001000250",
+              "eval-1001000261",
+              "eval-1001000277",
+              "eval-1001000282",
+              "eval-1001000337",
+              "eval-1001000359",
+              "eval-1001000395",
+              "eval-1001000405",
+              "eval-1001000416",
+              "eval-1001000446",
+              "eval-1001000456",
+              "eval-1001000458",
+              "eval-1001000465",
+              "eval-1001000484",
+              "eval-1001000524",
+              "eval-1001000534",
+              "eval-1001000556"
+            ]
+          },
+          "overflow": {
+            "n": 0,
+            "ids": []
+          }
+        },
+        "completion_tokens": 1107851,
+        "tokens_per_passing_port": null,
+        "compiled": 0,
+        "mean_worst_psnr": null,
+        "mean_worst_ssim": null,
+        "by_construct": {
+          "int_float": {
+            "n": 84,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mod": {
+            "n": 77,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "atan2": {
+            "n": 72,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "const_array": {
+            "n": 57,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mutable_global": {
+            "n": 138,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "struct": {
+            "n": 45,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "define_object": {
+            "n": 25,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "define_function": {
+            "n": 50,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "imouse": {
+            "n": 89,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "loop_nonconst": {
+            "n": 49,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "resolution_in_helper": {
+            "n": 77,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mat_scalars": {
+            "n": 31,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          }
+        }
+      },
+      "converter_then_model": {
+        "n": 600,
+        "pass_at_1": 0.6333,
+        "pass_within": {
+          "1": 0.6333,
+          "2": 0.6533,
+          "3": 0.655
+        },
+        "mean_attempts": 1.713,
+        "harness_or_source_failures": 0,
+        "request_failures": 0,
+        "timeouts": 0,
+        "last_attempt_cut_short": {
+          "length": {
+            "n": 4,
+            "ids": [
+              "eval-1001000114",
+              "eval-1001000119",
+              "eval-1001000193",
+              "eval-1001000544"
+            ]
+          },
+          "overflow": {
+            "n": 0,
+            "ids": []
+          }
+        },
+        "completion_tokens": 557808,
+        "tokens_per_passing_port": 1419.4,
+        "compiled": 380,
+        "mean_worst_psnr": 58.266,
+        "mean_worst_ssim": 0.9996,
+        "by_construct": {
+          "int_float": {
+            "n": 194,
+            "pass_at_1": 0.567,
+            "pass_within": 0.6289,
+            "mean_attempts": 1.809,
+            "tokens_per_passing_port": 1773.8,
+            "compiled": 110,
+            "mean_worst_psnr": 58.056,
+            "mean_worst_ssim": 0.9995
+          },
+          "mod": {
+            "n": 232,
+            "pass_at_1": 0.6681,
+            "pass_within": 0.6853,
+            "mean_attempts": 1.647,
+            "tokens_per_passing_port": 1252.5,
+            "compiled": 155,
+            "mean_worst_psnr": 58.153,
+            "mean_worst_ssim": 0.9996
+          },
+          "atan2": {
+            "n": 224,
+            "pass_at_1": 0.6786,
+            "pass_within": 0.6875,
+            "mean_attempts": 1.634,
+            "tokens_per_passing_port": 1204.3,
+            "compiled": 152,
+            "mean_worst_psnr": 58.316,
+            "mean_worst_ssim": 0.9995
+          },
+          "const_array": {
+            "n": 148,
+            "pass_at_1": 0.6149,
+            "pass_within": 0.6419,
+            "mean_attempts": 1.743,
+            "tokens_per_passing_port": 1617.7,
+            "compiled": 91,
+            "mean_worst_psnr": 57.592,
+            "mean_worst_ssim": 0.9995
+          },
+          "mutable_global": {
+            "n": 138,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "struct": {
+            "n": 150,
+            "pass_at_1": 0.7,
+            "pass_within": 0.72,
+            "mean_attempts": 1.58,
+            "tokens_per_passing_port": 1102.2,
+            "compiled": 105,
+            "mean_worst_psnr": 58.337,
+            "mean_worst_ssim": 0.9996
+          },
+          "define_object": {
+            "n": 83,
+            "pass_at_1": 0.6988,
+            "pass_within": 0.6988,
+            "mean_attempts": 1.602,
+            "tokens_per_passing_port": 1195.1,
+            "compiled": 58,
+            "mean_worst_psnr": 58.153,
+            "mean_worst_ssim": 0.9995
+          },
+          "define_function": {
+            "n": 141,
+            "pass_at_1": 0.6454,
+            "pass_within": 0.6667,
+            "mean_attempts": 1.688,
+            "tokens_per_passing_port": 1402.7,
+            "compiled": 91,
+            "mean_worst_psnr": 58.255,
+            "mean_worst_ssim": 0.9995
+          },
+          "imouse": {
+            "n": 138,
+            "pass_at_1": 0.3551,
+            "pass_within": 0.3551,
+            "mean_attempts": 2.29,
+            "tokens_per_passing_port": 4899.9,
+            "compiled": 49,
+            "mean_worst_psnr": 58.213,
+            "mean_worst_ssim": 0.9995
+          },
+          "loop_nonconst": {
+            "n": 137,
+            "pass_at_1": 0.6423,
+            "pass_within": 0.6642,
+            "mean_attempts": 1.693,
+            "tokens_per_passing_port": 1548.8,
+            "compiled": 88,
+            "mean_worst_psnr": 57.802,
+            "mean_worst_ssim": 0.9995
+          },
+          "resolution_in_helper": {
+            "n": 77,
+            "pass_at_1": 0.0,
+            "pass_within": 0.013,
+            "mean_attempts": 2.987,
+            "tokens_per_passing_port": 197699.0,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mat_scalars": {
+            "n": 84,
+            "pass_at_1": 0.631,
+            "pass_within": 0.631,
+            "mean_attempts": 1.738,
+            "tokens_per_passing_port": 1555.2,
+            "compiled": 53,
+            "mean_worst_psnr": 58.538,
+            "mean_worst_ssim": 0.9996
+          }
+        }
+      }
+    },
+    "set3": {
+      "budget_split": {
+        "over_budget_ids": [
+          "r-radiant-aurora-veil",
+          "r-radiant-gilded-fracture",
+          "r-radiant-neon-drive",
+          "r-radiant-scream-wave",
+          "r-radiant-sugar-glass",
+          "r-radiant-thunder-sermon"
+        ],
+        "fits_the_budget": {
+          "n": 21,
+          "model": {
+            "n": 21,
+            "pass_at_1": 0.0,
+            "pass_within": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            },
+            "mean_attempts": 3.0,
+            "harness_or_source_failures": 0,
+            "request_failures": 0,
+            "timeouts": 0,
+            "last_attempt_cut_short": {
+              "length": {
+                "n": 4,
+                "ids": [
+                  "r-paper-mesh-gradient",
+                  "r-paper-neuro-noise",
+                  "r-paper-perlin-noise",
+                  "r-paper-simplex-noise"
+                ]
+              },
+              "overflow": {
+                "n": 0,
+                "ids": []
+              }
+            },
+            "completion_tokens": 125987,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null,
+            "by_construct": {
+              "int_float": {
+                "n": 10,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "mod": {
+                "n": 6,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "atan2": {
+                "n": 7,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "const_array": {
+                "n": 5,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "define_object": {
+                "n": 15,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "imouse": {
+                "n": 9,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "loop_nonconst": {
+                "n": 2,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "resolution_in_helper": {
+                "n": 9,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "mat_scalars": {
+                "n": 10,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "derivative": {
+                "n": 5,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              }
+            }
+          },
+          "converter_then_model": {
+            "n": 21,
+            "pass_at_1": 0.5714,
+            "pass_within": {
+              "1": 0.5714,
+              "2": 0.5714,
+              "3": 0.5714
+            },
+            "mean_attempts": 1.857,
+            "harness_or_source_failures": 0,
+            "request_failures": 0,
+            "timeouts": 0,
+            "last_attempt_cut_short": {
+              "length": {
+                "n": 1,
+                "ids": [
+                  "r-paper-mesh-gradient"
+                ]
+              },
+              "overflow": {
+                "n": 0,
+                "ids": []
+              }
+            },
+            "completion_tokens": 34224,
+            "tokens_per_passing_port": 2852.0,
+            "compiled": 12,
+            "mean_worst_psnr": 66.125,
+            "mean_worst_ssim": 0.9997,
+            "by_construct": {
+              "int_float": {
+                "n": 10,
+                "pass_at_1": 0.4,
+                "pass_within": 0.4,
+                "mean_attempts": 2.2,
+                "tokens_per_passing_port": 6567.2,
+                "compiled": 4,
+                "mean_worst_psnr": 71.157,
+                "mean_worst_ssim": 0.9998
+              },
+              "mod": {
+                "n": 6,
+                "pass_at_1": 0.5,
+                "pass_within": 0.5,
+                "mean_attempts": 2.0,
+                "tokens_per_passing_port": 4185.0,
+                "compiled": 3,
+                "mean_worst_psnr": 72.796,
+                "mean_worst_ssim": 0.9999
+              },
+              "atan2": {
+                "n": 7,
+                "pass_at_1": 0.5714,
+                "pass_within": 0.5714,
+                "mean_attempts": 1.857,
+                "tokens_per_passing_port": 2569.5,
+                "compiled": 4,
+                "mean_worst_psnr": 78.036,
+                "mean_worst_ssim": 0.9994
+              },
+              "const_array": {
+                "n": 5,
+                "pass_at_1": 0.2,
+                "pass_within": 0.2,
+                "mean_attempts": 2.6,
+                "tokens_per_passing_port": 20960.0,
+                "compiled": 1,
+                "mean_worst_psnr": 100.0,
+                "mean_worst_ssim": 1.0
+              },
+              "define_object": {
+                "n": 15,
+                "pass_at_1": 0.5333,
+                "pass_within": 0.5333,
+                "mean_attempts": 1.933,
+                "tokens_per_passing_port": 3660.4,
+                "compiled": 8,
+                "mean_worst_psnr": 69.384,
+                "mean_worst_ssim": 0.9996
+              },
+              "imouse": {
+                "n": 9,
+                "pass_at_1": 1.0,
+                "pass_within": 1.0,
+                "mean_attempts": 1.0,
+                "tokens_per_passing_port": 0.0,
+                "compiled": 9,
+                "mean_worst_psnr": 59.011,
+                "mean_worst_ssim": 0.9996
+              },
+              "loop_nonconst": {
+                "n": 2,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "resolution_in_helper": {
+                "n": 9,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "mat_scalars": {
+                "n": 10,
+                "pass_at_1": 0.5,
+                "pass_within": 0.5,
+                "mean_attempts": 2.0,
+                "tokens_per_passing_port": 3152.6,
+                "compiled": 5,
+                "mean_worst_psnr": 68.943,
+                "mean_worst_ssim": 0.9999
+              },
+              "derivative": {
+                "n": 5,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              }
+            }
+          }
+        },
+        "full_set": {
+          "n": 27,
+          "model": {
+            "n": 27,
+            "pass_at_1": 0.0,
+            "pass_within": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            },
+            "mean_attempts": 3.0,
+            "harness_or_source_failures": 0,
+            "request_failures": 0,
+            "timeouts": 0,
+            "last_attempt_cut_short": {
+              "length": {
+                "n": 9,
+                "ids": [
+                  "r-paper-mesh-gradient",
+                  "r-paper-neuro-noise",
+                  "r-paper-perlin-noise",
+                  "r-paper-simplex-noise",
+                  "r-radiant-aurora-veil",
+                  "r-radiant-gilded-fracture",
+                  "r-radiant-neon-drive",
+                  "r-radiant-sugar-glass",
+                  "r-radiant-thunder-sermon"
+                ]
+              },
+              "overflow": {
+                "n": 0,
+                "ids": []
+              }
+            },
+            "completion_tokens": 195072,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null,
+            "by_construct": {
+              "int_float": {
+                "n": 12,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "mod": {
+                "n": 9,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "atan2": {
+                "n": 8,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "const_array": {
+                "n": 5,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "define_object": {
+                "n": 19,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "imouse": {
+                "n": 15,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "loop_nonconst": {
+                "n": 2,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "resolution_in_helper": {
+                "n": 9,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "mat_scalars": {
+                "n": 10,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "derivative": {
+                "n": 5,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              }
+            }
+          },
+          "converter_then_model": {
+            "n": 27,
+            "pass_at_1": 0.6667,
+            "pass_within": {
+              "1": 0.6667,
+              "2": 0.6667,
+              "3": 0.6667
+            },
+            "mean_attempts": 1.667,
+            "harness_or_source_failures": 0,
+            "request_failures": 0,
+            "timeouts": 0,
+            "last_attempt_cut_short": {
+              "length": {
+                "n": 1,
+                "ids": [
+                  "r-paper-mesh-gradient"
+                ]
+              },
+              "overflow": {
+                "n": 0,
+                "ids": []
+              }
+            },
+            "completion_tokens": 34224,
+            "tokens_per_passing_port": 1901.3,
+            "compiled": 18,
+            "mean_worst_psnr": 62.7,
+            "mean_worst_ssim": 0.9994,
+            "by_construct": {
+              "int_float": {
+                "n": 12,
+                "pass_at_1": 0.5,
+                "pass_within": 0.5,
+                "mean_attempts": 2.0,
+                "tokens_per_passing_port": 4378.2,
+                "compiled": 6,
+                "mean_worst_psnr": 65.773,
+                "mean_worst_ssim": 0.9993
+              },
+              "mod": {
+                "n": 9,
+                "pass_at_1": 0.6667,
+                "pass_within": 0.6667,
+                "mean_attempts": 1.667,
+                "tokens_per_passing_port": 2092.5,
+                "compiled": 6,
+                "mean_worst_psnr": 63.931,
+                "mean_worst_ssim": 0.9991
+              },
+              "atan2": {
+                "n": 8,
+                "pass_at_1": 0.625,
+                "pass_within": 0.625,
+                "mean_attempts": 1.75,
+                "tokens_per_passing_port": 2055.6,
+                "compiled": 5,
+                "mean_worst_psnr": 73.463,
+                "mean_worst_ssim": 0.9993
+              },
+              "const_array": {
+                "n": 5,
+                "pass_at_1": 0.2,
+                "pass_within": 0.2,
+                "mean_attempts": 2.6,
+                "tokens_per_passing_port": 20960.0,
+                "compiled": 1,
+                "mean_worst_psnr": 100.0,
+                "mean_worst_ssim": 1.0
+              },
+              "define_object": {
+                "n": 19,
+                "pass_at_1": 0.6316,
+                "pass_within": 0.6316,
+                "mean_attempts": 1.737,
+                "tokens_per_passing_port": 2440.2,
+                "compiled": 12,
+                "mean_worst_psnr": 64.633,
+                "mean_worst_ssim": 0.9993
+              },
+              "imouse": {
+                "n": 15,
+                "pass_at_1": 1.0,
+                "pass_within": 1.0,
+                "mean_attempts": 1.0,
+                "tokens_per_passing_port": 0.0,
+                "compiled": 15,
+                "mean_worst_psnr": 57.747,
+                "mean_worst_ssim": 0.9993
+              },
+              "loop_nonconst": {
+                "n": 2,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "resolution_in_helper": {
+                "n": 9,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              },
+              "mat_scalars": {
+                "n": 10,
+                "pass_at_1": 0.5,
+                "pass_within": 0.5,
+                "mean_attempts": 2.0,
+                "tokens_per_passing_port": 3152.6,
+                "compiled": 5,
+                "mean_worst_psnr": 68.943,
+                "mean_worst_ssim": 0.9999
+              },
+              "derivative": {
+                "n": 5,
+                "pass_at_1": 0.0,
+                "pass_within": 0.0,
+                "mean_attempts": 3.0,
+                "tokens_per_passing_port": null,
+                "compiled": 0,
+                "mean_worst_psnr": null,
+                "mean_worst_ssim": null
+              }
+            }
+          }
+        }
+      },
+      "n": 27,
+      "converter": {
+        "pass_at_1": 0.6667,
+        "by_construct": {
+          "int_float": {
+            "n": 12,
+            "pass_at_1": 0.5
+          },
+          "mod": {
+            "n": 9,
+            "pass_at_1": 0.6667
+          },
+          "atan2": {
+            "n": 8,
+            "pass_at_1": 0.625
+          },
+          "const_array": {
+            "n": 5,
+            "pass_at_1": 0.2
+          },
+          "define_object": {
+            "n": 19,
+            "pass_at_1": 0.6316
+          },
+          "imouse": {
+            "n": 15,
+            "pass_at_1": 1.0
+          },
+          "loop_nonconst": {
+            "n": 2,
+            "pass_at_1": 0.0
+          },
+          "resolution_in_helper": {
+            "n": 9,
+            "pass_at_1": 0.0
+          },
+          "mat_scalars": {
+            "n": 10,
+            "pass_at_1": 0.5
+          },
+          "derivative": {
+            "n": 5,
+            "pass_at_1": 0.0
+          }
+        }
+      },
+      "model": {
+        "n": 27,
+        "pass_at_1": 0.0,
+        "pass_within": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "mean_attempts": 3.0,
+        "harness_or_source_failures": 0,
+        "request_failures": 0,
+        "timeouts": 0,
+        "last_attempt_cut_short": {
+          "length": {
+            "n": 9,
+            "ids": [
+              "r-paper-mesh-gradient",
+              "r-paper-neuro-noise",
+              "r-paper-perlin-noise",
+              "r-paper-simplex-noise",
+              "r-radiant-aurora-veil",
+              "r-radiant-gilded-fracture",
+              "r-radiant-neon-drive",
+              "r-radiant-sugar-glass",
+              "r-radiant-thunder-sermon"
+            ]
+          },
+          "overflow": {
+            "n": 0,
+            "ids": []
+          }
+        },
+        "completion_tokens": 195072,
+        "tokens_per_passing_port": null,
+        "compiled": 0,
+        "mean_worst_psnr": null,
+        "mean_worst_ssim": null,
+        "by_construct": {
+          "int_float": {
+            "n": 12,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mod": {
+            "n": 9,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "atan2": {
+            "n": 8,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "const_array": {
+            "n": 5,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "define_object": {
+            "n": 19,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "imouse": {
+            "n": 15,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "loop_nonconst": {
+            "n": 2,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "resolution_in_helper": {
+            "n": 9,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mat_scalars": {
+            "n": 10,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "derivative": {
+            "n": 5,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          }
+        }
+      },
+      "model_on_converter_failures": {
+        "n": 9,
+        "pass_at_1": 0.0,
+        "pass_within": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "mean_attempts": 3.0,
+        "harness_or_source_failures": 0,
+        "request_failures": 0,
+        "timeouts": 0,
+        "last_attempt_cut_short": {
+          "length": {
+            "n": 4,
+            "ids": [
+              "r-paper-mesh-gradient",
+              "r-paper-neuro-noise",
+              "r-paper-perlin-noise",
+              "r-paper-simplex-noise"
+            ]
+          },
+          "overflow": {
+            "n": 0,
+            "ids": []
+          }
+        },
+        "completion_tokens": 51719,
+        "tokens_per_passing_port": null,
+        "compiled": 0,
+        "mean_worst_psnr": null,
+        "mean_worst_ssim": null,
+        "by_construct": {
+          "int_float": {
+            "n": 6,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mod": {
+            "n": 3,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "atan2": {
+            "n": 3,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "const_array": {
+            "n": 4,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "define_object": {
+            "n": 7,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "loop_nonconst": {
+            "n": 2,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "resolution_in_helper": {
+            "n": 9,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mat_scalars": {
+            "n": 5,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "derivative": {
+            "n": 5,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          }
+        }
+      },
+      "converter_then_model": {
+        "n": 27,
+        "pass_at_1": 0.6667,
+        "pass_within": {
+          "1": 0.6667,
+          "2": 0.6667,
+          "3": 0.6667
+        },
+        "mean_attempts": 1.667,
+        "harness_or_source_failures": 0,
+        "request_failures": 0,
+        "timeouts": 0,
+        "last_attempt_cut_short": {
+          "length": {
+            "n": 1,
+            "ids": [
+              "r-paper-mesh-gradient"
+            ]
+          },
+          "overflow": {
+            "n": 0,
+            "ids": []
+          }
+        },
+        "completion_tokens": 34224,
+        "tokens_per_passing_port": 1901.3,
+        "compiled": 18,
+        "mean_worst_psnr": 62.7,
+        "mean_worst_ssim": 0.9994,
+        "by_construct": {
+          "int_float": {
+            "n": 12,
+            "pass_at_1": 0.5,
+            "pass_within": 0.5,
+            "mean_attempts": 2.0,
+            "tokens_per_passing_port": 4378.2,
+            "compiled": 6,
+            "mean_worst_psnr": 65.773,
+            "mean_worst_ssim": 0.9993
+          },
+          "mod": {
+            "n": 9,
+            "pass_at_1": 0.6667,
+            "pass_within": 0.6667,
+            "mean_attempts": 1.667,
+            "tokens_per_passing_port": 2092.5,
+            "compiled": 6,
+            "mean_worst_psnr": 63.931,
+            "mean_worst_ssim": 0.9991
+          },
+          "atan2": {
+            "n": 8,
+            "pass_at_1": 0.625,
+            "pass_within": 0.625,
+            "mean_attempts": 1.75,
+            "tokens_per_passing_port": 2055.6,
+            "compiled": 5,
+            "mean_worst_psnr": 73.463,
+            "mean_worst_ssim": 0.9993
+          },
+          "const_array": {
+            "n": 5,
+            "pass_at_1": 0.2,
+            "pass_within": 0.2,
+            "mean_attempts": 2.6,
+            "tokens_per_passing_port": 20960.0,
+            "compiled": 1,
+            "mean_worst_psnr": 100.0,
+            "mean_worst_ssim": 1.0
+          },
+          "define_object": {
+            "n": 19,
+            "pass_at_1": 0.6316,
+            "pass_within": 0.6316,
+            "mean_attempts": 1.737,
+            "tokens_per_passing_port": 2440.2,
+            "compiled": 12,
+            "mean_worst_psnr": 64.633,
+            "mean_worst_ssim": 0.9993
+          },
+          "imouse": {
+            "n": 15,
+            "pass_at_1": 1.0,
+            "pass_within": 1.0,
+            "mean_attempts": 1.0,
+            "tokens_per_passing_port": 0.0,
+            "compiled": 15,
+            "mean_worst_psnr": 57.747,
+            "mean_worst_ssim": 0.9993
+          },
+          "loop_nonconst": {
+            "n": 2,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "resolution_in_helper": {
+            "n": 9,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          },
+          "mat_scalars": {
+            "n": 10,
+            "pass_at_1": 0.5,
+            "pass_within": 0.5,
+            "mean_attempts": 2.0,
+            "tokens_per_passing_port": 3152.6,
+            "compiled": 5,
+            "mean_worst_psnr": 68.943,
+            "mean_worst_ssim": 0.9999
+          },
+          "derivative": {
+            "n": 5,
+            "pass_at_1": 0.0,
+            "pass_within": 0.0,
+            "mean_attempts": 3.0,
+            "tokens_per_passing_port": null,
+            "compiled": 0,
+            "mean_worst_psnr": null,
+            "mean_worst_ssim": null
+          }
+        }
+      }
+    }
+  },
+  "fresh_pooled": {
+    "n": 600,
+    "pass_at_1": 0.0,
+    "pass_within_3": 0.0
+  }
+}

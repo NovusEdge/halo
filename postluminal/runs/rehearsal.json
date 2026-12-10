@@ -1,0 +1,22 @@
+{
+ "commit": "9f9bca96fc38242727e543b81af6f1b5540ad366",
+ "model_served_as": "NovusEdge/postluminal-ministral-3-8b (merged SFT-C, /mnt/pl/merged/sft-c, one H100, vLLM 0.32.0)",
+ "seeds": "1 2 3",
+ "eval_args": "",
+ "elapsed_s": 2607,
+ "load_s": 147.6,
+ "minutes": 50,
+ "setup_seconds": 76,
+ "checkout_changed": [],
+ "per_set": {
+  "fresh-s1": {"pass_at_1": 0.9983, "pass_within_3": 1.0},
+  "fresh-s2": {"pass_at_1": 1.0, "pass_within_3": 1.0},
+  "fresh-s3": {"pass_at_1": 1.0, "pass_within_3": 1.0},
+  "fresh_pooled": {"n": 1800, "pass_at_1": 0.9994, "pass_within_3": 1.0},
+  "set2": {"pass_at_1": 0.985, "pass_within_3": 0.985},
+  "set3": {"n": 27, "pass_at_1": 0.7037, "pass_within_3": 0.8148}
+ },
+ "recorded_plan3": {"source": "runs/eval_sftc.json", "set3_pass_at_1": 0.6667, "set3_pass_within_3": 0.8148},
+ "matches_plan3": "every rate equal except set 3 first attempt: 0.7037 here (19 of 27), 0.6667 recorded (18 of 27). r-paper-dithering passed at attempt 1 here and at attempt 2 in the recorded run (a different temperature-0 reply; vLLM batch nondeterminism). r-radiant-sequin-wave also replied differently with the same verdict. Set 3 within 3 attempts is equal. The manifest keeps 0.6667, the recorded value.",
+ "notes": "minutes = 147.6 s load + 2607 s command = 45.9 minutes, rounded up to the next 5. The manifest comment says a whole rerun has 30 minutes; the full default command does not fit, the quick command does."
+}

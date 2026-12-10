@@ -1,0 +1,44 @@
+[
+  {
+    "platform": "Modal",
+    "used_for": "GPU and CPU stages: training, merging, vLLM evals, renders, general-skills checks",
+    "spend": "137.89 USD metered in December 2026, all covered by grant credit; 0.00 USD billed (read 2026-12-08)",
+    "source": "runs/platform_spend.json (modal billing summary --for 2026-12); stage reservations in runs/plan3_spend.json"
+  },
+  {
+    "platform": "Nebius Token Factory",
+    "used_for": "Teacher and writer models: set 2 items, the teacher pilot and rounds, the GRPO pool writer, Create stages, SFT-C's repair rows",
+    "spend": "about 90.24 USD by token count at listed prices (grant credit); nothing billed: account balance 1.10 USD, no card payments (read 2026-12-08)",
+    "source": "runs/platform_spend.json (recorded_estimates_usd); runs/teacher_rounds.json; runs/teacher_pilot.json; api_out/set2_generation.json"
+  },
+  {
+    "platform": "OpenRouter",
+    "used_for": "Probe of two other models, the Kimi edit pilot and the Kimi material top-up",
+    "spend": "12.36 USD billed (key usage, limit 15.00 USD)",
+    "source": "runs/platform_spend.json (openrouter)"
+  },
+  {
+    "platform": "OpenAI",
+    "used_for": "The frontier-model comparison row (gpt-6.2-sol)",
+    "spend": "about 3.49 USD by token count; 3.68 USD of a 100 USD grant used, nothing billed (read 2026-12-08)",
+    "source": "runs/frontier.json (spend_usd_estimate)"
+  },
+  {
+    "platform": "Mistral",
+    "used_for": "Brief writing and the shader compile fixer for the Create rows, and a probe of the base model's API",
+    "spend": "about 10.11 USD by token count against a 100 EUR grant; nothing billed, grant balance 100.00 EUR as read 2026-12-08 (usage may not be deducted yet)",
+    "source": "runs/platform_spend.json (mistral)"
+  },
+  {
+    "platform": "Hugging Face",
+    "used_for": "Model, dataset and Space hosting; public datasets for the general-skills rows",
+    "spend": "none",
+    "source": ""
+  },
+  {
+    "platform": "GitHub",
+    "used_for": "Source hosting and the submission repository",
+    "spend": "none",
+    "source": ""
+  }
+]

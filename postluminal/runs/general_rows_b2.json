@@ -1,0 +1,12 @@
+{
+  "for": "SFT-B2: SFT-B's set with the tool rows drawn across the Hermes source",
+  "why": "SFT-B failed the general check's tools arm (63.7% to 44.3%): its 400 tool rows were the first non-holdout Hermes rows, all of which call a tool, while the check's 300 rows hold 118 that expect no call; SFT-B called a tool on 89 of those 118",
+  "base_model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "requests": {"chat": 800, "math": 400, "knowledge": 300, "tools": 400, "tools_no_call_share": 0.42, "new_tool_requests_answered": 298},
+  "kept": {"chat": 771, "math": 339, "knowledge": 252, "tools": 224},
+  "kept_total": 1586,
+  "dropped": {"chat:length": 29, "math:wrong": 61, "knowledge:wrong": 48, "tools:wrong": 131, "tools:no_call_over_share": 45},
+  "kept_tool_rows": {"call": 130, "no_call": 94, "no_call_share": 0.42, "check_no_call_share": 0.393},
+  "rule": "a tool row is kept only when its calls equal the Hermes reference exactly, so its call/no-call decision agrees with the reference; no-call rows beyond the requests' own no-call share are dropped, latest first, since the base answers no-call items right more often than call items",
+  "previous": "runs/general_rows.json (SFT-B: 223 tool rows, all calls)"
+}

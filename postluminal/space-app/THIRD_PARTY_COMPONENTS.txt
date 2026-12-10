@@ -1,0 +1,140 @@
+Third-party material in the Postluminal Space page (postluminal/space-app, built into postluminal/space)
+=======================================================================================================
+
+1. Component files copied and adapted into src/components/ui
+--------------------------------------------------------------
+
+Each file starts with a comment that names its source and licence and lists what was changed.
+
+src/components/ui/number-ticker.tsx
+  From:    Magic UI, "Number Ticker"
+           https://magicui.design/docs/components/number-ticker
+           https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/number-ticker.tsx
+  Licence: MIT, Copyright (c) Magic UI (text A below)
+  Used for: the headline pass rates on the Overview.
+
+src/components/ui/active-pill.tsx
+  From:    Aceternity UI, "Animated Tabs"
+           https://ui.aceternity.com/components/tabs
+           https://ui.aceternity.com/registry/tabs.json
+  Licence: Aceternity UI's stated terms for its free components (text B below). They are not an open-source
+           licence, and they do not permit redistributing the components as a competing library.
+  Used for: the highlight that slides between the items of the view links, the mode switch and the code tabs.
+
+src/components/ui/spotlight-card.tsx
+  From:    React Bits, "Spotlight Card"
+           https://reactbits.dev/components/spotlight-card
+           https://reactbits.dev/r/SpotlightCard-TS-TW.json
+  Licence: MIT + Commons Clause License Condition v1.0, Copyright (c) 2026 David Haz (text C below). The
+           Commons Clause does not permit selling, sublicensing or redistributing the components themselves.
+  Used for: the pointer-following light on the Overview's tiles.
+
+These three files are part of this page. Do not lift them out of this repository as a component collection;
+take the components from their sources, under their terms.
+
+
+2. npm dependencies
+--------------------
+
+Bundled into the built page (postluminal/space/assets):
+
+  react, react-dom 19.3.1      MIT          https://github.com/facebook/react
+  motion 15.0.1                MIT          https://github.com/motiondivision/motion
+  shiki 4.6.0                  MIT          https://github.com/shikijs/shiki
+  @shikijs/langs 4.6.0         MIT          https://github.com/shikijs/shiki
+                               (the glsl and gdshader grammars; each grammar keeps its own upstream licence,
+                               listed in https://github.com/shikijs/textmate-grammars-themes)
+  @pierre/diffs 1.7.2          Apache-2.0   https://github.com/pierrecomputer/pierre/tree/main/packages/diffs
+                               (with the parts of its dependencies it imports: @pierre/highlights,
+                               @pierre/theming, @pierre/theme, diff, hast-util-to-html, lru_map)
+  marked 18.4.0                MIT          https://github.com/markedjs/marked
+  tailwindcss 4.3.5            MIT          https://github.com/tailwindlabs/tailwindcss
+                               (its generated stylesheet)
+
+Installed but not in the built page:
+
+  @shikijs/themes 4.6.0        MIT          a peer of the diff library; the build leaves its themes out
+  vite 8.4.1                   MIT          https://github.com/vitejs/vite
+  @vitejs/plugin-react 6.3.1   MIT          https://github.com/vitejs/vite-plugin-react
+  @tailwindcss/vite 4.3.5      MIT          https://github.com/tailwindlabs/tailwindcss
+  typescript 7.0.2             Apache-2.0   https://github.com/microsoft/TypeScript
+  @types/react, @types/react-dom  MIT       https://github.com/DefinitelyTyped/DefinitelyTyped
+
+The full licence text of every installed package is in its folder under node_modules after `pnpm install`.
+Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+
+3. Licence texts
+-----------------
+
+A. Magic UI: MIT License
+   https://github.com/magicuidesign/magicui/blob/main/LICENSE.md
+
+MIT License
+
+Copyright (c) Magic UI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+B. Aceternity UI: stated terms for the free components
+   Read on 2026-12-06 at https://ui.aceternity.com/llms-full.txt
+
+"Licence: components are free to use in unlimited personal and commercial projects. Reselling or
+redistributing the components as a competing library is not permitted. Full terms:
+https://ui.aceternity.com/licence"
+
+The page at https://ui.aceternity.com/licence (the Aceternity License) permits creating and distributing end
+products and modifying an item, and prohibits re-distributing an item's source files, selling or distributing
+items or derivative works on a marketplace, and creating templates to sell. No licence text specific to the
+free components was found beyond the statement quoted above.
+
+
+C. React Bits: MIT + Commons Clause License Condition v1.0
+   https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md
+
+MIT + Commons Clause License Condition v1.0
+
+Copyright (c) 2026 David Haz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, and distribute the Software **as part of an application, website, or product**, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+## Commons Clause Restriction
+
+You may use this Software, including for any commercial purpose, **so long as you do not sell, sublicense, or redistribute the components themselves-whether alone, in a bundle, or as a ported version.**
+
+The same restriction covers the React Bits tools (Background Studio, Texture Lab, Shape Magic, Center Stage, Sound Lab and any tools added later) and the sounds in the sound library. **You may not sell, sublicense, or redistribute the tools or the sounds themselves, or offer the tools or a substantially similar copy of them as a hosted service-whether alone, in a bundle, or as a ported version.**
+
+What you make with the tools is yours to use. You can use exported code, images, videos, and audio files in any personal or commercial application, website, or product, including paid ones. **You may not sell or redistribute the exports on their own, either individually or as the product itself, such as a sound, texture, background, or template pack.**
+
+## No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

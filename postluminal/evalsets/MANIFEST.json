@@ -1,0 +1,85 @@
+{
+  "harness_version": "1",
+  "hash_variant": "sin",
+  "files": {
+    "set1.jsonl": {
+      "sha256": "ef267f0103bf9292260c64f75ff3b5b66b89641c52c83603fffce9100e7aec1c",
+      "bytes": 1037353,
+      "items": 400
+    },
+    "quick.jsonl": {
+      "sha256": "76fdebad21b496b1be958e3713f1ad543b57c10285afd8a8529a475fea86c60f",
+      "bytes": 136117,
+      "items": 50
+    },
+    "probe.jsonl": {
+      "sha256": "324d230d16b7b022b80d3f39327a934026ea8dbec5e69e3f886017162268d9c0",
+      "bytes": 256146,
+      "items": 100
+    },
+    "set2.jsonl": {
+      "sha256": "a35b55323c23c8971c9e542f25220dfceed535f1aa6902c8b1f78367abc1bb9f",
+      "bytes": 949795,
+      "items": 200
+    },
+    "set3.jsonl": {
+      "sha256": "9294bb8645063616c3c094dc9a58f1732a3e5f5514a606b162303c9fd3867db8",
+      "bytes": 220104,
+      "items": 27
+    },
+    "set4.jsonl": {
+      "sha256": "9708887aff32e2eafe47397350088142bd12587679acebfd3bb76b17be5c419d",
+      "bytes": 1593241,
+      "items": 525
+    },
+    "set2_themes.json": {
+      "sha256": "ecdc6af401d652333fef6a8d7c2829be2bf61aed33d111b39a5ca1f9d25f5181",
+      "bytes": 1894,
+      "items": null
+    },
+    "set4_themes.json": {
+      "sha256": "25fdb6015a768683a39397fe7dce470beb9d0857741d9867d8628adc39549479",
+      "bytes": 3536,
+      "items": null
+    },
+    "real/sources.json": {
+      "sha256": "0f59d4fab9cbf1dd7f4b6db0b1d028378449191cd6da8bcaab496760aa596e3b",
+      "bytes": 26935,
+      "items": null
+    },
+    "create_fs.jsonl": {
+      "sha256": "d035f5de20f30330dd17fe2ad0930c141db9541ac746b3f11c5764f5664e6cff",
+      "bytes": 103791,
+      "items": 120
+    },
+    "create_mat.jsonl": {
+      "sha256": "3b84ab4110c52ee2f5efe0c3646cdc02d050c8d1cc27fe32d1582016e513e876",
+      "bytes": 54493,
+      "items": 60
+    },
+    "create_critique.json": {
+      "sha256": "1babb8040cb92be926fdaac7cf3f445b42749b99e4f59795c2dc3ca891321e6b",
+      "bytes": 523,
+      "items": null
+    },
+    "create_edit.jsonl": {
+      "sha256": "b5beca621721bb9681ee22af96020c40e38931188865bcac093942b3cc284efc",
+      "bytes": 434386,
+      "items": 100
+    }
+  },
+  "provenance": {
+    "set1.jsonl": "postluminal gen --split eval --seed 1 --count 400",
+    "quick.jsonl": "python -m postluminal.evalsets quick --n 50 (seed 0)",
+    "probe.jsonl": "postluminal gen --split eval --seed 2 --count 100",
+    "set2_themes.json": "60 themes written by the plan 2 writer",
+    "set2.jsonl": "teacher deepseek-ai/DeepSeek-V4-Pro-0813 on Nebius, 320 requests, temperature 0.8, filter --against set1 probe set3-candidates --count 200",
+    "set3.jsonl": "evalsets/real adapted per decision 20; filter --against set1.jsonl probe.jsonl",
+    "set4_themes.json": "120 themes written by the controller after SFT-B, disjoint from set 2's and the GRPO pool's by words and meaning",
+    "set4.jsonl": "writer Qwen/Qwen3.8-27B on Nebius, no style references, thinking off, 1,500 requests (s4-0000..s4-1499) at temperature 0.8; filter --against set1 quick probe set2 set3 fresh-s1..s3 items, the SFT pool, both GRPO pools and batch 1's kept; 525 kept; frozen before any model is compared on it",
+    "create_fs.jsonl": "set 4's 120 themes in file order as requests; briefs by mistral-large-2512 under the frozen Create prompts; set 4's 120 themes in file order as requests; briefs by mistral-large-2512 under the frozen Create prompts, sha256 62551623; all 120 briefs give an interaction (none says \"none\")",
+    "create_mat.jsonl": "60 requests word- and meaning-checked against the 170 training themes: 593 candidates after the word check; the listwise meaning check judged 583 the same as a training theme; a pairwise recheck (THEME_PAIR_TEMPLATE sha 6ef329c2) kept 174 of them; word rule 1 dropped 82 pairwise rescues sharing a core word with their theme and rule 2 dropped 30 requests sharing two core words with an earlier one; briefs by mistral-large-2512; cmat-42 replaced mc-333 with mc-510: cracked leather is the material of the training theme Breathing Leather; the listwise check passed it and rule 1 covers only pairwise rescues; cmat-49 replaced mc-380 with mc-525: restates cmat-22 (sound waveform visualization); rule 2 treats wave and waveform as different words; cmat-58 replaced mc-466 with mc-563: restates cmat-50 (feather barbs); rule 2 treats barb and barbule as different words; survivors in candidate order through the word check, listwise check, pairwise recheck (sha 6ef329c2) and word rules 1-2; the eval writer ran with thinking off after 5 of its first 6 replies hit the 4,096-token cap; three items replaced in place before first use",
+    "create_critique.json": "25 create_fs and 15 create_mat ids, seed 0",
+    "create_edit.jsonl": "100 edits; starts by source {'converter': 57, 'sftb2-set4': 3, 'teacher-reserved': 40}; change requests by nvidia/Nemotron-3-Ultra-550b-a55b, edit kinds seeded (seed 0)"
+  }
+}

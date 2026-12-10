@@ -1,0 +1,22 @@
+{
+  "run_name": "sft-a",
+  "config": "configs/ministral3-8b/sft-easy.yaml",
+  "rows": 5332,
+  "epochs": 2,
+  "steps": 668,
+  "train_runtime_seconds": 4419,
+  "stage_seconds": 4495,
+  "train_loss": 0.04211,
+  "final_logged_loss": 0.06488,
+  "sources": {
+    "train_runtime_seconds, train_loss, steps": "work/logs/sfta.log (Modal run log, final trainer summary line)",
+    "final_logged_loss": "work/logs/sfta.log (last {'loss': ...} line, epoch 2)",
+    "stage_seconds": "runs/plan3_spend.json:stages[name == 'sft sft-a'] ended minus started",
+    "rows": "runs/sft_dataset.json:train_easy.rows"
+  },
+  "notes": [
+    "train_loss is the mean over the run (the trainer's summary); final_logged_loss is the last logged step's loss. runs/sft_dataset.json and runs/sftd.json carry both labels.",
+    "stage_seconds includes the Modal container's start and load; train_runtime_seconds is the trainer's own clock. The log's merge step was refused once at the spend cap and run later (work/logs/merge_sft-a.log).",
+    "Evals of this model used the rerun serve sfta-3 (commit e45b419a); the training run is the single `sft sft-a` stage."
+  ]
+}

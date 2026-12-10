@@ -1,0 +1,30 @@
+{
+  "base_model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "teacher": "moonshotai/Kimi-K3.1-Pro",
+  "train": {
+    "pool": 8000, "converter_passes": 5752, "converter_failures": 2248, "teacher_passes": 2248,
+    "teacher_pass_by_attempt": {"1": 2231, "2": 17}, "mirror_threshold": 0.9068,
+    "selected_pairs": 3747, "selected_hard": 2248, "fix_rows": 17, "general_rows": 1585, "rows": 5349,
+    "rounding_fragile_pool_items": 0, "top_up": "none (selected_pairs >= 3,000)"
+  },
+  "train_easy": {"rows": 5332, "note": "the ablation set: converter pairs in place of the teacher's hard pairs"},
+  "construct_share_pool": {"int_float": 0.2379, "mod": 0.4431, "atan2": 0.394, "const_array": 0.1199, "mutable_global": 0.1229, "struct": 0.1146, "define_object": 0.133, "define_function": 0.122, "imouse": 0.1202, "loop_nonconst": 0.1148, "resolution_in_helper": 0.1358, "mat_scalars": 0.1221, "derivative": 0.0},
+  "construct_share_selected": {"int_float": 0.2618, "mod": 0.4337, "atan2": 0.3974, "const_array": 0.1137, "mutable_global": 0.2623, "struct": 0.1073, "define_object": 0.1286, "define_function": 0.1094, "imouse": 0.0947, "loop_nonconst": 0.1052, "resolution_in_helper": 0.2898, "mat_scalars": 0.1204, "derivative": 0.0},
+  "rows_check": {
+    "train": {"rows": 5349, "max_tokens": 4583, "p99_tokens": 3946, "over_max_length": 0, "render_errors": 0, "span_checked": 300, "span_mismatches": 0, "serve_prefix_mismatches": 0},
+    "train_easy": {"rows": 5332, "max_tokens": 4583, "p99_tokens": 3875, "over_max_length": 0, "render_errors": 0, "span_checked": 300, "span_mismatches": 0, "serve_prefix_mismatches": 0}
+  },
+  "finalize": {"train": {"kept": 5349, "dropped": 0}, "train_easy": {"kept": 5332, "dropped": 0}},
+  "near_duplicates": {"train_pool_dropped": 0, "grpo_pool_dropped": 0, "eval_shaders": 4377, "distinct_eval_sources": 2527, "positive_control": "runs/neardup_control.json", "fresh_items_covered": "1,800 of 1,800 scored fresh ids are in the reference"},
+  "sft_b": {"config": "configs/ministral3-8b/sft.yaml", "epochs": 2, "train_seconds": 4513, "final_logged_loss": 0.04662, "merged": "/mnt/pl/merged/sft-b"},
+  "sft_b2": {"rows": 5350, "change": "general tool rows chosen by spread, so no-call requests are kept at the check's share (ced28022); shader rows as in train", "config": "configs/ministral3-8b/sft.yaml", "epochs": 2, "train_seconds": 4713, "train_loss": 0.0427, "final_logged_loss": 0.006742, "merged": "/mnt/pl/merged/sft-b2"},
+  "sft_c": {
+    "rows": 5610, "base_rows": "SFT-B2's 5,350", "new_rows_built": 288, "new_rows_kept": 260,
+    "new_rows_source": "SFT-B2's retry loop on the 1,255-item GRPO teacher pool (gp- items; sources by DeepSeek-V4-Pro-0813): 1,109 first-attempt passes; for the items whose first attempt failed, repair conversations (71 by SFT-B2, 73 by moonshotai/Kimi-K3.1-Pro) and plain first-attempt rows to their verified ports (71, 73)",
+    "rows_check_dropped": {"over_max_length": 28, "port_model": 1, "fix_model": 13, "fix_teacher": 14},
+    "config": "configs/ministral3-8b/sft.yaml", "epochs": 2, "train_seconds": 5146, "train_loss": 0.04009, "final_logged_loss": 0.03896, "merged": "/mnt/pl/merged/sft-c",
+    "volume_file": "/data/sft/train.jsonl", "local_file": "work/sft/sftc/train.final.jsonl"
+  },
+  "shipped": "sft_c (runs/eval_sftc.json; decision over SFT-B2 on set 4)",
+  "assembled_on": "box (sft_data assemble and finalize in the render image)"
+}

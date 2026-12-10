@@ -1,0 +1,20 @@
+{
+  "commit": "0db8c276",
+  "command": "modal run modal/serve.py::clean --run-id base-1 --eval-args \"--fresh 20 --sets set3\"",
+  "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "returncode": 0,
+  "checkout_changed": [],
+  "setup": {
+    "apt_snapshot": "20261206T000000Z",
+    "mesa": "25.2.8-0ubuntu0.24.04.5",
+    "mesa_matches_measured": true,
+    "godot": "4.7.2.stable.official.ed1daf0bf",
+    "setup_seconds": 44
+  },
+  "renderers": {"reference": "llvmpipe (LLVM 20.1.2, 256 bits)", "godot": "llvmpipe (LLVM 20.1.2, 256 bits)"},
+  "cpu": {"vendor_id": "AuthenticAMD", "model_name": "unknown", "avx2": true, "fma": true},
+  "server": {"vllm_version": "0.32.0", "max_model_len": 16384, "canary_prompt_tokens": 728},
+  "pass_at_1": {"fresh-s1 (20 items)": 0.3, "set3 (27 items)": 0.1111},
+  "converter_pass_at_1": {"fresh-s1 (20 items)": 0.45, "set3 (27 items)": 0.6667},
+  "harness_or_source_failures": 0
+}

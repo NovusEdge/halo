@@ -1,0 +1,17 @@
+{
+  "question": "does the harness block a port that ignores the rulebook's alpha 1.0",
+  "viewport": {"transparent_bg": false, "source": "godot/render_server.tscn", "default_clear_color": "Color(0, 0, 0, 1)", "clear_colour_source": "godot/project.godot"},
+  "readback": "both renderers read frames as RGB (godot_renderer.py: image.convert(\"RGB\")); alpha reaches the score only through the viewport's composite",
+  "method": "two SFT-0 fresh-s1 ports that passed at attempt 1, scored unchanged and with COLOR.a = 0.5 or COLOR.a = 0.0 appended to fragment(), by the normal harness on the box (postluminal score); scorer unchanged",
+  "items": "work/alpha/items.jsonl, work/alpha/ports.jsonl (built by the controller's alpha_probe.py)",
+  "verdicts": [
+    {"id": "eval-1001000001~control", "passed": true, "worst_share_within": 1.0, "worst_mean_abs": 0.0604},
+    {"id": "eval-1001000001~a05", "passed": false, "failure": "mismatch", "worst_share_within": 0.0, "worst_mean_abs": 27.3345},
+    {"id": "eval-1001000001~a00", "passed": false, "failure": "mismatch", "worst_share_within": 0.0, "worst_mean_abs": 54.4056},
+    {"id": "eval-1001000002~control", "passed": true, "worst_share_within": 1.0, "worst_mean_abs": 0.0995},
+    {"id": "eval-1001000002~a05", "passed": false, "failure": "mismatch", "worst_share_within": 0.0, "worst_mean_abs": 46.4123},
+    {"id": "eval-1001000002~a00", "passed": false, "failure": "mismatch", "worst_share_within": 0.0, "worst_mean_abs": 92.6688}
+  ],
+  "finding": "both altered ports fail and both controls pass; the a = 0.5 error is about half the a = 0.0 error, as blending over black predicts, so the opaque viewport blocks ignored alpha",
+  "limit": "over a black clear colour a port with alpha a < 1 draws c*a in place of c, so the error scales with the pixel's brightness; where the reference output is near black, a wrong alpha can stay inside the 4/255 tolerance, so the check holds except for near-black output"
+}

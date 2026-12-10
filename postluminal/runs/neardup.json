@@ -1,0 +1,48 @@
+{
+  "train_pool_raw": {
+    "rule": "token 5-gram Jaccard >= 0.8 after canonical renaming, or a canonical copy",
+    "items": 8000,
+    "eval_shaders": 4377,
+    "near_duplicates": 0,
+    "canonical_copies": 0,
+    "dropped": 0,
+    "kept": 8000,
+    "dropped_ids": [],
+    "eval_files": [
+      "evalsets/set1.jsonl",
+      "evalsets/set2.jsonl",
+      "evalsets/set3.jsonl",
+      "evalsets/probe.jsonl",
+      "evalsets/quick.jsonl",
+      "work/eval_ref/fresh_1001.jsonl",
+      "work/eval_ref/fresh_1002.jsonl",
+      "work/eval_ref/fresh_1003.jsonl",
+      "work/eval/base-1/base-rulebook-s1/out/fresh-s1/items.jsonl",
+      "work/eval/base-1/base-rulebook-s2/out/fresh-s2/items.jsonl",
+      "work/eval/base-1/base-rulebook-s3/out/fresh-s3/items.jsonl"
+    ]
+  },
+  "grpo_pool_raw": {
+    "rule": "token 5-gram Jaccard >= 0.8 after canonical renaming, or a canonical copy",
+    "items": 2000,
+    "eval_shaders": 4377,
+    "near_duplicates": 0,
+    "canonical_copies": 0,
+    "dropped": 0,
+    "kept": 2000,
+    "dropped_ids": [],
+    "eval_files": [
+      "evalsets/set1.jsonl",
+      "evalsets/set2.jsonl",
+      "evalsets/set3.jsonl",
+      "evalsets/probe.jsonl",
+      "evalsets/quick.jsonl",
+      "work/eval_ref/fresh_1001.jsonl",
+      "work/eval_ref/fresh_1002.jsonl",
+      "work/eval_ref/fresh_1003.jsonl",
+      "work/eval/base-1/base-rulebook-s1/out/fresh-s1/items.jsonl",
+      "work/eval/base-1/base-rulebook-s2/out/fresh-s2/items.jsonl",
+      "work/eval/base-1/base-rulebook-s3/out/fresh-s3/items.jsonl"
+    ]
+  }
+}

@@ -1,0 +1,1188 @@
+{
+  "modal_baseline_usd": 0.3865,
+  "recorded": 1796531975.9535925,
+  "stages": [
+    {
+      "name": "cpu setup-smoke",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796532090.6276336
+    },
+    {
+      "id": "b6b08852",
+      "name": "serve base-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796537978.3621788,
+      "ended": 1796543525.6387763
+    },
+    {
+      "id": "57aa4c3d",
+      "name": "evaluate base-1 base-rulebook-s2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796539054.6565812,
+      "ended": 1796541678.156216
+    },
+    {
+      "id": "b9a90593",
+      "name": "evaluate base-1 base-rulebook-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796539054.6783822,
+      "ended": 1796541333.7627816
+    },
+    {
+      "id": "db7c354c",
+      "name": "evaluate base-1 base-rulebook-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796539069.5696452,
+      "ended": 1796541331.834478
+    },
+    {
+      "id": "429fd1f7",
+      "name": "evaluate base-1 base-rulebook-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796539099.1472178,
+      "ended": 1796541184.5087564
+    },
+    {
+      "id": "bc63481a",
+      "name": "ifeval base-1",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796539821.954131,
+      "ended": 1796539851.5161824
+    },
+    {
+      "id": "f1e89936",
+      "name": "ifeval base-1",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796539928.803973,
+      "ended": 1796540386.2760077
+    },
+    {
+      "id": "08976e21",
+      "name": "clean base-1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796540963.2423153,
+      "ended": 1796541944.9600878
+    },
+    {
+      "id": "ad4d6247",
+      "name": "evaluate base-1 base-bare",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796541725.0315952,
+      "ended": 1796543468.6106353
+    },
+    {
+      "id": "a3fcab59",
+      "name": "check /mnt/pl/data/sft/sft0_raw.jsonl",
+      "hours": 1,
+      "usd": 0.63,
+      "started": 1796551818.9389167,
+      "ended": 1796551883.243145
+    },
+    {
+      "id": "c8960e8e",
+      "name": "sft sft-0",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796551918.1431384,
+      "ended": 1796552054.4416196
+    },
+    {
+      "id": "c8e63458",
+      "name": "sft sft-0",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796552102.8256218,
+      "ended": 1796554845.5340376
+    },
+    {
+      "id": "aecbdac7",
+      "name": "check /mnt/pl/data/sft/train_raw.jsonl",
+      "hours": 1,
+      "usd": 0.63,
+      "started": 1796553383.2376702,
+      "ended": 1796553459.3863502
+    },
+    {
+      "id": "a56686ae",
+      "name": "check /mnt/pl/data/sft/train_easy_raw.jsonl",
+      "hours": 1,
+      "usd": 0.63,
+      "started": 1796553473.4858387,
+      "ended": 1796553552.4160213
+    },
+    {
+      "id": "46047e40",
+      "name": "merge sft-0",
+      "hours": 1,
+      "usd": 0.89,
+      "started": 1796554845.5352905,
+      "ended": 1796555006.1570063
+    },
+    {
+      "id": "6990e0c6",
+      "name": "serve sft0-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796555031.1103787,
+      "ended": 1796556347.8386438
+    },
+    {
+      "id": "503c1281",
+      "name": "evaluate sft0-1 sft-0-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796555184.0798228,
+      "ended": 1796556305.4214478
+    },
+    {
+      "id": "eccbfbca",
+      "name": "evaluate sft0-1 sft-0-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796555199.501004,
+      "ended": 1796556188.6851895
+    },
+    {
+      "id": "84cb4c22",
+      "name": "sft sft-b",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796555245.8871949,
+      "ended": 1796559770.6844954
+    },
+    {
+      "id": "8fe53b79",
+      "name": "merge sft-b",
+      "hours": 1,
+      "usd": 0.89,
+      "started": 1796559770.6857255,
+      "ended": 1796559879.9211833
+    },
+    {
+      "id": "26d1011d",
+      "name": "serve sftb-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796561543.5047755,
+      "ended": 1796563427.8957043
+    },
+    {
+      "id": "87cd206a",
+      "name": "evaluate sftb-1 sft-b-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796561701.3836515,
+      "ended": 1796563376.3878856
+    },
+    {
+      "id": "eb431b59",
+      "name": "evaluate sftb-1 sft-b-s2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796561715.698296,
+      "ended": 1796562924.7837284
+    },
+    {
+      "id": "28b96622",
+      "name": "evaluate sftb-1 sft-b-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796561730.7828474,
+      "ended": 1796562876.3185017
+    },
+    {
+      "id": "4b66beb5",
+      "name": "evaluate sftb-1 sft-b-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796561745.6375408,
+      "ended": 1796563023.5255997
+    },
+    {
+      "id": "f37a695a",
+      "name": "ifeval sftb-1",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796562090.1583602,
+      "ended": 1796562248.073962
+    },
+    {
+      "id": "ccb838cb",
+      "name": "serve base-2",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796562466.0832045,
+      "ended": 1796562698.8947873
+    },
+    {
+      "id": "6233a393",
+      "name": "check /mnt/pl/data/sft/train_b2_raw.jsonl",
+      "hours": 1,
+      "usd": 0.63,
+      "started": 1796562853.8842306,
+      "ended": 1796562924.445423
+    },
+    {
+      "id": "b6d49efc",
+      "name": "check /mnt/pl/data/sft/train_easy_b2_raw.jsonl",
+      "hours": 1,
+      "usd": 0.63,
+      "started": 1796562964.7773414,
+      "ended": 1796563048.9733806
+    },
+    {
+      "id": "dff05cb5",
+      "name": "sft sft-b2",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796563092.677469,
+      "ended": 1796567820.248544
+    },
+    {
+      "id": "3975dfe1",
+      "name": "halo gallery-draft",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796563650.0451133,
+      "ended": 1796564146.9854012
+    },
+    {
+      "id": "ff4b7ef2",
+      "name": "sft sft-a",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796566733.841772,
+      "ended": 1796571228.8070872
+    },
+    {
+      "id": "5c2630b2",
+      "name": "merge sft-b2",
+      "hours": 1,
+      "usd": 0.89,
+      "started": 1796567820.2564738,
+      "ended": 1796567926.3530664
+    },
+    {
+      "id": "bdaf4cc4",
+      "name": "serve sftb2-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796567950.260608,
+      "ended": 1796571769.8772626
+    },
+    {
+      "id": "d617633e",
+      "name": "evaluate sftb2-1 sft-b2-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796568110.5624394,
+      "ended": 1796569350.5707583
+    },
+    {
+      "id": "c440baa7",
+      "name": "evaluate sftb2-1 sft-b2-s2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796568125.381908,
+      "ended": 1796569529.9427583
+    },
+    {
+      "id": "18f17683",
+      "name": "evaluate sftb2-1 sft-b2-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796568140.6417992,
+      "ended": 1796569658.0094523
+    },
+    {
+      "id": "2ffec7a0",
+      "name": "evaluate sftb2-1 sft-b2-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796568155.337386,
+      "ended": 1796569835.2250106
+    },
+    {
+      "id": "1284beb4",
+      "name": "ifeval sftb2-1",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796568379.38779,
+      "ended": 1796568598.3748388
+    },
+    {
+      "id": "40113b4f",
+      "name": "ifeval sftb2-1",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796568727.1970072,
+      "ended": 1796569007.8302665
+    },
+    {
+      "id": "ed6b936c",
+      "name": "serve base-3",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796568727.838813,
+      "ended": 1796569001.8806782
+    },
+    {
+      "id": "f187f60c",
+      "name": "ifeval base-3",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796568869.7998712,
+      "ended": 1796568996.465139
+    },
+    {
+      "id": "92e666ac",
+      "name": "halo gallery-sample3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796569503.850699,
+      "ended": 1796569590.2857776
+    },
+    {
+      "id": "d9ec92a1",
+      "name": "halo gallery-960",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796569632.3314614,
+      "ended": 1796570957.7593944
+    },
+    {
+      "id": "b2bae21c",
+      "name": "evaluate sftb2-1 sft-b2-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796570880.8454013,
+      "ended": 1796571758.3199031
+    },
+    {
+      "id": "a981647a",
+      "name": "serve sftb-2",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796570903.7164662,
+      "ended": 1796571895.990822
+    },
+    {
+      "id": "30c824e0",
+      "name": "evaluate sftb-2 sft-b-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796571047.9923303,
+      "ended": 1796571885.5086422
+    },
+    {
+      "id": "8efc899b",
+      "name": "serve base-4",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796571652.5645642,
+      "ended": 1796631655.060844
+    },
+    {
+      "id": "71ea4aca",
+      "name": "halo gallery-sftb2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796571719.5416245,
+      "ended": 1796571863.8027213
+    },
+    {
+      "id": "b7b396f3",
+      "name": "evaluate base-4 base-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796571791.822788,
+      "ended": 1796572094.0708582
+    },
+    {
+      "id": "0f0bcde6",
+      "name": "merge sft-a",
+      "hours": 1,
+      "usd": 0.89,
+      "started": 1796572141.304068,
+      "ended": 1796572282.6567185
+    },
+    {
+      "id": "578aeffd",
+      "name": "serve sfta-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796572639.3478222,
+      "ended": 1796576122.2860363
+    },
+    {
+      "id": "ebffb55b",
+      "name": "check /mnt/pl/data/sft/sftc_raw.jsonl",
+      "hours": 1,
+      "usd": 0.63,
+      "started": 1796572795.2392285,
+      "ended": 1796572863.1644545
+    },
+    {
+      "id": "b52b4287",
+      "name": "evaluate sfta-1 sft-a-s2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796572832.9343493,
+      "ended": 1796574985.5974283
+    },
+    {
+      "id": "c0532210",
+      "name": "evaluate sfta-1 sft-a-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796572863.853676,
+      "ended": 1796573524.0850766
+    },
+    {
+      "id": "506c231b",
+      "name": "evaluate sfta-1 sft-a-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796573177.3656163,
+      "ended": 1796573398.9251688
+    },
+    {
+      "id": "518dd115",
+      "name": "evaluate sfta-1 sft-a-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796573240.2286584,
+      "ended": 1796573314.0499988
+    },
+    {
+      "id": "b4ddc11b",
+      "name": "sft sft-c",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796574272.252773,
+      "ended": 1796574753.4013803
+    },
+    {
+      "id": "87ee17f6",
+      "name": "evaluate sfta-1 sft-a-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796574570.8231087,
+      "ended": 1796574633.415369
+    },
+    {
+      "id": "8e483c83",
+      "name": "evaluate sfta-1 sft-a-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796574627.5935972,
+      "ended": 1796574671.0442734
+    },
+    {
+      "id": "10af744a",
+      "name": "evaluate sfta-1 sft-a-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796574688.4926271,
+      "ended": 1796574815.2816622
+    },
+    {
+      "id": "ba37e043",
+      "name": "evaluate sfta-1 sft-a-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796574940.6322792,
+      "ended": 1796574999.3185782
+    },
+    {
+      "id": "4a4e46df",
+      "name": "evaluate sfta-1 sft-a-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796574982.6125615,
+      "ended": 1796575037.1066282
+    },
+    {
+      "id": "76a02ba5",
+      "name": "sft sft-c",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796575091.1192386,
+      "ended": 1796576178.3634188
+    },
+    {
+      "id": "5aea4de8",
+      "name": "evaluate sfta-1 sft-a-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796575429.0449982,
+      "ended": 1796575513.6300101
+    },
+    {
+      "id": "b8e6e9c9",
+      "name": "halo gallery-sample4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796575568.2378695,
+      "ended": 1796576178.3659267
+    },
+    {
+      "id": "58fc7898",
+      "name": "evaluate sfta-1 sft-a-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796575612.4309971,
+      "ended": 1796575803.543853
+    },
+    {
+      "id": "8032b8f2",
+      "name": "evaluate sfta-1 sft-a-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796575658.3999171,
+      "ended": 1796575758.161004
+    },
+    {
+      "id": "e3a4d974",
+      "name": "evaluate sfta-1 sft-a-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796575828.6991916,
+      "ended": 1796576178.3749025
+    },
+    {
+      "id": "29dc8c75",
+      "name": "evaluate sfta-1 sft-a-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796576072.498472,
+      "ended": 1796576178.3785381
+    },
+    {
+      "id": "a26f92a8",
+      "name": "sft sft-c",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796631590.1600246,
+      "ended": 1796637217.4606385
+    },
+    {
+      "id": "5569e6a8",
+      "name": "halo gallery-sample4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796631711.4146628,
+      "ended": 1796632373.22896
+    },
+    {
+      "id": "22c971a5",
+      "name": "serve base-5",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796631774.2287676,
+      "ended": 1796633881.9547155
+    },
+    {
+      "id": "ab65ca4f",
+      "name": "evaluate base-5 base-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796631902.444465,
+      "ended": 1796633871.9093578
+    },
+    {
+      "id": "b33263de",
+      "name": "halo gallery-sample4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796632577.3102694,
+      "ended": 1796633379.1432755
+    },
+    {
+      "id": "4626387d",
+      "name": "merge sft-c",
+      "hours": 1,
+      "usd": 0.89,
+      "started": 1796637217.4668841,
+      "ended": 1796637321.951972
+    },
+    {
+      "id": "3a5d4ba9",
+      "name": "serve sftc-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796637351.4281418,
+      "ended": 1796639979.2666597
+    },
+    {
+      "id": "2ec56e95",
+      "name": "evaluate sftc-1 sft-c-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796637560.2045689,
+      "ended": 1796638575.5856566
+    },
+    {
+      "id": "63fbc824",
+      "name": "evaluate sftc-1 sft-c-s2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796637619.493152,
+      "ended": 1796638677.976045
+    },
+    {
+      "id": "66b3d1f1",
+      "name": "evaluate sftc-1 sft-c-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796637679.5853908,
+      "ended": 1796639970.4784172
+    },
+    {
+      "id": "7d6ca42d",
+      "name": "evaluate sftc-1 sft-c-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796637739.496564,
+      "ended": 1796638937.8170738
+    },
+    {
+      "id": "93d8396b",
+      "name": "evaluate sftc-1 sft-c-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796637800.0856242,
+      "ended": 1796638809.5133343
+    },
+    {
+      "id": "95372680",
+      "name": "ifeval sftc-1",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796638262.9689257,
+      "ended": 1796638586.39996
+    },
+    {
+      "id": "56b852c0",
+      "name": "halo gallery-sftc",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796640282.1426795,
+      "ended": 1796640473.6207526
+    },
+    {
+      "id": "40c4cec4",
+      "name": "halo gallery-sftc",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796643960.652355,
+      "ended": 1796644155.525259
+    },
+    {
+      "id": "b3f314d5",
+      "name": "serve sfta-2",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796644081.0541508,
+      "ended": 1796644155.5293844
+    },
+    {
+      "id": "85387aba",
+      "name": "halo gallery-sftc",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796646927.1414394,
+      "ended": 1796651657.4361453
+    },
+    {
+      "id": "4ebff5bb",
+      "name": "serve sfta-3",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796647046.605976,
+      "ended": 1796650949.06773
+    },
+    {
+      "id": "0263c3b3",
+      "name": "evaluate sfta-3 sft-a-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796647286.357134,
+      "ended": 1796650941.4375465
+    },
+    {
+      "id": "29f57a5a",
+      "name": "evaluate sfta-3 sft-a-s2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796647346.1445286,
+      "ended": 1796649847.5840702
+    },
+    {
+      "id": "b850d2fb",
+      "name": "evaluate sfta-3 sft-a-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796647405.8473356,
+      "ended": 1796649859.1418982
+    },
+    {
+      "id": "e1292c2a",
+      "name": "evaluate sfta-3 sft-a-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796647466.0178554,
+      "ended": 1796649199.6472495
+    },
+    {
+      "id": "464e4095",
+      "name": "evaluate sfta-3 sft-a-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796647525.8659809,
+      "ended": 1796648848.850765
+    },
+    {
+      "id": "14245f14",
+      "name": "serve sftc-2",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796653139.3527138,
+      "ended": 1796653697.73106
+    },
+    {
+      "id": "d17a6e80",
+      "name": "extend sftc-2 sft-c-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796653366.141886,
+      "ended": 1796653688.3524683
+    },
+    {
+      "id": "c8b7a714",
+      "name": "extend sftc-2 sft-c-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796653429.0862885,
+      "ended": 1796653649.1490254
+    },
+    {
+      "id": "91a802cc",
+      "name": "extend sftc-2 sft-c-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796653485.8803222,
+      "ended": 1796653540.2617002
+    },
+    {
+      "id": "09252a1c",
+      "name": "serve base-6",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796653747.2925315,
+      "ended": 1796655156.7402277
+    },
+    {
+      "id": "7b11e9a3",
+      "name": "extend base-6 base-rulebook-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796653961.782853,
+      "ended": 1796655139.9952343
+    },
+    {
+      "id": "ebaf8071",
+      "name": "extend base-6 base-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796654021.7857697,
+      "ended": 1796654563.1145337
+    },
+    {
+      "id": "52f332df",
+      "name": "extend base-6 base-rulebook-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796654079.742434,
+      "ended": 1796654150.293296
+    },
+    {
+      "id": "bea540a6",
+      "name": "serve sftc-r1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796658184.3076777,
+      "ended": 1796661535.5331273
+    },
+    {
+      "id": "c33fccf8",
+      "name": "serve sftc-r2",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796661611.2485907,
+      "ended": 1796663727.239881
+    },
+    {
+      "id": "616987ce",
+      "name": "evaluate sftc-r2 sft-c-r",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796661812.5487332,
+      "ended": 1796662873.3011484
+    },
+    {
+      "id": "84d4b113",
+      "name": "halo gallery-c10",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796662678.9100192,
+      "ended": 1796664483.7545102
+    },
+    {
+      "id": "cb19feb4",
+      "name": "extend sftc-r2 sft-c-r",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796662890.7388694,
+      "ended": 1796663711.5692034
+    },
+    {
+      "id": "4f65768a",
+      "name": "check /mnt/pl/data/sft/sftd_raw.jsonl",
+      "hours": 1,
+      "usd": 0.63,
+      "started": 1796671849.7292247,
+      "ended": 1796671951.2287467
+    },
+    {
+      "id": "7ee6f85d",
+      "name": "sft sft-d",
+      "hours": 4,
+      "usd": 21.75,
+      "started": 1796672131.061791,
+      "ended": 1796680616.752708
+    },
+    {
+      "id": "3132a31a",
+      "name": "merge sft-d",
+      "hours": 1,
+      "usd": 0.89,
+      "started": 1796680616.7549882,
+      "ended": 1796680717.8681812
+    },
+    {
+      "id": "bc30ff24",
+      "name": "serve sftd-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796680900.4393666,
+      "ended": 1796683289.6443846
+    },
+    {
+      "id": "794a6767",
+      "name": "evaluate sftd-1 sftd-s1",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796681187.6866028,
+      "ended": 1796681921.506152
+    },
+    {
+      "id": "66d1cdcf",
+      "name": "evaluate sftd-1 sftd-s2",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796681245.1326141,
+      "ended": 1796683013.3626301
+    },
+    {
+      "id": "50b83164",
+      "name": "evaluate sftd-1 sftd-s3",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796681307.6345205,
+      "ended": 1796683242.2155423
+    },
+    {
+      "id": "4e4234ad",
+      "name": "evaluate sftd-1 sftd-sets",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796681366.8075993,
+      "ended": 1796682391.0914507
+    },
+    {
+      "id": "efac0576",
+      "name": "evaluate sftd-1 sftd-set4",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796681421.7069097,
+      "ended": 1796682325.756847
+    },
+    {
+      "id": "4d9f679d",
+      "name": "ifeval sftd-1",
+      "hours": 1,
+      "usd": 0.25,
+      "started": 1796681717.3933072,
+      "ended": 1796681938.905305
+    },
+    {
+      "id": "966cecfd",
+      "name": "serve ce-sftc",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796686580.3234115,
+      "ended": 1796686796.4679425
+    },
+    {
+      "id": "32c2b914",
+      "name": "gguf base",
+      "hours": 1,
+      "usd": 1.27,
+      "started": 1796723927.276052,
+      "ended": 1796724099.786211
+    },
+    {
+      "id": "c35fc7a9",
+      "name": "gguf postluminal",
+      "hours": 1,
+      "usd": 1.27,
+      "started": 1796723928.1450853,
+      "ended": 1796724073.2145114
+    },
+    {
+      "id": "d796c6a9",
+      "name": "halo gallery",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796724156.6732585,
+      "ended": 1796727796.0244303
+    },
+    {
+      "id": "41324765",
+      "name": "gguf base",
+      "hours": 1,
+      "usd": 1.27,
+      "started": 1796724752.76199,
+      "ended": 1796724934.3948493
+    },
+    {
+      "id": "b0dad05c",
+      "name": "gguf postluminal",
+      "hours": 1,
+      "usd": 1.27,
+      "started": 1796724756.605485,
+      "ended": 1796724808.6521757
+    },
+    {
+      "id": "e362cbb0",
+      "name": "gguf postluminal",
+      "hours": 1,
+      "usd": 1.27,
+      "started": 1796724870.253632,
+      "ended": 1796725015.9125676
+    },
+    {
+      "id": "86de323e",
+      "name": "ollama postluminal Q4_K_M",
+      "hours": 1,
+      "usd": 4.92,
+      "started": 1796725060.1044643,
+      "ended": 1796725327.445789
+    },
+    {
+      "id": "6c8433e8",
+      "name": "ollama base Q4_K_M",
+      "hours": 1,
+      "usd": 4.92,
+      "started": 1796725064.3724246,
+      "ended": 1796725346.3190093
+    },
+    {
+      "id": "23209381",
+      "name": "ollama postluminal Q8_0",
+      "hours": 1,
+      "usd": 4.92,
+      "started": 1796725105.8201587,
+      "ended": 1796725394.0925448
+    },
+    {
+      "id": "a50efb28",
+      "name": "halo gguf-base-Q4_K_M",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796725444.4210784,
+      "ended": 1796725637.8211484
+    },
+    {
+      "id": "1bdaa0f8",
+      "name": "halo gguf-postluminal-Q4_K_M",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796725488.4308236,
+      "ended": 1796725655.0071516
+    },
+    {
+      "id": "44fc8ba7",
+      "name": "halo gguf-postluminal-Q8_0",
+      "hours": 1,
+      "usd": 2.03,
+      "started": 1796725496.3396506,
+      "ended": 1796725665.017034
+    },
+    {
+      "id": "5b4448ce",
+      "name": "upload NovusEdge/postluminal-ministral-3-8b",
+      "hours": 1,
+      "usd": 0.32,
+      "started": 1796726079.9235969,
+      "ended": 1796726146.3731208
+    },
+    {
+      "id": "a445571d",
+      "name": "upload NovusEdge/postluminal-ministral-3-8b-sft-lora",
+      "hours": 1,
+      "usd": 0.32,
+      "started": 1796726155.2989888,
+      "ended": 1796726174.082112
+    },
+    {
+      "id": "816168f9",
+      "name": "upload NovusEdge/postluminal-ministral-3-8b-GGUF",
+      "hours": 1,
+      "usd": 0.32,
+      "started": 1796726179.4443724,
+      "ended": 1796726265.425562
+    },
+    {
+      "id": "2019b114",
+      "name": "serve rehearsal-1",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796727749.069428,
+      "ended": 1796734496.914061
+    },
+    {
+      "id": "323af198",
+      "name": "clean rehearsal-1",
+      "hours": 3,
+      "usd": 6.08,
+      "started": 1796728980.5713048,
+      "ended": 1796734358.1230373
+    },
+    {
+      "id": "e482593b",
+      "name": "halo gallery",
+      "hours": 2.5,
+      "usd": 5.06,
+      "started": 1796729025.3343136,
+      "ended": 1796734361.4351175
+    },
+    {
+      "id": "ff16c151",
+      "name": "halo gallery",
+      "hours": 2.5,
+      "usd": 5.06,
+      "started": 1796735523.3764918,
+      "ended": 1796736347.0311785
+    },
+    {
+      "id": "f0c1c67d",
+      "name": "serve rehearsal-2",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796738663.2983851,
+      "ended": 1796741594.3222933
+    },
+    {
+      "id": "f247e092",
+      "name": "halo gallery",
+      "hours": 2.5,
+      "usd": 5.06,
+      "started": 1796738687.3026607,
+      "ended": 1796741902.8233004
+    },
+    {
+      "id": "f8648135",
+      "name": "clean rehearsal-2",
+      "hours": 3,
+      "usd": 6.08,
+      "started": 1796738866.5877783,
+      "ended": 1796741535.4281132
+    },
+    {
+      "id": "3c03dc70",
+      "name": "serve quick-3",
+      "hours": 2,
+      "usd": 9.85,
+      "started": 1796746454.1936638,
+      "ended": 1796747596.3142781
+    },
+    {
+      "id": "86b2e3cd",
+      "name": "clean quick-3",
+      "hours": 3,
+      "usd": 6.08,
+      "started": 1796746750.1264737,
+      "ended": 1796747532.772614
+    },
+    {
+      "id": "4a25fce4",
+      "name": "ollama eval gguf-real",
+      "hours": 0.4,
+      "usd": 1.97,
+      "started": 1796754696.171459,
+      "ended": 1796754758.7185967
+    },
+    {
+      "id": "9d19975c",
+      "name": "ollama eval cpu gguf-real",
+      "hours": 0.4,
+      "usd": 0.81,
+      "started": 1796754698.6073413,
+      "ended": 1796754758.7222545
+    },
+    {
+      "id": "d41070cc",
+      "name": "ollama eval gguf-real2",
+      "hours": 0.4,
+      "usd": 1.97,
+      "started": 1796754816.0370748,
+      "ended": 1796754988.4893694
+    },
+    {
+      "id": "cf163bf7",
+      "name": "ollama eval cpu gguf-real2",
+      "hours": 0.4,
+      "usd": 0.81,
+      "started": 1796754818.9487624,
+      "ended": 1796754988.4915726
+    },
+    {
+      "id": "0c37dc94",
+      "name": "ollama eval gguf-real3",
+      "hours": 0.4,
+      "usd": 1.97,
+      "started": 1796755079.0399206,
+      "ended": 1796755990.6622686
+    },
+    {
+      "id": "2930dd0c",
+      "name": "ollama eval cpu gguf-real3",
+      "hours": 0.4,
+      "usd": 0.81,
+      "started": 1796755081.4938202,
+      "ended": 1796755990.6661186
+    }
+  ]
+}

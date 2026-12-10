@@ -1,0 +1,46 @@
+# LoRA SFT of Ministral 3 8B on verified ports and the base model's own general answers, one H100.
+# Launch: modal run modal/train.py::train --method sft --config sft.yaml --run-name sft-b
+model_name_or_path: mistralai/Ministral-3-8B-Instruct-2512-BF16
+use_liger_kernel: false               # Liger has no applier for this class (examples/sft/ministral3)
+
+dataset:
+- /mnt/pl/data/sft/train.jsonl
+conversation_field: prompt
+tools_field: tools
+eval_strategy: "no"
+
+# [/INST] precedes every assistant reply; only the last one trains, so a fix row's failed attempt stays context.
+assistant_message_template: "[/INST]"
+train_on_completions_only: true
+train_on_last_assistant_only: true
+
+use_peft: true
+lora_r: 64
+lora_alpha: 128
+# The language model's projections only; a name list also adapts Pixtral's tower (examples/sft/ministral3).
+lora_target_modules: '.*language_model\.layers\.\d+\.(self_attn\.(q_proj|k_proj|v_proj|o_proj)|mlp\.(gate_proj|up_proj|down_proj))'
+
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+num_train_epochs: 2.0
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 20
+weight_decay: 0.0
+
+max_length: 8192                      # rows over it are dropped, not truncated; finalize already removed them
+# Off as measured. Packed documents stay apart on ministral3 (agent-docs/models/ministral3.md), so packing is the
+# throughput lever if the smoke's step time makes the 4 h stage tight.
+packing: false
+
+save_strategy: epoch
+save_total_limit: 2
+save_only_model: true
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 2
+seed: 0

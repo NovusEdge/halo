@@ -1,0 +1,16 @@
+{
+ "command": "POSTLUMINAL_EVAL_ARGS=\"--fresh 20 --sets set3\" bash postluminal/eval/run.sh NovusEdge/postluminal-ministral-3-8b \"1 2 3\"",
+ "run": "modal modal/serve.py::start (run id quick-3, merged SFT-C served as NovusEdge/postluminal-ministral-3-8b, one H100, vLLM 0.32.0, load 112.4 s), then ::clean --eval-args \"--fresh 20 --sets set3\" --seeds \"1 2 3\", both with --detach",
+ "date": "2026-12-08",
+ "elapsed_s": 755,
+ "setup_seconds": 66,
+ "load_s": 112.4,
+ "checkout_changed": [],
+ "per_set": {
+  "fresh-s1": {"n": 20, "pass_at_1": 1.0, "pass_within_3": 1.0},
+  "fresh-s2": {"n": 20, "pass_at_1": 1.0, "pass_within_3": 1.0},
+  "fresh-s3": {"n": 20, "pass_at_1": 1.0, "pass_within_3": 1.0},
+  "set3": {"n": 27, "pass_at_1": 0.6667, "pass_within_3": 0.7778}
+ },
+ "notes": "Set 3 within 3 attempts is 21 of 27 here against 22 of 27 in runs/eval_sftc.json and runs/rehearsal.json: one shader's temperature-0 reply differs between runs (vLLM batch nondeterminism, as in the rehearsal). Spend about 2 USD of the Modal guard (162.26 to 164.24)."
+}

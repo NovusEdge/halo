@@ -1,0 +1,275 @@
+[
+  {
+    "slug": "paper-color-panels",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/color-panels.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_angle1, u_angle2, u_blur, u_colorBack, u_colors, u_colorsCount, u_density, u_edges, u_fadeIn, u_fadeOut, u_gradient, u_length, u_scale) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); v_objectUV replaced by objectUV(fragCoord) from vertex-shader.ts at default sizing (pixelRatio 1, origin 0.5, no world size, scale 0.8, no rotation or offset); main() to mainImage()"
+  },
+  {
+    "slug": "paper-dithering",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/dithering.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_colorBack, u_colorFront, u_fit, u_offsetX, u_offsetY, u_originX, u_originY, u_pixelRatio, u_pxSize, u_rotation, u_scale, u_shape, u_type, u_worldHeight, u_worldWidth) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); the shader's own sizing code runs with sizing uniforms bound to default pattern sizing (u_pixelRatio 1, u_fit none), shape sphere, type 4x4; main() to mainImage()"
+  },
+  {
+    "slug": "paper-mesh-gradient",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/mesh-gradient.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_colors, u_colorsCount, u_distortion, u_grainMixer, u_grainOverlay, u_scale, u_swirl) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); v_objectUV replaced by objectUV(fragCoord) from vertex-shader.ts at default sizing (pixelRatio 1, origin 0.5, no world size, scale 1.0, no rotation or offset); main() to mainImage()"
+  },
+  {
+    "slug": "paper-neuro-noise",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/neuro-noise.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_brightness, u_colorBack, u_colorFront, u_colorMid, u_contrast, u_scale) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); v_patternUV replaced by patternUV(fragCoord) from vertex-shader.ts at default sizing (pixelRatio 1, origin 0.5, no world size, scale 1.0, no rotation or offset); main() to mainImage()"
+  },
+  {
+    "slug": "paper-perlin-noise",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/perlin-noise.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_colorBack, u_colorFront, u_lacunarity, u_octaveCount, u_persistence, u_proportion, u_scale, u_softness) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); v_patternUV replaced by patternUV(fragCoord) from vertex-shader.ts at default sizing (pixelRatio 1, origin 0.5, no world size, scale 1.0, no rotation or offset); main() to mainImage()"
+  },
+  {
+    "slug": "paper-simplex-noise",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/simplex-noise.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_colors, u_colorsCount, u_scale, u_softness, u_stepsPerColor) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); v_patternUV replaced by patternUV(fragCoord) from vertex-shader.ts at default sizing (pixelRatio 1, origin 0.5, no world size, scale 0.6, no rotation or offset); main() to mainImage()"
+  },
+  {
+    "slug": "paper-spiral",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/spiral.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_colorBack, u_colorFront, u_density, u_distortion, u_noise, u_noiseFrequency, u_scale, u_softness, u_strokeCap, u_strokeTaper, u_strokeWidth) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); v_patternUV replaced by patternUV(fragCoord) from vertex-shader.ts at default sizing (pixelRatio 1, origin 0.5, no world size, scale 1.0, no rotation or offset); main() to mainImage()"
+  },
+  {
+    "slug": "paper-swirl",
+    "url": "https://github.com/paper-design/shaders/blob/0b37965274993bdc37217cdb70bbbed6360a3b40/packages/shaders/src/shaders/swirl.ts",
+    "license": "Apache-2.0",
+    "author": "Paper (paper-design/shaders contributors)",
+    "adaptation": "uniforms renamed to iTime/iResolution (u_time scaled by the preset speed where it is not 1); parameter uniforms (u_bandCount, u_center, u_colorBack, u_colors, u_colorsCount, u_noise, u_noiseFrequency, u_proportion, u_scale, u_softness, u_twist) bound to the library's default preset as consts, colors as vec4 with unused color slots zero; helper chunks from shader-utils.ts inlined verbatim (gl_FragCoord.xy in colorBandingFix became fragCoord); v_objectUV replaced by objectUV(fragCoord) from vertex-shader.ts at default sizing (pixelRatio 1, origin 0.5, no world size, scale 1.0, no rotation or offset); main() to mainImage()"
+  },
+  {
+    "slug": "radiant-aurora-curtain",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/aurora-curtain.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_amplitude, u_dragAngle, u_lineCount, u_rotation, u_waveSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-aurora-veil",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/aurora-veil.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_auroraIntensity, u_auroraSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-bioluminescence",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/bioluminescence.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_glowIntensity, u_waveSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-burning-film",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/burning-film.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_burnSpeed, u_emberGlow) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-diamond-caustics",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/diamond-caustics.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_brilliance, u_rotationSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-eclipse-glow",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/eclipse-glow.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_coronaSize, u_rayIntensity) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-fluid-amber",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/fluid-amber.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_ampDecay, u_timeScale) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-gilded-fracture",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/gilded-fracture.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_crackSpeed, u_glowIntensity) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-laser-labyrinth",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/laser-labyrinth.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_intensity, u_sweep) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-lens-whisper",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/lens-whisper.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_driftSpeed, u_flareSpread) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-liquid-gold",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/liquid-gold.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_flowSpeed, u_viscosity) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-magnetic-field",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/magnetic-field.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_lineCount, u_waveSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-neon-drive",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/neon-drive.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_glow, u_speed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-polaroid-burn",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/polaroid-burn.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_burnSpeed, u_photoCount) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-scream-wave",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/scream-wave.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_intensity, u_waveSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-sequin-wave",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/sequin-wave.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_sparkle, u_waveSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-shifting-veils",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/shifting-veils.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_layerCount, u_layerSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-signal-decay",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/signal-decay.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_decayIntensity, u_signalSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-silk-groove",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/silk-groove.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_flowSpeed, u_foldDepth) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-strobe-geometry",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/strobe-geometry.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_flashRate, u_glowIntensity) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-sugar-glass",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/sugar-glass.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_crackSpeed, u_lightBleed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-thunder-sermon",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/thunder-sermon.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_flashIntensity, u_strikeInterval) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-torn-paper",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/torn-paper.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_glowIntensity, u_tearSpeed) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "radiant-tropical-heat",
+    "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/static/tropical-heat.html",
+    "license": "MIT",
+    "author": "Paul Bakaus (pbakaus/radiant contributors)",
+    "adaptation": "u_time to iTime, u_res to iResolution.xy, u_mouse to iMouse.xy (inactive default -1,-1 maps to iMouse 0,0; every use is guarded by u_mouse.x > 0.0); parameter uniforms (u_colorVibrancy, u_heatIntensity) bound to the defaults the page's JS sets at load as consts; fragment source lifted out of the HTML page's JS string; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "rk-bond-intro",
+    "url": "https://github.com/Robert-K/ShaderEditor-examples/blob/daa9a2b87e124aa958d7b0d82a6f48aefdd9b1e0/Shaders/Bond%20Intro.glsl",
+    "license": "MIT",
+    "author": "Robert Kossessa",
+    "adaptation": "uniforms time and resolution renamed to iTime and iResolution.xy; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "rk-hsv-experiment-2",
+    "url": "https://github.com/Robert-K/ShaderEditor-examples/blob/daa9a2b87e124aa958d7b0d82a6f48aefdd9b1e0/Shaders/HSV%20Experiment%202.glsl",
+    "license": "MIT",
+    "author": "Robert Kossessa",
+    "adaptation": "uniforms time and resolution renamed to iTime and iResolution.xy; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "rk-loading-circle",
+    "url": "https://github.com/Robert-K/ShaderEditor-examples/blob/daa9a2b87e124aa958d7b0d82a6f48aefdd9b1e0/Shaders/Loading%20Circle.glsl",
+    "license": "MIT",
+    "author": "Robert Kossessa",
+    "adaptation": "uniforms time and resolution renamed to iTime and iResolution.xy; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "rk-noisy-gradient",
+    "url": "https://github.com/Robert-K/ShaderEditor-examples/blob/daa9a2b87e124aa958d7b0d82a6f48aefdd9b1e0/Shaders/Noisy%20Gradient.glsl",
+    "license": "MIT",
+    "author": "Robert Kossessa",
+    "adaptation": "uniforms time and resolution renamed to iTime and iResolution.xy; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "rk-offset-circles",
+    "url": "https://github.com/Robert-K/ShaderEditor-examples/blob/daa9a2b87e124aa958d7b0d82a6f48aefdd9b1e0/Shaders/Offset%20Circles.glsl",
+    "license": "MIT",
+    "author": "Robert Kossessa",
+    "adaptation": "uniforms time and resolution renamed to iTime and iResolution.xy; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "rk-pong",
+    "url": "https://github.com/Robert-K/ShaderEditor-examples/blob/daa9a2b87e124aa958d7b0d82a6f48aefdd9b1e0/Shaders/Pong.glsl",
+    "license": "MIT",
+    "author": "Robert Kossessa",
+    "adaptation": "uniforms time and resolution renamed to iTime and iResolution.xy; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  },
+  {
+    "slug": "rk-simple-geometry",
+    "url": "https://github.com/Robert-K/ShaderEditor-examples/blob/daa9a2b87e124aa958d7b0d82a6f48aefdd9b1e0/Shaders/Simple%20Geometry.glsl",
+    "license": "MIT",
+    "author": "Robert Kossessa",
+    "adaptation": "uniforms time and resolution renamed to iTime and iResolution.xy; gl_FragColor/gl_FragCoord/main() to fragColor/fragCoord/mainImage(); precision and uniform declarations deleted"
+  }
+]

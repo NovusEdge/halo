@@ -1,0 +1,122 @@
+{
+  "what": "Compile fixer: after the 8B's 10th attempt fails to compile, mistral-large-2512 gets the last shader and the compiler error and fixes only the compile error, up to 3 attempts (src/postluminal/fixer.py). Counts only.",
+  "fixer_model": "mistral-large-2512",
+  "after_attempts": 10,
+  "fixer_attempts": 3,
+  "fields": {
+    "asked": "items sent to the fixer",
+    "compiled": "items whose fixed shader compiled",
+    "passed": "items whose fixed shader passed the pixel check",
+    "compiled_with_fixer": "share of the set that compiled by the 8B within 10 attempts or by the fixer"
+  },
+  "rows": [
+    {
+      "side": "base",
+      "set": "set2",
+      "asked": 5,
+      "compiled": 3,
+      "passed": 1,
+      "compiled_with_fixer": 0.99,
+      "after_attempts": 10,
+      "fixed_at_attempt": {
+        "1": 1,
+        "2": 1,
+        "3": 1
+      }
+    },
+    {
+      "side": "base",
+      "set": "set3",
+      "asked": 8,
+      "compiled": 7,
+      "passed": 2,
+      "compiled_with_fixer": 0.963,
+      "after_attempts": 10,
+      "fixed_at_attempt": {
+        "1": 3,
+        "2": 3,
+        "3": 1
+      }
+    },
+    {
+      "side": "base",
+      "set": "set4",
+      "asked": 6,
+      "compiled": 4,
+      "passed": 2,
+      "compiled_with_fixer": 0.9962,
+      "after_attempts": 10,
+      "fixed_at_attempt": {
+        "1": 2,
+        "2": 1,
+        "3": 1
+      }
+    },
+    {
+      "side": "sft-c",
+      "set": "set4",
+      "asked": 1,
+      "compiled": 1,
+      "passed": 0,
+      "compiled_with_fixer": 1.0,
+      "after_attempts": 10,
+      "fixed_at_attempt": {
+        "1": 0,
+        "2": 1,
+        "3": 0
+      }
+    },
+    {
+      "side": "sft-c",
+      "set": "shadereval_r",
+      "asked": 25,
+      "compiled": 11,
+      "passed": 7,
+      "compiled_with_fixer": 0.9125,
+      "after_attempts": 10,
+      "fixed_at_attempt": {
+        "1": 5,
+        "2": 2,
+        "3": 4
+      }
+    },
+    {
+      "side": "base",
+      "set": "fresh-s1 (gallery entry, base not extended past attempt 3)",
+      "asked": 1,
+      "compiled": 1,
+      "passed": 0,
+      "compiled_with_fixer": null,
+      "after_attempts": null,
+      "fixed_at_attempt": {
+        "1": 0,
+        "2": 1,
+        "3": 0
+      }
+    }
+  ],
+  "sources": {
+    "base.set2": "results/staging/fixer/base-1/base-rulebook-sets-c10/set2/fixer/runs.jsonl; python -m postluminal.fixer summarize --set-dir <copy of results/staging/fixer/base-1/base-rulebook-sets-c10/set2> --model mistral-large-2512 --after 10",
+    "base.set3": "results/staging/fixer/base-1/base-rulebook-sets-c10/set3/fixer/runs.jsonl; python -m postluminal.fixer summarize --set-dir <copy of results/staging/fixer/base-1/base-rulebook-sets-c10/set3> --model mistral-large-2512 --after 10",
+    "base.set4": "results/staging/fixer/base-5/base-set4-c10/set4/fixer/runs.jsonl; python -m postluminal.fixer summarize --set-dir <copy of results/staging/fixer/base-5/base-set4-c10/set4> --model mistral-large-2512 --after 10",
+    "sft-c.set4": "results/staging/fixer/sftc-1/sft-c-set4-c10/set4/fixer/runs.jsonl; python -m postluminal.fixer summarize --set-dir <copy of results/staging/fixer/sftc-1/sft-c-set4-c10/set4> --model mistral-large-2512 --after 10",
+    "sft-c.shadereval_r": "results/staging/fixer/sftc-r2/sft-c-r-c10/r/fixer/runs.jsonl; python -m postluminal.fixer summarize --set-dir <copy of results/staging/fixer/sftc-r2/sft-c-r-c10/r> --model mistral-large-2512 --after 10",
+    "base.fresh-s1": "results/staging/fixer/base-1/base-rulebook-s1/fresh-s1/fixer/runs.jsonl (summarize refuses: the saved summary stops at attempt 3)"
+  },
+  "totals_by_side_all_rows": {
+    "base": {
+      "asked": 20,
+      "compiled": 15,
+      "passed": 5
+    },
+    "sft-c": {
+      "asked": 26,
+      "compiled": 12,
+      "passed": 7
+    }
+  },
+  "notes": [
+    "Rows R's fixer run is the shadereval_r row (SFT-C, 160 programs). It passed 7; runs/create_data.json:rows_r.passed_by_source.fixer counts 5 rows because the mirror filter and the licence drop apply after the pass.",
+    "The summarize command rewrites fixer/runs.jsonl and the summary.json in the set's run directory, so it ran on copies of results/staging/fixer; the counts were also checked against runs.jsonl line by line."
+  ]
+}

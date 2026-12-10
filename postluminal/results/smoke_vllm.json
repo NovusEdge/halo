@@ -1,0 +1,14 @@
+{
+  "command": [
+    "vllm",
+    "serve",
+    "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "--max-model-len",
+    "8192",
+    "--port",
+    "8000"
+  ],
+  "load_seconds": 200.2,
+  "completion_tokens": 11211,
+  "sequential_tokens_per_second": 140.7
+}

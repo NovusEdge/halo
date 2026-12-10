@@ -1,0 +1,178 @@
+{
+  "passed": 0,
+  "total": 30,
+  "common_errors": [
+    [
+      "Redefinition of 'SCREEN_PIXEL_SIZE'.",
+      12
+    ],
+    [
+      "Expected a ',' or ';'.",
+      4
+    ],
+    [
+      "Unknown identifier in expression: 'SCREEN_SIZE'.",
+      2
+    ],
+    [
+      "Redefinition of 'TIME'.",
+      1
+    ],
+    [
+      "No matching function found for: 'fbm'.",
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "pair": "01_gradient_time",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "02_checker_intdiv",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "03_rings_mouse_array",
+      "passed": false,
+      "error": "Unknown identifier in expression: 'SCREEN_SIZE'."
+    },
+    {
+      "pair": "04_sdf_circle_aa",
+      "passed": false,
+      "error": "Redefinition of 'TIME'."
+    },
+    {
+      "pair": "05_sdf_box_rotate",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "06_polar_flower",
+      "passed": false,
+      "error": null
+    },
+    {
+      "pair": "07_mod_tiling_negative",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "08_fract_stripes",
+      "passed": false,
+      "error": null
+    },
+    {
+      "pair": "09_value_noise_sinhash",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "10_value_noise_inthash",
+      "passed": false,
+      "error": "Expected a ',' or ';'."
+    },
+    {
+      "pair": "11_fbm_clouds",
+      "passed": false,
+      "error": "Expected a ',' or ';'."
+    },
+    {
+      "pair": "12_domain_warp",
+      "passed": false,
+      "error": "No matching function found for: 'fbm'."
+    },
+    {
+      "pair": "13_cosine_palette",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "14_raymarch_sphere",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "15_raymarch_repeat",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "16_struct_material",
+      "passed": false,
+      "error": "Expected expression, found: 'STRUCT'."
+    },
+    {
+      "pair": "17_define_macros",
+      "passed": false,
+      "error": "No matching function found for: 'ROT'."
+    },
+    {
+      "pair": "18_global_mutable",
+      "passed": false,
+      "error": "Void value not allowed in expression."
+    },
+    {
+      "pair": "19_dynamic_loop_bound",
+      "passed": false,
+      "error": "Unknown identifier in expression: 'SCREEN_SIZE'."
+    },
+    {
+      "pair": "20_matrix_ops",
+      "passed": false,
+      "error": "No matching function found for: 'rotY'."
+    },
+    {
+      "pair": "21_swizzle_heavy",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "22_smooth_min",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "23_voronoi",
+      "passed": false,
+      "error": "Expected a ',' or ';'."
+    },
+    {
+      "pair": "24_plasma",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "25_starfield_layers",
+      "passed": false,
+      "error": "Expected a ',' or ';'."
+    },
+    {
+      "pair": "26_mouse_click",
+      "passed": false,
+      "error": null
+    },
+    {
+      "pair": "27_aspect_sensitive",
+      "passed": false,
+      "error": null
+    },
+    {
+      "pair": "28_gamma_tonemap",
+      "passed": false,
+      "error": "Redefinition of 'SCREEN_PIXEL_SIZE'."
+    },
+    {
+      "pair": "29_early_return",
+      "passed": false,
+      "error": "No matching function found for: 'barFill'."
+    },
+    {
+      "pair": "30_xor_bits",
+      "passed": false,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "pool": 8000,
+  "grpo_pool": 2000,
+  "generator": {
+    "pool": {"split": "train", "seed": 100, "count": 8000, "rejected_while_generating": {"near_dup": 59, "render": 5, "es300": 2}},
+    "grpo_pool": {"split": "train", "seed": 200, "count": 2000, "rejected_while_generating": {"blank": 1, "near_dup": 4}},
+    "fresh_reference": {"split": "eval", "seeds": [1001, 1002, 1003], "count_each": 600, "matches_scored_items": "id and source, item by item, 0 mismatches"}
+  },
+  "eval_near_duplicates_dropped": {"pool": 0, "grpo_pool": 0, "eval_shaders": 4377, "report": "runs/neardup.json"},
+  "rounding_fragile": {"pool": 0, "grpo_pool": 0},
+  "grpo_topups": [],
+  "converter_pass_rate": 0.719,
+  "converter_pass_ci95": [0.709, 0.7287],
+  "converter_failures": {"compile": 2248},
+  "converter_by_construct": {
+    "int_float": {"n": 1903, "pass_rate": 0.659},
+    "mod": {"n": 3545, "pass_rate": 0.7337},
+    "atan2": {"n": 3152, "pass_rate": 0.723},
+    "const_array": {"n": 959, "pass_rate": 0.756},
+    "mutable_global": {"n": 983, "pass_rate": 0.0},
+    "struct": {"n": 917, "pass_rate": 0.7317},
+    "define_object": {"n": 1064, "pass_rate": 0.7585},
+    "define_function": {"n": 976, "pass_rate": 0.7664},
+    "imouse": {"n": 962, "pass_rate": 0.8617},
+    "loop_nonconst": {"n": 918, "pass_rate": 0.7843},
+    "resolution_in_helper": {"n": 1086, "pass_rate": 0.0},
+    "mat_scalars": {"n": 977, "pass_rate": 0.7308}
+  },
+  "hard": 2248,
+  "hard_rounding_fragile": 0,
+  "harness_or_source": 0,
+  "generated_on": "box",
+  "box_timing": "200 items in 24 s; all 11,800 in about 31 min"
+}

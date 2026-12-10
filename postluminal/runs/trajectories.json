@@ -1,0 +1,37 @@
+{
+  "recorded": "2026-12-08",
+  "status": "preliminary: the 2026-12-08 archive; Task 21 and Task 22 Step 3 rerun on Dec 12 so the archive holds the last sessions",
+  "repo": "NovusEdge/postluminal-trajectories",
+  "private": true,
+  "hub_commit": "5237b9b396730950a1e3ccbcfbca03c43175d13f",
+  "archive": {
+    "name": "postluminal-trajectories.tar.gz",
+    "bytes": 20073459,
+    "sha256": "c0a14f20203663c68875908aa87f04d0fe42e59a8eec607ecfd6af5aa440668d"
+  },
+  "sessions": 2,
+  "transcripts": 113,
+  "report": {
+    "files": 113, "binary_dropped": 0, "instruction_files": 3, "outside_files": 3770, "reminders": 224,
+    "memory_markers": 64, "secret_values": 0, "emails": 510, "private_terms": 198, "dropped_records": 31714,
+    "dropped_attachments": 11289, "images": 30, "rendered": 1122, "stripped_keys": 338041, "outside_paths": 2859,
+    "mcp_names": 120, "torn_lines": 0
+  },
+  "verify": {
+    "instruction_files": 0, "outside_files": 0, "reminders": 0, "memory_markers": 0, "secret_values": 0, "emails": 0,
+    "private_terms": 0, "dropped_records": 0, "dropped_attachments": 0, "images": 0, "rendered": 0, "stripped_keys": 0,
+    "outside_paths": 0, "mcp_names": 0, "torn_lines": 0
+  },
+  "pack_exit": 0,
+  "trufflehog": {
+    "image": "trufflesecurity/trufflehog:3.100.1",
+    "flags": "filesystem --no-verification --fail --results=verified,unknown,unverified",
+    "scanned_clean_tree": true,
+    "exit": 183,
+    "findings": 10,
+    "detectors": {"Box": 5, "Dockerhub": 2, "Qase": 1, "TLy": 1, "Shortcut": 1},
+    "resolved": true,
+    "review": "2026-12-08: all 10 findings are false positives (Box 5, Qase 1, TLy 1: substrings inside long base64 runs; Dockerhub 2, Shortcut 1: record uuid fields). Rescan still exits 183 on them, so the card's 'no findings' sentence needs the review wording on Dec 12. Details in plan4-notes/notices-trajectories-result.md.",
+    "note": "card trufflehog flag true (hub_uploads trufflehog_scanned true); rerun the scan on the Dec 12 archive."
+  }
+}

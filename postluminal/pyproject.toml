@@ -1,0 +1,68 @@
+[project]
+name = "postluminal"
+version = "0.1.0"
+description = "Render-and-compare harness for porting Shadertoy GLSL to Godot 4 shaders"
+authors = [
+    { name = "NovusEdge", email = "novusedge0@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "moderngl>=5.13.0",
+    "numpy>=2.4.6",
+    "pillow>=13.0.0",
+]
+
+[project.scripts]
+postluminal = "postluminal.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pyyaml>=6.0.4",
+]
+
+# Makes this directory its own workspace root; without it uv attaches the project to Halo's root workspace and rewrites Halo's pyproject.toml and uv.lock.
+[tool.uv.workspace]
+members = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["render: needs the render container (Godot 4.7.2, Xvfb, Mesa llvmpipe)"]
+
+# Halo's root ruff config applies; scripts and Modal entry points print their results.
+[tool.ruff]
+extend = "../pyproject.toml"
+
+[tool.ruff.lint.per-file-ignores]
+"src/postluminal/create.py" = ["T201"]
+"src/postluminal/create_data.py" = ["T201"]
+"src/postluminal/create_eval.py" = ["T201"]
+"src/postluminal/create_gallery.py" = ["T201"]
+"src/postluminal/spatial_support.py" = ["T201"]
+"scripts/probe_spatial.py" = ["T201"]
+"scripts/*" = ["T201"]
+"modal/*" = ["T201"]
+"src/postluminal/cli.py" = ["T201"]
+"src/postluminal/probe.py" = ["T201"]
+"src/postluminal/evalsets.py" = ["T201"]
+"modal/inside/*" = ["T201"]
+"src/postluminal/llm.py" = ["T201"]
+"src/postluminal/loop.py" = ["T201"]
+"src/postluminal/fixer.py" = ["T201"]
+"src/postluminal/sft_data.py" = ["T201"]
+"src/postluminal/grpo_data.py" = ["T201"]
+"src/postluminal/general.py" = ["T201"]
+"src/postluminal/evalcmd.py" = ["T201"]
+"src/postluminal/spend.py" = ["T201"]
+"src/postluminal/gguf.py" = ["T201"]
+"src/postluminal/gallery.py" = ["T201"]
+"src/postluminal/space.py" = ["T201"]
+"src/postluminal/facts.py" = ["T201"]
+"src/postluminal/cards.py" = ["T201"]
+"src/postluminal/trajectories.py" = ["T201"]
+"src/postluminal/manifest.py" = ["T201"]
+"src/postluminal/shadereval.py" = ["T201"]

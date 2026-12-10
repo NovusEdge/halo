@@ -1,0 +1,57 @@
+{
+  "off": {
+    "fullscreen": {
+      "own_pass": 0.58,
+      "shuffled_pass": 0.0,
+      "passed": false,
+      "n": 100,
+      "judge_errors": 0
+    },
+    "material": {
+      "own_pass": 0.5,
+      "shuffled_pass": 0.0,
+      "passed": false,
+      "n": 50,
+      "judge_errors": 0
+    }
+  },
+  "standing": "off",
+  "on": {
+    "fullscreen": {
+      "own_pass": 0.45,
+      "shuffled_pass": 0.0,
+      "passed": false,
+      "n": 100,
+      "judge_errors": 0
+    },
+    "material": {
+      "own_pass": 0.48,
+      "shuffled_pass": 0.0,
+      "passed": false,
+      "n": 50,
+      "judge_errors": 0
+    }
+  },
+  "glm": {
+    "fullscreen": {
+      "own_pass": 0.39,
+      "shuffled_pass": 0.0,
+      "passed": false,
+      "n": 100,
+      "judge_errors": 5
+    },
+    "material": {
+      "own_pass": 0.4,
+      "shuffled_pass": 0.0,
+      "passed": false,
+      "n": 50,
+      "judge_errors": 0
+    }
+  },
+  "models": {
+    "off": "Qwen/Qwen3.8-27B on Nebius, chat_template_kwargs thinking off, 512 tokens",
+    "on": "Qwen/Qwen3.8-27B on Nebius, chat_template_kwargs thinking on, 2,048 tokens",
+    "glm": "zai-org/GLM-5.3-Flash on Nebius (the spec's named second choice), reasoning_effort none, 512 tokens; the 106 replies cut at 512 by hidden reasoning were asked once more at 2,048 and 5 were cut again (judge_errors)"
+  },
+  "note": "Every run fails both kinds: the judges never pass a mismatched brief, but pass frames against their own brief only 39-58% (full-screen) and 40-50% (material). The own items are training rows whose briefs were written from shader code and often describe more than the render shows (gp-11519: brief 'aerial hedge maze', frames a brown noise field with scattered green dashes). No full-screen judge metric exists; condition 5 fails."
+}

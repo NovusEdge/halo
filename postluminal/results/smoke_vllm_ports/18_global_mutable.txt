@@ -1,0 +1,28 @@
+```glsl
+shader_type canvas_item;
+
+uniform vec4 iMouse;
+uniform float iTime;
+
+void fragment() {
+    float gPulse;
+    void updatePulse(float t) {
+        gPulse = 0.5 + 0.5 * sin(t * 2.0);
+    }
+    float ring(vec2 p, float r) {
+        return 1.0 - smoothstep(0.0, 0.015 + 0.02 * gPulse, abs(length(p) - r));
+    }
+
+    updatePulse(iTime);
+    vec2 res = 1.0 / SCREEN_PIXEL_SIZE;
+    vec2 p = (vec2(FRAGCOORD.x, res.y - FRAGCOORD.y) - 0.5) * res.x;
+    vec3 col = vec3(0.04, 0.05, 0.09);
+
+    for (int i = 0; i < 4; i++) {
+        float r = 0.08 + 0.07 * float(i) + 0.05 * gPulse;
+        col += (0.5 + 0.5 * cos(float(i) * 1.5 + vec3(0.0, 2.0, 4.0))) * ring(p, r);
+    }
+
+    COLOR = vec4(col, 1.0);
+}
+```

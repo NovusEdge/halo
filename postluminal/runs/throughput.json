@@ -1,0 +1,16 @@
+{
+  "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+  "route": "configs/ministral3-8b/vllm.args (vLLM 0.32.0, --tokenizer-mode hf, max-model-len 16384), one H100",
+  "concurrency": 64,
+  "requests": 256,
+  "tokens_per_s": 3980.6,
+  "mean_completion_tokens": 1120.0,
+  "finish_reasons": {"stop": 256},
+  "fresh_count": 600,
+  "fresh_count_seconds": 844,
+  "canary_prompt_tokens": 728,
+  "checks": {
+    "tokenize_ids_match_jinja_template": {"rulebook_prompt": 1839, "system_user_tool_chat": 630},
+    "overflow": "a prompt over 16384 tokens answers HTTP 400 'maximum context length' (is_overflow); a prompt that fits with less than max_tokens of room is answered up to the window with finish_reason length"
+  }
+}

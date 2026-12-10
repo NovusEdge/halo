@@ -1,0 +1,53 @@
+{
+  "state": "rendered, not uploaded",
+  "labels": {
+    "base": "Ministral 3 8B",
+    "tuned": "Postluminal"
+  },
+  "model": "SFT-C (merged /mnt/pl/merged/sft-c)",
+  "runs": {
+    "base": [
+      "work/eval/base-1/base-rulebook-s1/out",
+      "work/eval/base-1/base-rulebook-sets/out"
+    ],
+    "tuned": [
+      "work/eval/sftc-1/sft-c-s1/out",
+      "work/eval/sftc-1/sft-c-sets/out"
+    ],
+    "note": "seed 1 and the sets run only, as in the draft"
+  },
+  "selection_file": "work/gallery/final/selection.json",
+  "selection": {
+    "real": 27,
+    "fresh": 12,
+    "exemplar": 0,
+    "exemplar_note": "none: SFT-C leaves no construct with a compiled mismatch on these runs (still_fails 0)"
+  },
+  "counts": {
+    "set3": {
+      "n": 27,
+      "both": 2,
+      "tuned_only": 16,
+      "base_only": 1,
+      "neither": 8
+    },
+    "fresh-s1": {
+      "n": 600,
+      "both": 168,
+      "tuned_only": 431,
+      "base_only": 0,
+      "neither": 1
+    }
+  },
+  "render": "ok: modal ship.py::halo --name gallery --media (detached, app ap-oXrNrslNptVPPVySmybDbm, 2026-12-08 about 16:07 to 17:46 EET, 32 CPUs, 64 GiB); the first container was preempted at entry 23 and Modal restarted the call from entry 1; 39 entries, 26 to 275 s each",
+  "clips": {
+    "entries": 39,
+    "video_clips": 180,
+    "files": 399,
+    "mp4": 180,
+    "webm": 180,
+    "webp": 39
+  },
+  "bytes": 205743928,
+  "space": null
+}

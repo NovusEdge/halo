@@ -1,0 +1,41 @@
+{
+  "dataset": "Vipitis/Shadereval-inputs",
+  "revision": "e525d37302ce070c438526084e7e31b5edbc77cb",
+  "revision_note": "The fetch pinned no revision and recorded none. This sha is the Hub's head (`hf datasets info`, read 2026-12-08), last modified 2025-08-09, which is before the fetch on 2026-12-07, so it is the head the fetch saw. The parquet at this sha was re-read and reproduces every count below.",
+  "hub_licence_field": "other (card tag license:other); each row carries its own SPDX-style `license` field",
+  "file": "data/test-00000-of-00001.parquet",
+  "source_rows": {
+    "total": 467,
+    "unit": "function-level rows: several rows share one program, which is why 467 rows hold 204 unique `id`s",
+    "by_license": {"mit": 299, "cc0-1.0": 145, "cc-by-4.0": 15, "libpng": 5, "cc-by-3.0": 1, "isc": 1, "apache-2.0": 1},
+    "same_counts_in_the_running_log_as": "mit 299, cc0 145, cc-by 16 (15 CC-BY-4.0 + 1 CC-BY-3.0), other 7 (libpng 5, apache-2.0 1, isc 1)"
+  },
+  "unique_programs": {
+    "total": 204,
+    "by_license": {"mit": 144, "cc0-1.0": 51, "cc-by-4.0": 5, "cc-by-3.0": 1, "isc": 1, "apache-2.0": 1, "libpng": 1}
+  },
+  "programs_after_ichannel_filter": {
+    "total": 198,
+    "by_license": {"mit": 142, "cc0-1.0": 48, "cc-by-4.0": 5, "cc-by-3.0": 1, "isc": 1, "libpng": 1},
+    "note": "6 programs use iChannel and were dropped, the apache-2.0 one among them"
+  },
+  "kept_items": {
+    "total": 160,
+    "by_license": {"mit": 110, "cc0-1.0": 44, "cc-by-4.0": 4, "cc-by-3.0": 1, "libpng": 1}
+  },
+  "rows_r": {
+    "rows": 124,
+    "by_license": {"mit": 100, "cc0-1.0": 23, "libpng": 1},
+    "dropped_by_licence": {"cc-by-4.0": 3, "cc-by-3.0": 1},
+    "dropped_by_mirror_filter": 2,
+    "note": "ISC does not occur among the 160 items, so no row carries it. The 4 licence drops are the CC-BY items that passed the harness; the fifth CC-BY item (CC-BY-4.0) did not pass."
+  },
+  "sources": {
+    "dataset, revision, source_rows": "Hub: `hf datasets info Vipitis/Shadereval-inputs` (sha, last_modified); data/test-00000-of-00001.parquet at that sha, counted with pandas value_counts on `license` over all rows, then over drop_duplicates('image_code') (204 distinct, equal to the 204 distinct `id`s)",
+    "unique_programs": "work/external/shadereval/summary.json (unique_programs, by_license_all); reproduced from the parquet",
+    "programs_after_ichannel_filter": "work/external/shadereval/summary.json (by_license_final); work/external/shadereval/programs.jsonl (198 rows, counted by `license`)",
+    "kept_items": "work/external/shadereval/items_kept.jsonl (160 rows, counted by `license`)",
+    "rows_r": "work/external/shadereval/attribution.jsonl (124 rows, counted by `license`; its item ids map to items_kept.jsonl with the same split); runs/create_data.json:rows_r (rows, dropped_by_licence, dropped_by_mirror_filter)",
+    "log_counts": "/home/novusedge/research_notes/halo-competition/plans/create-notes/shader-data-sources.md (Hub /statistics at planning time), matched by the parquet count"
+  }
+}

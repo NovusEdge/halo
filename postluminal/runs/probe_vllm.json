@@ -1,0 +1,8 @@
+{
+  "question": "Is the gap between the probe's zero-shot pass (17%, Mistral API) and the base model's fresh-item pass (27%, pinned vLLM route) the items or the serving?",
+  "items": "evalsets/probe.jsonl (100), attempt 1, rulebook prompt, temperature 0",
+  "mistral_api": {"model": "ministral-8b-2512", "pass": 17, "failures": {"compile": 54, "mismatch": 29}, "verdicts": "results/probe/ministral-3-8b/attempt1.verdicts.jsonl"},
+  "pinned_vllm": {"model": "mistralai/Ministral-3-8B-Instruct-2512-BF16", "server": "base-1, configs/ministral3-8b/vllm.args", "pass": 27, "failures": {"compile": 52, "mismatch": 21}},
+  "paired": {"both_pass": 10, "api_only": 7, "vllm_only": 17, "exact_mcnemar_p": 0.064},
+  "reading": "on the same 100 items the pinned vLLM route scores 27%, as on fresh items, so item difficulty does not explain the gap; the serving route is not proven to be the cause"
+}

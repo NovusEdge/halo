@@ -1,0 +1,32 @@
+{
+  "apt": {
+    "seconds": 22.0,
+    "returncode": 0,
+    "tail": "d64 (2.4.125-1ubuntu0.1~24.04.2) ...\nSetting up xauth (1:1.1.2-1build1) ...\nSetting up libsm6:amd64 (2:1.2.3-1build3) ...\nSetting up libdrm-amdgpu1:amd64 (2.4.125-1ubuntu0.1~24.04.2) ...\nSetting up libxi6:amd64 (2:1.8.1-1ubuntu0.1) ...\nSetting up libxcursor1:amd64 (1:1.2.1-1build1) ...\nSetting up libdrm-intel1:amd64 (2.4.125-1ubuntu0.1~24.04.2) ...\nSetting up libxt6t64:amd64 (1:1.2.1-1.2build1) ...\nSetting up mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) ...\nSetting up libxmu6:amd64 (2:1.1.3-3build2) ...\nSetting up libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) ...\nSetting up libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) ...\nSetting up libxaw7:amd64 (2:1.0.14-1build2) ...\nSetting up libegl-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) ...\nSetting up libegl1:amd64 (1.7.0-1build1) ...\nSetting up libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) ...\nSetting up libglx0:amd64 (1.7.0-1build1) ...\nSetting up x11-xkb-utils (7.7+8build2) ...\nSetting up libgl1:amd64 (1.7.0-1build1) ...\nSetting up xserver-common (2:21.1.12-1ubuntu1.9) ...\nSetting up xvfb (2:21.1.12-1ubuntu1.9) ...\nProcessing triggers for libc-bin (2.39-0ubuntu8.7) ...\n/sbin/ldconfig.real: /opt/hpcx/nccl_spectrum-x_plugin/lib/libdoca_gpunetio_host.so.0 is not a symbolic link\n\nProcessing triggers for sgml-base (1.31) ...\nSetting up libfontconfig1:amd64 (2.15.0-1.1ubuntu2) ...\nProcessing triggers for libc-bin (2.39-0ubuntu8.7) ...\n/sbin/ldconfig.real: /opt/hpcx/nccl_spectrum-x_plugin/lib/libdoca_gpunetio_host.so.0 is not a symbolic link\n\ndebconf: unable to initialize frontend: Dialog\ndebconf: (No usable dialog-like program is installed, so the dialog based frontend cannot be used. at /usr/share/perl5/Debconf/FrontEnd/Dialog.pm line 79, <STDIN> line 64.)\ndebconf: falling back to frontend: Readline\ndebconf: unable to initialize frontend: Readline\ndebconf: (This frontend requires a controlling tty.)\ndebconf: falling back to frontend: Teletype\ndpkg-preconfigure: unable to re-open stdin: \n"
+  },
+  "godot": {
+    "seconds": 2.1,
+    "returncode": 0,
+    "tail": "/tmp/godot.zip: OK\n"
+  },
+  "build_probe": {
+    "seconds": 0.1,
+    "returncode": 0,
+    "tail": "/usr/bin/gcc\n/usr/include/X11\nlibgl1-mesa-dri:amd64\t25.2.8-0ubuntu0.24.04.5\nunknown\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 1\nmodel name\t: unknown\n4\nls: cannot access '/usr/include/GL': No such file or directory\nls: cannot access '/usr/include/EGL': No such file or directory\n"
+  },
+  "python_deps": {
+    "seconds": 1.4,
+    "returncode": 0,
+    "tail": "Collecting moderngl\n  Downloading moderngl-5.13.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.1 kB)\nCollecting glcontext>=3.0.0 (from moderngl)\n  Downloading glcontext-3.2.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.2 kB)\nDownloading moderngl-5.13.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (305 kB)\nDownloading glcontext-3.2.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (47 kB)\nInstalling collected packages: glcontext, moderngl\n\nSuccessfully installed glcontext-3.2.0 moderngl-5.13.0\n"
+  },
+  "render_tests": {
+    "seconds": 33.1,
+    "returncode": 0,
+    "tail": "Running 8 items in this shard\n........                                                                 [100%]\n8 passed, 8 deselected in 19.74s\nRunning 31 items in this shard\n...............................                                          [100%]\n31 passed in 11.30s\n"
+  },
+  "dump_frames": {
+    "seconds": 7.5,
+    "returncode": 0,
+    "tail": ""
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "n": 30,
+  "pass_rate": 0.9667,
+  "pass_ci95": [
+    0.8333,
+    0.9941
+  ],
+  "compile_rate": 0.9667,
+  "failures": {
+    "no_port": 0,
+    "compile": 1,
+    "timeout": 0,
+    "mismatch": 0,
+    "source": 0,
+    "harness": 0
+  },
+  "compiled_blank_or_static": 0,
+  "pass_rate_by_construct": {
+    "int_float": {
+      "n": 10,
+      "pass_rate": 1.0
+    },
+    "mod": {
+      "n": 4,
+      "pass_rate": 1.0
+    },
+    "atan2": {
+      "n": 2,
+      "pass_rate": 1.0
+    },
+    "const_array": {
+      "n": 1,
+      "pass_rate": 1.0
+    },
+    "mutable_global": {
+      "n": 1,
+      "pass_rate": 0.0
+    },
+    "struct": {
+      "n": 1,
+      "pass_rate": 1.0
+    },
+    "define_object": {
+      "n": 1,
+      "pass_rate": 1.0
+    },
+    "define_function": {
+      "n": 1,
+      "pass_rate": 1.0
+    },
+    "imouse": {
+      "n": 2,
+      "pass_rate": 1.0
+    },
+    "loop_nonconst": {
+      "n": 1,
+      "pass_rate": 1.0
+    },
+    "mat_scalars": {
+      "n": 2,
+      "pass_rate": 1.0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+```glsl
+shader_type canvas_item;
+
+uniform float iTime;
+uniform vec4 iMouse;
+uniform vec2 SCREEN_PIXEL_SIZE;
+
+void fragment() {
+    vec2 res = 1.0 / SCREEN_PIXEL_SIZE;
+    vec2 uv = vec2(FRAGCOORD.x, res.y - FRAGCOORD.y);
+    ivec2 cell = ivec2(uv) / 16.0;
+    int checker = (cell.x + cell.y + int(iTime * 2.0)) % 2;
+    float v = float(checker) * 0.8 + 0.1;
+    COLOR = vec4(v, v * 0.5, 1.0 - v, 1.0);
+}
+```
